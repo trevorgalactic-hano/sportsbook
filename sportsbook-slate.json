@@ -6537,13 +6537,13 @@
       "id": "ncaam-2026-1209-wvu-pitt",
       "league": "NCAAM",
       "live": {
-        "awayScore": 28,
-        "homeScore": 4,
+        "awayScore": 38,
+        "homeScore": 12,
         "period": "1st half",
-        "clock": "9:06",
-        "report": "West Virginia leads 28-4 \u2014 Naithan George's 12-foot turnaround jumper at 9:36 of the 1st half is the latest score (ESPN Gamecast).",
-        "updated": "2026-12-09T17:32:13-06:00",
-        "progress": 0.27
+        "clock": "3:04",
+        "report": "West Virginia leads 38-12 \u2014 Finley Bizjack's 4-foot floating jump shot at 3:04 of the 1st half is the latest score (ESPN Gamecast).",
+        "updated": "2026-12-09T17:49:20-06:00",
+        "progress": 0.42
       },
       "mult": {
         "away": 2.2,
@@ -6564,7 +6564,15 @@
       "home": "Rutgers Scarlet Knights",
       "id": "ncaam-2026-1209-mich-rut",
       "league": "NCAAM",
-      "live": null,
+      "live": {
+        "awayScore": 10,
+        "homeScore": 9,
+        "period": "1st half",
+        "clock": "14:06",
+        "report": "Michigan leads 10-9 \u2014 Roddy Gayle Jr.'s free throw at 14:12 of the 1st half is the latest score (ESPN Gamecast).",
+        "updated": "2026-12-09T17:49:20-06:00",
+        "progress": 0.15
+      },
       "mult": {
         "away": 1.65,
         "home": 2.3
@@ -14799,6 +14807,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T17:32:13-06:00",
+  "updated": "2026-12-09T17:49:20-06:00",
   "version": 8
 }
