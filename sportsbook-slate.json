@@ -6775,9 +6775,9 @@
         "clock": "\u2014",
         "homeScore": 1,
         "period": "S2",
-        "progress": 0.24,
-        "report": "Set 2 in Louisville \u2014 SMU took Set 1 25-20 over Arizona State and leads the match 1-0 in sets; Set 2 just underway at 0-0 (NCAA.com game 6645218 live, read this run). Scores provisional.",
-        "updated": "2026-12-10T12:39:38-06:00"
+        "progress": 0.37,
+        "report": "Set 2 in Louisville \u2014 SMU leads Arizona State 12-11 on points in Set 2 and leads the match 1-0 in sets (Set 1: SMU 25-20); latest: Una Vajagic kill for Arizona State made it 11-12 (NCAA.com game 6645218 live, read this run; ESPN scoreboard consistent, slightly behind). Scores provisional.",
+        "updated": "2026-12-10T12:50:02-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -14872,6 +14872,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T12:39:38-06:00",
+  "updated": "2026-12-10T12:50:02-06:00",
   "version": 8
 }
