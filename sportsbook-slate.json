@@ -6732,13 +6732,13 @@
       "id": "ncaam-2026-1209-usu-byu",
       "league": "NCAAM",
       "live": {
-        "awayScore": 87,
-        "clock": "3:36",
-        "homeScore": 77,
+        "awayScore": 95,
+        "clock": "0:37",
+        "homeScore": 81,
         "period": "2nd half",
-        "progress": 0.91,
-        "report": "Utah State leads 87-77 in the 2nd half \u2014 Sportradar live play-by-play read this run (Robert Wright III jump shot at 3:55 cut it to 87-77 after Kingston Tosi's layup at 4:03; halftime was 40-40).",
-        "updated": "2026-12-09T22:58:15-06:00"
+        "progress": 0.98,
+        "report": "Utah State leads 95-81 in the 2nd half \u2014 Sportradar live play-by-play read this run (Brooks Bahr layup at 1:06 made it 95-81 after Dallin Hall's layup at 1:43 pushed it to 95-79; halftime was 40-40).",
+        "updated": "2026-12-09T23:07:51-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -14823,6 +14823,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T22:58:15-06:00",
+  "updated": "2026-12-09T23:07:51-06:00",
   "version": 8
 }
