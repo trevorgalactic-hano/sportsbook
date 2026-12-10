@@ -6799,9 +6799,9 @@
         "clock": "\u2014",
         "homeScore": 2,
         "period": "Set 3",
-        "progress": 0.55,
-        "report": "Louisville leads 2-0 in sets (Set 1 25-17, Set 2 25-16); Set 3 about to get underway \u2014 NCAA.com game 6645219 + ESPN agreed exactly at 16:08 CT (Set 2 ended on a Nia Hall attack error, block by Blackshear/Sherman).",
-        "updated": "2026-12-10T16:09:00-06:00"
+        "progress": 0.78,
+        "report": "Louisville leads 2-0 in sets (Set 1 25-17, Set 2 25-16); Set 3 Louisville 20, Tennessee 19 \u2014 NCAA.com game 6645219 + ESPN agreed exactly at 16:37 CT.",
+        "updated": "2026-12-10T16:39:00-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -14876,6 +14876,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T16:09:00-06:00",
+  "updated": "2026-12-10T16:39:00-06:00",
   "version": 8
 }
