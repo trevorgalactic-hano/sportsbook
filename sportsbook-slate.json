@@ -6532,25 +6532,21 @@
         "reason": "Pittsburgh is 8-0 and newly ranked No. 25, and the Backyard Brawl is at the Petersen Events Center (NCAA.com Advent calendar).",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 93,
+        "homeScore": 59,
+        "winner": "away"
+      },
       "home": "Pittsburgh Panthers",
       "id": "ncaam-2026-1209-wvu-pitt",
       "league": "NCAAM",
-      "live": {
-        "awayScore": 93,
-        "homeScore": 59,
-        "period": "2nd half",
-        "clock": "0:12",
-        "progress": 0.99,
-        "report": "West Virginia leads 93-59 — a West Virginia offensive rebound is the latest play (ESPN Gamecast).",
-        "updated": "2026-12-09T19:07:01-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.2,
         "home": 1.7
       },
       "startsAt": "2026-12-09T17:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Michigan Wolverines",
@@ -6565,13 +6561,13 @@
       "id": "ncaam-2026-1209-mich-rut",
       "league": "NCAAM",
       "live": {
-        "awayScore": 52,
-        "homeScore": 57,
+        "awayScore": 54,
+        "homeScore": 62,
         "period": "2nd half",
-        "clock": "10:34",
-        "progress": 0.74,
-        "report": "Rutgers leads 57-52 — a foul on Tariq Francis is the latest play (ESPN Gamecast).",
-        "updated": "2026-12-09T19:07:01-06:00"
+        "clock": "8:34",
+        "progress": 0.79,
+        "report": "Rutgers leads 62-54 — Jalen Reed subbing in for Michigan is the latest play (ESPN Gamecast).",
+        "updated": "2026-12-09T19:14:39-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -6593,13 +6589,13 @@
       "id": "ncaaw-2026-1209-uconn-nd",
       "league": "NCAAW",
       "live": {
-        "awayScore": 40,
-        "homeScore": 35,
+        "awayScore": 49,
+        "homeScore": 45,
         "period": "3rd quarter",
-        "clock": "9:00",
-        "progress": 0.53,
-        "report": "UConn leads 40-35 — Hannah Hidalgo's made free throw is the latest score (ESPN Gamecast).",
-        "updated": "2026-12-09T19:07:01-06:00"
+        "clock": "4:43",
+        "progress": 0.63,
+        "report": "UConn leads 49-45 — Official TV Timeout is the latest stoppage (ESPN Gamecast).",
+        "updated": "2026-12-09T19:14:39-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -6621,13 +6617,13 @@
       "id": "ncaaw-2026-1209-isu-iowa",
       "league": "NCAAW",
       "live": {
-        "awayScore": 3,
-        "homeScore": 4,
+        "awayScore": 6,
+        "homeScore": 12,
         "period": "1st quarter",
-        "clock": "6:58",
-        "progress": 0.08,
-        "report": "Iowa leads 4-3 — a foul on McKenna Woliczko is the latest play (ESPN Gamecast).",
-        "updated": "2026-12-09T19:07:01-06:00"
+        "clock": "4:25",
+        "progress": 0.14,
+        "report": "Iowa leads 12-6 — Official TV Timeout is the latest stoppage (ESPN Gamecast).",
+        "updated": "2026-12-09T19:14:39-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -14823,6 +14819,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T19:07:01-06:00",
+  "updated": "2026-12-09T19:14:39-06:00",
   "version": 8
 }
