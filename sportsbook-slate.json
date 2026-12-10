@@ -6770,7 +6770,15 @@
       "home": "SMU Mustangs",
       "id": "ncaavb-2026-1210-asu-smu",
       "league": "NCAAVB",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "\u2014",
+        "homeScore": 0,
+        "period": "S1",
+        "progress": 0.1,
+        "report": "Set 1 in Louisville \u2014 SMU leads Arizona State 10-5 in the opening set; sets level 0-0 (ESPN scoreboard + NCAA.com live, read this run). Scores provisional.",
+        "updated": "2026-12-10T12:12:31-06:00"
+      },
       "mult": {
         "away": 2.3,
         "home": 1.65
@@ -14864,6 +14872,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T07:08:50-06:00",
+  "updated": "2026-12-10T12:12:31-06:00",
   "version": 8
 }
