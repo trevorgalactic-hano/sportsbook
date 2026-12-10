@@ -6537,13 +6537,13 @@
       "id": "ncaam-2026-1209-wvu-pitt",
       "league": "NCAAM",
       "live": {
-        "awayScore": 86,
-        "homeScore": 49,
+        "awayScore": 93,
+        "homeScore": 59,
         "period": "2nd half",
-        "clock": "3:53",
-        "progress": 0.9,
-        "report": "West Virginia leads 86-49 — Seydou Traore's layup at 4:33 of the 2nd half is the latest score (ESPN Gamecast).",
-        "updated": "2026-12-09T19:00:15-06:00"
+        "clock": "0:12",
+        "progress": 0.99,
+        "report": "West Virginia leads 93-59 — a West Virginia offensive rebound is the latest play (ESPN Gamecast).",
+        "updated": "2026-12-09T19:07:01-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -6565,13 +6565,13 @@
       "id": "ncaam-2026-1209-mich-rut",
       "league": "NCAAM",
       "live": {
-        "awayScore": 51,
+        "awayScore": 52,
         "homeScore": 57,
         "period": "2nd half",
-        "clock": "11:58",
-        "progress": 0.7,
-        "report": "Rutgers leads 57-51 — Tariq Francis's 14-foot pullup jump shot is the latest score (ESPN Gamecast).",
-        "updated": "2026-12-09T19:00:15-06:00"
+        "clock": "10:34",
+        "progress": 0.74,
+        "report": "Rutgers leads 57-52 — a foul on Tariq Francis is the latest play (ESPN Gamecast).",
+        "updated": "2026-12-09T19:07:01-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -6594,12 +6594,12 @@
       "league": "NCAAW",
       "live": {
         "awayScore": 40,
-        "homeScore": 29,
-        "period": "2nd quarter",
-        "clock": "0:00",
-        "progress": 0.5,
-        "report": "UConn leads 40-29 at halftime — Sarah Strong's 23-foot three-pointer at 0:04 of the 2nd quarter is the latest score (ESPN Gamecast).",
-        "updated": "2026-12-09T18:50:04-06:00"
+        "homeScore": 35,
+        "period": "3rd quarter",
+        "clock": "9:00",
+        "progress": 0.53,
+        "report": "UConn leads 40-35 — Hannah Hidalgo's made free throw is the latest score (ESPN Gamecast).",
+        "updated": "2026-12-09T19:07:01-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -6620,7 +6620,15 @@
       "home": "Iowa Hawkeyes",
       "id": "ncaaw-2026-1209-isu-iowa",
       "league": "NCAAW",
-      "live": null,
+      "live": {
+        "awayScore": 3,
+        "homeScore": 4,
+        "period": "1st quarter",
+        "clock": "6:58",
+        "progress": 0.08,
+        "report": "Iowa leads 4-3 — a foul on McKenna Woliczko is the latest play (ESPN Gamecast).",
+        "updated": "2026-12-09T19:07:01-06:00"
+      },
       "mult": {
         "away": 2.3,
         "home": 1.65
@@ -14815,6 +14823,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T19:00:15-06:00",
+  "updated": "2026-12-09T19:07:01-06:00",
   "version": 8
 }
