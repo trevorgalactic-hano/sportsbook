@@ -6561,13 +6561,13 @@
       "id": "ncaam-2026-1209-mich-rut",
       "league": "NCAAM",
       "live": {
-        "awayScore": 63,
-        "clock": "4:25",
-        "homeScore": 74,
+        "awayScore": 70,
+        "clock": "1:48",
+        "homeScore": 79,
         "period": "2nd half",
-        "progress": 0.89,
-        "report": "Rutgers leads 74-63 — Rasheed Jones makes a 23-foot three-point jumper at 4:39 of the 2nd is the latest scoring play (ESPN Gamecast); TV timeout at 4:25.",
-        "updated": "2026-12-09T19:31:39-06:00"
+        "progress": 0.96,
+        "report": "Rutgers leads 79-70 — Trey McKenney makes a 22-foot jumper at 2:11 of the 2nd is the latest scoring play (ESPN Gamecast).",
+        "updated": "2026-12-09T19:42:28-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -6590,12 +6590,12 @@
       "league": "NCAAW",
       "live": {
         "awayScore": 61,
-        "clock": "7:23",
-        "homeScore": 66,
+        "clock": "4:24",
+        "homeScore": 70,
         "period": "4th quarter",
-        "progress": 0.82,
-        "report": "Notre Dame leads 66-61 — Hannah Hidalgo defensive rebound is the latest play (ESPN Gamecast).",
-        "updated": "2026-12-09T19:31:39-06:00"
+        "progress": 0.89,
+        "report": "Notre Dame leads 70-61 — Leah Macy makes a layup at 4:42 of the 4th is the latest scoring play; TV timeout at 4:24 (ESPN Gamecast).",
+        "updated": "2026-12-09T19:42:28-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -6617,13 +6617,13 @@
       "id": "ncaaw-2026-1209-isu-iowa",
       "league": "NCAAW",
       "live": {
-        "awayScore": 19,
-        "clock": "4:47",
-        "homeScore": 21,
+        "awayScore": 26,
+        "clock": "0:17",
+        "homeScore": 30,
         "period": "2nd quarter",
-        "progress": 0.38,
-        "report": "Iowa leads 21-19 — Layla Hays makes a layup at 5:57 of the 2nd is the latest scoring play; TV timeout at 4:47 (ESPN Gamecast).",
-        "updated": "2026-12-09T19:31:39-06:00"
+        "progress": 0.49,
+        "report": "Iowa leads 30-26 — McKenna Woliczko makes a 23-foot three-point jumper at 1:18 of the 2nd is the latest scoring play (ESPN Gamecast).",
+        "updated": "2026-12-09T19:42:28-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -14819,6 +14819,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T19:31:39-06:00",
+  "updated": "2026-12-09T19:42:28-06:00",
   "version": 8
 }
