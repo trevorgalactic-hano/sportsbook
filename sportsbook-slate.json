@@ -6537,13 +6537,13 @@
       "id": "ncaam-2026-1209-wvu-pitt",
       "league": "NCAAM",
       "live": {
-        "awayScore": 79,
-        "homeScore": 40,
+        "awayScore": 86,
+        "homeScore": 49,
         "period": "2nd half",
-        "clock": "7:14",
-        "progress": 0.82,
-        "report": "West Virginia leads 79-40 — Martin Somerville's 25-foot three-pointer at 7:14 of the 2nd half is the latest score (ESPN Gamecast).",
-        "updated": "2026-12-09T18:50:04-06:00"
+        "clock": "3:53",
+        "progress": 0.9,
+        "report": "West Virginia leads 86-49 — Seydou Traore's layup at 4:33 of the 2nd half is the latest score (ESPN Gamecast).",
+        "updated": "2026-12-09T19:00:15-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -6565,13 +6565,13 @@
       "id": "ncaam-2026-1209-mich-rut",
       "league": "NCAAM",
       "live": {
-        "awayScore": 44,
-        "homeScore": 45,
+        "awayScore": 51,
+        "homeScore": 57,
         "period": "2nd half",
-        "clock": "15:30",
-        "progress": 0.61,
-        "report": "Rutgers leads 45-44 — Darren Buchanan Jr.'s driving layup at 15:50 of the 2nd half is the latest score (ESPN Gamecast).",
-        "updated": "2026-12-09T18:50:04-06:00"
+        "clock": "11:58",
+        "progress": 0.7,
+        "report": "Rutgers leads 57-51 — Tariq Francis's 14-foot pullup jump shot is the latest score (ESPN Gamecast).",
+        "updated": "2026-12-09T19:00:15-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -14815,6 +14815,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T18:50:04-06:00",
+  "updated": "2026-12-09T19:00:15-06:00",
   "version": 8
 }
