@@ -6537,13 +6537,13 @@
       "id": "ncaam-2026-1209-wvu-pitt",
       "league": "NCAAM",
       "live": {
-        "awayScore": 63,
-        "homeScore": 33,
+        "awayScore": 79,
+        "homeScore": 40,
         "period": "2nd half",
-        "clock": "11:30",
-        "progress": 0.71,
-        "report": "West Virginia leads 63-33 — Chase Foster's 3-foot dunk at 11:34 of the 2nd half is the latest score (ESPN Gamecast).",
-        "updated": "2026-12-09T18:33:19-06:00"
+        "clock": "7:14",
+        "progress": 0.82,
+        "report": "West Virginia leads 79-40 — Martin Somerville's 25-foot three-pointer at 7:14 of the 2nd half is the latest score (ESPN Gamecast).",
+        "updated": "2026-12-09T18:50:04-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -6565,13 +6565,13 @@
       "id": "ncaam-2026-1209-mich-rut",
       "league": "NCAAM",
       "live": {
-        "awayScore": 40,
-        "homeScore": 38,
-        "period": "1st half",
-        "clock": "0:00",
-        "progress": 0.5,
-        "report": "Michigan leads 40-38 at halftime — Rasheed Jones's 14-foot pullup jumper at 0:21 of the 1st half is the latest score (ESPN Gamecast).",
-        "updated": "2026-12-09T18:33:19-06:00"
+        "awayScore": 44,
+        "homeScore": 45,
+        "period": "2nd half",
+        "clock": "15:30",
+        "progress": 0.61,
+        "report": "Rutgers leads 45-44 — Darren Buchanan Jr.'s driving layup at 15:50 of the 2nd half is the latest score (ESPN Gamecast).",
+        "updated": "2026-12-09T18:50:04-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -6593,13 +6593,13 @@
       "id": "ncaaw-2026-1209-uconn-nd",
       "league": "NCAAW",
       "live": {
-        "awayScore": 23,
-        "homeScore": 18,
+        "awayScore": 40,
+        "homeScore": 29,
         "period": "2nd quarter",
-        "clock": "7:32",
-        "progress": 0.31,
-        "report": "UConn leads 23-18 — Jenica Lewis's 25-foot three-pointer at 7:49 of the 2nd quarter is the latest score (ESPN Gamecast).",
-        "updated": "2026-12-09T18:33:19-06:00"
+        "clock": "0:00",
+        "progress": 0.5,
+        "report": "UConn leads 40-29 at halftime — Sarah Strong's 23-foot three-pointer at 0:04 of the 2nd quarter is the latest score (ESPN Gamecast).",
+        "updated": "2026-12-09T18:50:04-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -14815,6 +14815,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T18:33:19-06:00",
+  "updated": "2026-12-09T18:50:04-06:00",
   "version": 8
 }
