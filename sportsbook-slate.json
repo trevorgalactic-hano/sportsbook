@@ -6556,25 +6556,21 @@
         "reason": "No. 18 Michigan is the ranked side in this Big Ten road game (On3 Week 7 schedule).",
         "side": "away"
       },
-      "final": null,
+      "final": {
+        "awayScore": 73,
+        "homeScore": 83,
+        "winner": "home"
+      },
       "home": "Rutgers Scarlet Knights",
       "id": "ncaam-2026-1209-mich-rut",
       "league": "NCAAM",
-      "live": {
-        "awayScore": 70,
-        "clock": "1:48",
-        "homeScore": 79,
-        "period": "2nd half",
-        "progress": 0.96,
-        "report": "Rutgers leads 79-70 — Trey McKenney makes a 22-foot jumper at 2:11 of the 2nd is the latest scoring play (ESPN Gamecast).",
-        "updated": "2026-12-09T19:42:28-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.65,
         "home": 2.3
       },
       "startsAt": "2026-12-09T17:30:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "UConn Huskies",
@@ -6584,25 +6580,21 @@
         "reason": "No. 6 UConn is a 4.5-point road favorite (FirstFeed, Dec. 9) in the Sarah Strong vs. Hannah Hidalgo showdown — the night's top-10 matchup on ESPN.",
         "side": "away"
       },
-      "final": null,
+      "final": {
+        "awayScore": 70,
+        "homeScore": 74,
+        "winner": "home"
+      },
       "home": "Notre Dame Fighting Irish",
       "id": "ncaaw-2026-1209-uconn-nd",
       "league": "NCAAW",
-      "live": {
-        "awayScore": 61,
-        "clock": "4:24",
-        "homeScore": 70,
-        "period": "4th quarter",
-        "progress": 0.89,
-        "report": "Notre Dame leads 70-61 — Leah Macy makes a layup at 4:42 of the 4th is the latest scoring play; TV timeout at 4:24 (ESPN Gamecast).",
-        "updated": "2026-12-09T19:42:28-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.6,
         "home": 2.4
       },
       "startsAt": "2026-12-09T18:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Iowa State Cyclones",
@@ -6617,13 +6609,13 @@
       "id": "ncaaw-2026-1209-isu-iowa",
       "league": "NCAAW",
       "live": {
-        "awayScore": 26,
-        "clock": "0:17",
-        "homeScore": 30,
-        "period": "2nd quarter",
-        "progress": 0.49,
-        "report": "Iowa leads 30-26 — McKenna Woliczko makes a 23-foot three-point jumper at 1:18 of the 2nd is the latest scoring play (ESPN Gamecast).",
-        "updated": "2026-12-09T19:42:28-06:00"
+        "awayScore": 51,
+        "clock": "1:07",
+        "homeScore": 63,
+        "period": "4th quarter",
+        "progress": 0.97,
+        "report": "Iowa leads 63-51 late in the 4th — ESPN Gamecast read this run (1:07 left in the 4th).",
+        "updated": "2026-12-09T20:49:59-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -6644,7 +6636,15 @@
       "home": "Maryland Terrapins",
       "id": "ncaam-2026-1209-msu-md",
       "league": "NCAAM",
-      "live": null,
+      "live": {
+        "awayScore": 34,
+        "clock": "0:00",
+        "homeScore": 29,
+        "period": "1st half",
+        "progress": 0.5,
+        "report": "Michigan State leads 34-29 at halftime — Sportradar live (H1 0:00).",
+        "updated": "2026-12-09T20:49:59-06:00"
+      },
       "mult": {
         "away": 1.55,
         "home": 2.45
@@ -6664,7 +6664,15 @@
       "home": "Kentucky Wildcats",
       "id": "ncaaw-2026-1209-lou-uk",
       "league": "NCAAW",
-      "live": null,
+      "live": {
+        "awayScore": 23,
+        "clock": "0:22",
+        "homeScore": 22,
+        "period": "2nd quarter",
+        "progress": 0.49,
+        "report": "Louisville leads 23-22 late in the 2nd — Sportradar live (Q2 0:22).",
+        "updated": "2026-12-09T20:49:59-06:00"
+      },
       "mult": {
         "away": 2.3,
         "home": 1.65
@@ -14819,6 +14827,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T19:42:28-06:00",
+  "updated": "2026-12-09T20:49:59-06:00",
   "version": 8
 }
