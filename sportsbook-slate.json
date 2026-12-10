@@ -6771,13 +6771,13 @@
       "id": "ncaavb-2026-1210-asu-smu",
       "league": "NCAAVB",
       "live": {
-        "awayScore": 1,
+        "awayScore": 2,
         "clock": "\u2014",
         "homeScore": 2,
-        "period": "S4",
-        "progress": 0.94,
-        "report": "Set 4 in Louisville \u2014 SMU leads the match 2-1 in sets; Arizona State leads Set 4 24-20, one point from forcing a fifth set (Set 1: SMU 25-20; Set 2: SMU 25-16; Set 3: Arizona State 25-21); latest: attack error by Suli Davis (block by Ella Lomigora and Noemie Glover) made it 24-20 (NCAA.com game 6645218 live play-by-play + ESPN scoreboard agreed exactly, read this run 14:07-14:08 CT). Scores provisional.",
-        "updated": "2026-12-10T14:08:58-06:00"
+        "period": "S5",
+        "progress": 0.97,
+        "report": "Set 5 in Louisville \u2014 match tied 2-2 in sets; SMU leads Set 5 7-2 (Set 1: SMU 25-20; Set 2: SMU 25-16; Set 3: Arizona State 25-21; Set 4: Arizona State 25-21); latest: kill by Jadyn Livings (from Hannah Beauford) made it 7-2 (NCAA.com game 6645218 live play-by-play + ESPN scoreboard, read this run 14:19 CT). Scores provisional.",
+        "updated": "2026-12-10T14:20:13-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -14872,6 +14872,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T14:08:58-06:00",
+  "updated": "2026-12-10T14:20:13-06:00",
   "version": 8
 }
