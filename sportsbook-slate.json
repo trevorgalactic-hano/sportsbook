@@ -2,7 +2,7 @@
   "athletes": [
     {
       "affiliation": "Green Bay Packers",
-      "focus": "Return complete \u2014 played at New Orleans Dec 6; Week 14 vs Buffalo next",
+      "focus": "Week 14 vs Buffalo \u2014 limited Wednesday (finger/ankle), expected to play",
       "name": "Josh Jacobs",
       "sport": "NFL \u00b7 Running Back",
       "updates": [
@@ -60,6 +60,11 @@
           "date": "Dec 9, 2026",
           "source": "FantasySP \u2014 Josh Jacobs outlook (read Dec 9, 2026) + Democrat & Chronicle \u2014 Bills vs. Packers injury update (Dec 7, 2026)",
           "text": "Off the injury report for Sunday night against Buffalo (Dec. 13) after returning against New Orleans with 18 carries for 69 yards and three catches in a modified glove following finger surgery (FantasySP). The Week 14 practice report opens Wednesday, Dec. 9 \u2014 designation watch continues. Developing."
+        },
+        {
+          "date": "Dec 9, 2026",
+          "source": "RotoBaller \u2014 Josh Jacobs limited on Wednesday (Dec 9, 2026) + Packers Wire (USA Today) \u2014 First injury report for Packers and Bills in Week 14 (Dec 9, 2026)",
+          "text": "Limited in Wednesday's walkthrough with a new ankle injury picked up in the Saints win, on top of the surgically repaired right ring finger (listed finger/ankle). Reports expect him to play Sunday night against Buffalo, but the ankle is a new watch item on top of the completed finger comeback. Developing."
         }
       ]
     },
@@ -147,7 +152,7 @@
     },
     {
       "affiliation": "Australia",
-      "focus": "Halfpipe season form \u2014 Australia's top-ranked pipe rider",
+      "focus": "Halfpipe season form \u2014 missed the Secret Garden final; Copper Mountain is next",
       "name": "Scotty James",
       "sport": "Snowboard \u00b7 Halfpipe",
       "updates": [
@@ -155,6 +160,11 @@
           "date": "Nov 12, 2026",
           "source": "Snow Australia \u2014 Park & Pipe WC Athlete Rankings",
           "text": "Sits atop Snow Australia's November Park & Pipe ranking list in halfpipe (911.60 points) heading into the World Cup season."
+        },
+        {
+          "date": "Dec 10, 2026",
+          "source": "Mountainwatch \u2014 Australians Spread Across World Cup Tour This Week (read Dec 10, 2026)",
+          "text": "Crashed on his first run in Secret Garden halfpipe qualifying on Dec. 9 and did not start his second run, so he missed Friday's final \u2014 a rare qualifying exit for the Australian. He was removed from the Secret Garden final's priced field on the Dec. 10 pass; his next World Cup start is the Copper Mountain halfpipe (final Dec. 19), which is on the board."
         }
       ]
     },
@@ -6791,10 +6801,10 @@
     {
       "away": "Iowa State Cyclones",
       "fairy": {
-        "confidence": "Fairy's lean",
-        "otherWay": "Iowa State is the other way \u2014 the Cyclones have treated this rivalry like a business trip in recent years.",
-        "reason": "The Cy-Hawk game is at Carver-Hawkeye Arena \u2014 in a rivalry this even, Fairy takes the home floor.",
-        "side": "home"
+        "confidence": "too close to call",
+        "otherWay": "One edge shows up late \u2014 Iowa State's three-game series winning streak and the 69-43 win at Purdue say the Cyclones, and Carver-Hawkeye on a Thursday night says the Hawkeyes.",
+        "reason": "Both teams are 6-3 and the published market makes Iowa State a slim 1.5-point road favorite (Action Network / BetMGM, Dec 10) \u2014 but the game is at Carver-Hawkeye Arena, and the two edges cancel out.",
+        "side": "none"
       },
       "final": null,
       "home": "Iowa Hawkeyes",
@@ -6802,8 +6812,8 @@
       "league": "NCAAM",
       "live": null,
       "mult": {
-        "away": 2.2,
-        "home": 1.7
+        "away": 1.9,
+        "home": 1.9
       },
       "startsAt": "2026-12-10T18:00:00-06:00",
       "status": "open"
@@ -7055,10 +7065,6 @@
           "name": "Yuto Totsuka"
         },
         {
-          "mult": 2.9,
-          "name": "Scotty James"
-        },
-        {
           "mult": 3.6,
           "name": "Valentino Guseli"
         },
@@ -7074,7 +7080,7 @@
       "event": "Men's Snowboard Halfpipe \u2014 Final",
       "fairy": {
         "confidence": "Fairy's lean",
-        "otherWay": "Scotty James owns 18 World Cup halfpipe podiums and Guseli has finished top-four in 11 straight World Cup pipe starts \u2014 the field does not need luck, just one clean night.",
+        "otherWay": "Valentino Guseli has finished top-four in 11 straight World Cup pipe starts and the Hirano brothers, Ayumu and Ruka, joined Totsuka on this podium last year \u2014 the field does not need luck, just one clean night. Scotty James, the other big name, crashed out in qualifying and is not in this final.",
         "pick": "Yuto Totsuka",
         "reason": "The defending Overall Park & Pipe Crystal Globe winner and the FIS elite list's No. 1 halfpipe seed opens the pipe season at the Beijing 2022 Olympic venue."
       },
@@ -7101,13 +7107,6 @@
           "3": 12.7,
           "4": 17.1,
           "5": 22.0
-        },
-        "Scotty James": {
-          "1": 2.9,
-          "2": 4.6,
-          "3": 6.7,
-          "4": 9.0,
-          "5": 11.6
         },
         "Valentino Guseli": {
           "1": 3.6,
@@ -7224,11 +7223,11 @@
         },
         {
           "mult": 7.0,
-          "name": "Lydia Ko & Jason Day"
+          "name": "Lydia Ko & Blades Brown"
         },
         {
           "mult": 7.5,
-          "name": "Jennifer Kupcho & Chris Gotterup"
+          "name": "Lauren Coughlin & Andrew Novak"
         },
         {
           "mult": 8.0,
@@ -7238,7 +7237,7 @@
       "event": "Grant Thornton Invitational \u2014 Mixed Teams",
       "fairy": {
         "confidence": "Fairy's lean",
-        "otherWay": "That is the other way: Ryu won two majors of her own in 2026 and pairs with Tom Kim, all three past championship teams are back at Tibur\u00f3n, and three days of scramble, alternate shot and modified four-ball reward pair chemistry over rankings.",
+        "otherWay": "Defending champions Lauren Coughlin & Andrew Novak tee off in Korda & Brennan's own Friday group, Ryu won two majors of her own in 2026 and pairs with Tom Kim, and three days of scramble, alternate shot and modified four-ball reward pair chemistry over rankings.",
         "pick": "Nelly Korda & Michael Brennan",
         "reason": "The women's world No. 1 pairs with the men's world No. 19 \u2014 the strongest combined ranking in the 16-team field \u2014 and Korda won two majors in 2026, the U.S. Women's Open and the Chevron Championship."
       },
@@ -7715,6 +7714,26 @@
       "mult": {
         "away": 1.9,
         "home": 1.9
+      },
+      "startsAt": "2026-12-12T21:00:00-06:00",
+      "status": "open"
+    },
+    {
+      "away": "Gonzaga Bulldogs",
+      "fairy": {
+        "confidence": "Fairy's lean",
+        "otherWay": "Creighton's home floor in Omaha is the other way \u2014 the CHI Health Center is one of the loudest rooms in the Big East, and a ranked visitor walks into all of it.",
+        "reason": "No. 22 Gonzaga closes FOX's Saturday doubleheader in Omaha \u2014 the ranked side carries the deeper roster into the late window.",
+        "side": "away"
+      },
+      "final": null,
+      "home": "Creighton Bluejays",
+      "id": "ncaam-2026-1212-gonz-crei",
+      "league": "NCAAM",
+      "live": null,
+      "mult": {
+        "away": 1.65,
+        "home": 2.3
       },
       "startsAt": "2026-12-12T21:00:00-06:00",
       "status": "open"
@@ -14259,7 +14278,7 @@
   ],
   "meta": {
     "board": "Rivalry Week through the New Year and NFL Week 17 \u2014 Nov 25, 2026 \u2013 Jan 6, 2027",
-    "note": "Featured games board, posted by the GALA crew. Multipliers are the Book's own lines, set when the board is posted. Finals are verified against two published sources before any bet settles. Field events (action sports) price a featured field of contenders \u2014 pick ONE contender; the verified winner pays at the frozen line. X Games Aspen 2027 dates are official (Jan 29\u201331) but its per-event schedule is not yet published, so no X Games events ride this board yet. Women\u2019s sports ride the board too (Trevor, Nov 25, 2026): NCAA women\u2019s basketball features on /college through Feast Week and the season, the Big Ten women\u2019s volleyball final opens the volleyball book, and the WNBA returns in May \u2014 its offseason news rides the desk until then. Action events carry two more markets (Trevor, Nov 25, 2026): TO QUALIFY \u2014 back a rider to make it past the qualifiers into the final (open only where the official start list has published; the rest stand pending, honestly) \u2014 and FINAL RANK \u2014 back a contender to finish at one exact rank, priced off their win line. One bet per member per event per market. Soccer joins the Book (Trevor, Nov 25, 2026) under the board label Soccer \u00b7 European Football: the MLS Cup Playoffs and England\u2019s Premier League open the section, and soccer is THREE-WAY \u2014 every match prices the draw as its own pick, a level finish pays the draw and beats both team picks, and playoff shootouts decide who advances, never the bet. The NFL\u2019s full Thanksgiving week (all 16 games) and the NBA\u2019s full Nov 27\u201328 schedule now ride the board too \u2014 if it is on the schedule, it is on the slate. Golf joined the Book the same day (Trevor, Nov 25, 2026, 16:16 CST): league GOLF rides the field board as tournament-winner markets priced only from official entry lists actually read \u2014 the Hero World Challenge's full 20-man field, the Nedbank field announcements, the published Australian PGA draw and the Grant Thornton Invitational's 16 announced teams; the Australian Open and the Mauritius Open are seeded with honest pending-field notes until their official fields post. The wing also carries Trevor's fan-operation notice on every page (Nov 25, 2026, 16:17 CST): a fan game on free play coins \u2014 not a gambling website. The Nov 27 daily pass rolled in the full Sunday Nov 29 NBA slate, the Rivalry Week college football features (ranked matchups first), the Feast Week finals and Sunday's ranked women's features \u2014 if it is on the published schedule, it is on the slate. The Nov 28 daily pass rolled in the full NBA schedule Nov 30 \u2013 Dec 6 (Week 7), the full NFL Week 13 slate (Dec 3\u20137, byes: Colts, Jets, Raiders, Ravens), the set NCAAF conference championship games (Big 12, Pac-12 and C-USA on Fri Dec 4; ACC, MAC and SEC on Sat Dec 5 \u2014 the Big Ten, American, Sun Belt and Mountain West matchups are not yet set, so no fixture is seeded for them), and the NCAAM ACC/SEC Challenge features Dec 1\u20132 headlined by No. 5 Duke at No. 1 Florida. The Nov 29 daily pass rolled in the three newly set conference title games (Sun Belt: Louisiana Tech at Georgia Southern, Dec. 4; Big Ten: UCLA vs. Indiana and American: North Texas at UTSA, Dec. 5 \u2014 the Mountain West visitor is still unset after a three-way tie, so no fixture is seeded for it), the MLS Round One Game 3 deciders on Dec. 2 (now certain with three series level at 1\u20131), the Premier League Matchweek 13 midweek features plus the Matchweek 14 opener (Liverpool at Chelsea, Dec. 5), the women's SEC/ACC Challenge features Dec. 2\u20133, and the men's featured slate Nov. 30 \u2013 Dec. 6 headlined by UConn at Illinois and Arizona at St. John's. The NCAA volleyball bracket is not out until the Nov. 29 selection show, so no volleyball fixtures are seeded yet, and the MLS conference semifinals wait on Game 3 winners and published kickoff times (Charlotte\u2013Cincinnati is set for Dec. 6, time to be announced). The NBA's Dec. 4\u20135 board is Cup quarterfinals only \u2014 all four verified on the board. The Nov 30 daily pass rolled in the last set conference title game (Mountain West: North Dakota State at New Mexico, Dec 4), the NCAA women's volleyball tournament's featured first-round matches (Dec 3, bracket revealed Nov 29), the NBA's newly scheduled non-Cup games on Dec 7 and Dec 10, the full NFL Week 14 slate (Dec 10\u201314), the Jimmy V Classic and other NCAAM features Dec 7\u20138, and the remaining Premier League Matchweek 14 features. The MLS Charlotte\u2013Cincinnati conference semifinal (Dec 6) and the NBA Cup semifinals (Dec 8) are NOT seeded \u2014 their kickoff times / matchups are not yet published, and the Book never invents a time or a matchup. The Dec 2 daily pass rolled in the full NBA schedule Dec 17\u201323 (57 games, incl. the NBC Holiday Hoops windows), NFL Week 16's twelve timed games (Christmas Eve, three Christmas Day games, Sunday and Monday night \u2014 the Saturday Dec 26 doubleheader pool of four is held until the league publishes its windows), Premier League Matchweek 16 features, the NCAAM Dec 19\u201321 neutral-site showcases (Kansas\u2013Ohio State, Gonzaga\u2013Michigan State, UConn\u2013Virginia and Texas Tech\u2013Duke at the Garden), and the NCAAW Players Era Showcase in Las Vegas (six ranked games Dec 19\u201320) plus UConn vs. LSU in Nashville. The CFP bracket and bowl matchups are revealed Dec 6 \u2014 nothing is seeded from projections. The Dec 4 daily pass rolled in the full NBA schedule Dec 31 \u2013 Jan 6 (53 games, incl. the nine-game New Year's Eve slate and the Jan. 2 NBA TV tripleheader), Premier League Matchweeks 18 and 19 features (12 three-way matches across Dec 29 \u2013 Jan 3), the NCAAM holiday conference features Dec 29 \u2013 Jan 3 headlined by No. 3 Florida at No. 7 Texas and No. 10 UConn at Creighton, and three NCAAW features (Texas at Georgia, Baylor at Colorado, and No. 1 South Carolina at No. 5 Texas). The NBA Cup semifinals (Dec 8-9) and championship (Dec 11) wait on the Dec 4-5 quarterfinals; the CFP bracket and bowl matchups are revealed Dec 6 \u2014 nothing is seeded from projections.",
+    "note": "Featured games board, posted by the GALA crew. Multipliers are the Book's own lines, set when the board is posted. Finals are verified against three published sources before any bet settles. Field events (action sports) price a featured field of contenders \u2014 pick ONE contender; the verified winner pays at the frozen line. X Games Aspen 2027 dates are official (Jan 29\u201331) but its per-event schedule is not yet published, so no X Games events ride this board yet. Women\u2019s sports ride the board too (Trevor, Nov 25, 2026): NCAA women\u2019s basketball features on /college through Feast Week and the season, the Big Ten women\u2019s volleyball final opens the volleyball book, and the WNBA returns in May \u2014 its offseason news rides the desk until then. Action events carry two more markets (Trevor, Nov 25, 2026): TO QUALIFY \u2014 back a rider to make it past the qualifiers into the final (open only where the official start list has published; the rest stand pending, honestly) \u2014 and FINAL RANK \u2014 back a contender to finish at one exact rank, priced off their win line. One bet per member per event per market. Soccer joins the Book (Trevor, Nov 25, 2026) under the board label Soccer \u00b7 European Football: the MLS Cup Playoffs and England\u2019s Premier League open the section, and soccer is THREE-WAY \u2014 every match prices the draw as its own pick, a level finish pays the draw and beats both team picks, and playoff shootouts decide who advances, never the bet. The NFL\u2019s full Thanksgiving week (all 16 games) and the NBA\u2019s full Nov 27\u201328 schedule now ride the board too \u2014 if it is on the schedule, it is on the slate. Golf joined the Book the same day (Trevor, Nov 25, 2026, 16:16 CST): league GOLF rides the field board as tournament-winner markets priced only from official entry lists actually read \u2014 the Hero World Challenge's full 20-man field, the Nedbank field announcements, the published Australian PGA draw and the Grant Thornton Invitational's 16 announced teams; the Australian Open and the Mauritius Open are seeded with honest pending-field notes until their official fields post. The wing also carries Trevor's fan-operation notice on every page (Nov 25, 2026, 16:17 CST): a fan game on free play coins \u2014 not a gambling website. The Nov 27 daily pass rolled in the full Sunday Nov 29 NBA slate, the Rivalry Week college football features (ranked matchups first), the Feast Week finals and Sunday's ranked women's features \u2014 if it is on the published schedule, it is on the slate. The Nov 28 daily pass rolled in the full NBA schedule Nov 30 \u2013 Dec 6 (Week 7), the full NFL Week 13 slate (Dec 3\u20137, byes: Colts, Jets, Raiders, Ravens), the set NCAAF conference championship games (Big 12, Pac-12 and C-USA on Fri Dec 4; ACC, MAC and SEC on Sat Dec 5 \u2014 the Big Ten, American, Sun Belt and Mountain West matchups are not yet set, so no fixture is seeded for them), and the NCAAM ACC/SEC Challenge features Dec 1\u20132 headlined by No. 5 Duke at No. 1 Florida. The Nov 29 daily pass rolled in the three newly set conference title games (Sun Belt: Louisiana Tech at Georgia Southern, Dec. 4; Big Ten: UCLA vs. Indiana and American: North Texas at UTSA, Dec. 5 \u2014 the Mountain West visitor is still unset after a three-way tie, so no fixture is seeded for it), the MLS Round One Game 3 deciders on Dec. 2 (now certain with three series level at 1\u20131), the Premier League Matchweek 13 midweek features plus the Matchweek 14 opener (Liverpool at Chelsea, Dec. 5), the women's SEC/ACC Challenge features Dec. 2\u20133, and the men's featured slate Nov. 30 \u2013 Dec. 6 headlined by UConn at Illinois and Arizona at St. John's. The NCAA volleyball bracket is not out until the Nov. 29 selection show, so no volleyball fixtures are seeded yet, and the MLS conference semifinals wait on Game 3 winners and published kickoff times (Charlotte\u2013Cincinnati is set for Dec. 6, time to be announced). The NBA's Dec. 4\u20135 board is Cup quarterfinals only \u2014 all four verified on the board. The Nov 30 daily pass rolled in the last set conference title game (Mountain West: North Dakota State at New Mexico, Dec 4), the NCAA women's volleyball tournament's featured first-round matches (Dec 3, bracket revealed Nov 29), the NBA's newly scheduled non-Cup games on Dec 7 and Dec 10, the full NFL Week 14 slate (Dec 10\u201314), the Jimmy V Classic and other NCAAM features Dec 7\u20138, and the remaining Premier League Matchweek 14 features. The MLS Charlotte\u2013Cincinnati conference semifinal (Dec 6) and the NBA Cup semifinals (Dec 8) are NOT seeded \u2014 their kickoff times / matchups are not yet published, and the Book never invents a time or a matchup. The Dec 2 daily pass rolled in the full NBA schedule Dec 17\u201323 (57 games, incl. the NBC Holiday Hoops windows), NFL Week 16's twelve timed games (Christmas Eve, three Christmas Day games, Sunday and Monday night \u2014 the Saturday Dec 26 doubleheader pool of four is held until the league publishes its windows), Premier League Matchweek 16 features, the NCAAM Dec 19\u201321 neutral-site showcases (Kansas\u2013Ohio State, Gonzaga\u2013Michigan State, UConn\u2013Virginia and Texas Tech\u2013Duke at the Garden), and the NCAAW Players Era Showcase in Las Vegas (six ranked games Dec 19\u201320) plus UConn vs. LSU in Nashville. The CFP bracket and bowl matchups are revealed Dec 6 \u2014 nothing is seeded from projections. The Dec 4 daily pass rolled in the full NBA schedule Dec 31 \u2013 Jan 6 (53 games, incl. the nine-game New Year's Eve slate and the Jan. 2 NBA TV tripleheader), Premier League Matchweeks 18 and 19 features (12 three-way matches across Dec 29 \u2013 Jan 3), the NCAAM holiday conference features Dec 29 \u2013 Jan 3 headlined by No. 3 Florida at No. 7 Texas and No. 10 UConn at Creighton, and three NCAAW features (Texas at Georgia, Baylor at Colorado, and No. 1 South Carolina at No. 5 Texas). The NBA Cup semifinals (Dec 8-9) and championship (Dec 11) wait on the Dec 4-5 quarterfinals; the CFP bracket and bowl matchups are revealed Dec 6 \u2014 nothing is seeded from projections. The Dec 10 daily pass verified the Dec 10\u201314 window against the published schedules (NFL Week 15 with Arizona and Dallas on bye, the 13-game NBA Thursday, the NCAA volleyball regional semifinals, the MLS conference finals and Premier League Matchweek 15), corrected the Grant Thornton field to the published Round 1 tee sheet, removed Scotty James from the Secret Garden final field after his qualifying crash, re-priced the Cy-Hawk game to a pick'em on the published market, and rolled in No. 22 Gonzaga at Creighton (Dec 12, FOX).",
     "sources": [
       "NFL Thanksgiving Week schedule: NBC Sports Philadelphia, Sports Illustrated, USA Today, People, FB Schedules, FanDuel Research (Nov 23-25, 2026)",
       "NFL Sun Nov 29 + Mon Nov 30 schedule: bet365 News, AutoCal (ESPN data), Akron Beacon Journal (Nov 25, 2026)",
@@ -14476,11 +14495,32 @@
       "Pass 1 Dec 9, 2026 \u2014 College basketball Dec 9: The Low Post previews + FirstFeed Wednesday slate (Dec 9, 2026) \u2014 men's board verified (West Virginia at Pittsburgh, Michigan at Rutgers, Michigan State at Maryland, Utah State at BYU); women's ranked slate: UConn at Notre Dame and Iowa State at Iowa added, Louisville at Kentucky line corrected on current form (Courier Journal + gocards.com, Dec 8-9, 2026)",
       "Pass 1 Dec 9, 2026 \u2014 College basketball Dec 10-11: WhatChannelTonight TV schedule Dec 8-14 + Des Moines Register Cy-Hawk preview (Dec 9, 2026) + Iowa Athletics game notes (Dec 8, 2026) \u2014 Iowa State at Iowa Thu Dec 10, 6 p.m. CT, FS1; No. 14 Tennessee at Purdue Fri Dec 11, 8 p.m. ET, FOX \u2014 both match the board",
       "Pass 1 Dec 9, 2026 \u2014 Golf: The Golf News Net Mauritius Open field (Dec 6, 2026) + Out of the Rough (Dec 7, 2026) + PodiumOracle model (Dec 9, 2026) \u2014 156-man field priced; PGA Tour Inside the Field + pncchampionship.com + Golfweek (Dec 8, 2026) \u2014 PNC Championship 20-team field priced, championship rounds Dec 19-20",
-      "Pass 1 Dec 9, 2026 \u2014 Athlete desk: FantasySP Josh Jacobs outlook (read Dec 9, 2026) + Democrat & Chronicle Bills-Packers injury update (Dec 7, 2026); FIS Secret Garden season-opener preview (fis-ski.com, read Dec 9, 2026); FirstFeed Dec 9 slate + DWIZ NCAA Women's Daily (Dec 9, 2026) for Hidalgo"
+      "Pass 1 Dec 9, 2026 \u2014 Athlete desk: FantasySP Josh Jacobs outlook (read Dec 9, 2026) + Democrat & Chronicle Bills-Packers injury update (Dec 7, 2026); FIS Secret Garden season-opener preview (fis-ski.com, read Dec 9, 2026); FirstFeed Dec 9 slate + DWIZ NCAA Women's Daily (Dec 9, 2026) for Hidalgo",
+      "Pass 1 daily reconciliation (Dec 10, 2026): Sportradar NBA upcoming list + FantasyPros 2026-27 schedules (Dec 10-16) \u2014 all 13 Thursday Dec 10 NBA games verified against the board, no moves",
+      "Pass 1 daily reconciliation (Dec 10, 2026): The Platinum Board Week 15 complete listing + USA TODAY Thursday Night Football (Dec 10, 2026) \u2014 NFL Week 15 verified: Vikings at Patriots Thu 19:15 CT, 13 Sunday games, Steelers at Jaguars Mon; Arizona and Dallas on bye; board matches in full",
+      "Pass 1 daily reconciliation (Dec 10, 2026): NCAA.com 2026 volleyball bracket + Volleyball Magazine regional semifinal schedule + ESPN Press Room (Dec 10-13 regionals) \u2014 all eight regional semifinals (Dec 10: Arizona State at SMU, Tennessee at Louisville, Kansas at Pittsburgh, BYU at Florida; Dec 11: Indiana at Wisconsin, Purdue at Kentucky, Oregon at Penn State, Texas at Nebraska) verified against the board with matching times; regional finals Dec 12-13 await the semifinal winners and are not seeded",
+      "Pass 1 daily reconciliation (Dec 10, 2026): WhatChannelTonight college basketball TV schedule Dec 8-14 (updated Dec 10, 2026) + Des Moines Register Cy-Hawk coverage (Dec 10, 2026) \u2014 Cy-Hawk (Iowa State at Iowa, Dec 10, 18:00 CT, FS1) and Tennessee at Purdue (Dec 11, 19:00 CT, FOX) verified; Saturday Dec 12 features verified (St. John's vs Alabama, Louisville at Kentucky, Miami vs Texas, Missouri vs Nebraska, Kansas at UConn) and No. 22 Gonzaga at Creighton (Dec 12, 21:00 CT, FOX) rolled in",
+      "Pass 1 daily reconciliation (Dec 10, 2026): Action Network + BetMGM + VSIN Cy-Hawk odds/previews (Dec 10, 2026) \u2014 the published market makes Iowa State a slim 1.5-point road favorite with both teams 6-3, so the OPEN Cy-Hawk line was re-priced to a pick'em (1.90 both ways) and the Fairy Pick rewritten to too close to call",
+      "Pass 1 daily reconciliation (Dec 10, 2026): MLSSoccer.com Conference Finals schedule announcement (Dec 6, 2026) \u2014 Charlotte FC at New England (Dec 12, 17:30 CT) and St. Louis CITY SC at Vancouver (Dec 12, 20:00 CT) verified on the board; MLS Cup Dec 18 awaits the winners",
+      "Pass 1 daily reconciliation (Dec 10, 2026): LiveScore + NBC Sports Premier League Matchweek 15 schedule (read Dec 10, 2026) \u2014 board features verified (Leeds at Liverpool and Chelsea at Manchester City Dec 12; Bournemouth at Arsenal, Aston Villa at Coventry City and Manchester United at Crystal Palace Dec 13; Tottenham at Hull City Dec 14)",
+      "Pass 1 daily reconciliation (Dec 10, 2026): Golf.com + Golfweek + GolfMagic Grant Thornton Invitational Round 1 tee times (read Dec 10, 2026) \u2014 the published 16-team tee sheet corrects the board's featured field: Lydia Ko pairs with Blades Brown (not Jason Day), Jennifer Kupcho pairs with Andrew Novak and Chris Gotterup with Lauren Coughlin (the board's Kupcho & Gotterup team does not exist); defending champions Coughlin & Novak added to the featured field; first tee Fri Dec 11 09:00 ET matches the board's start",
+      "Pass 1 daily reconciliation (Dec 10, 2026): Mountainwatch \u2014 Australians Spread Across World Cup Tour This Week (read Dec 10, 2026) \u2014 Scotty James crashed on his first Secret Garden halfpipe qualifying run (Dec 9), did not start his second run and missed Friday's final; he was removed from the event's priced contenders and rank table (placed bets keep their frozen terms and settle on the verified winner's name), and his roster update was appended. The event's qualifier block stays pending \u2014 the official qualifier start list was never read by name, so no qualifier names were ever priced",
+      "Pass 1 daily reconciliation (Dec 10, 2026): RotoBaller (Dec 9, 2026) + Packers Wire (USA Today) first Week 14 injury report (Dec 9, 2026) \u2014 Josh Jacobs athlete update appended (limited Wednesday, finger/ankle \u2014 a new ankle injury from the Saints win on top of the repaired finger; expected to play Sunday night vs Buffalo; developing)",
+      "Pass 1 daily reconciliation (Dec 10, 2026): IndyStandard (Dec 9, 2026) + NBC Sports NBA Cup Final how-to-watch (Dec 10, 2026) \u2014 NBA Cup championship verified on the board (San Antonio at Boston, Fri Dec 11, 19:00 CT, Hinkle Fieldhouse); Spurs injuries to Dylan Harper (ankle) and Keldon Johnson (hamstring) from the semifinal ride the news desk as developing",
+      "Pass 1 daily reconciliation (Dec 10, 2026): Sportradar NCAA Women upcoming list + PodiumOracle NCAAW forecasts (read Dec 10, 2026) \u2014 no ranked-vs-ranked NCAAW feature runs Dec 10-11 (the ranked teams face unranked opponents), so no women's game was seeded; the Dec 19-20 ranked features stand on the board"
     ],
-    "updated": "2026-12-09T09:06:47-06:00"
+    "updated": "2026-12-10T09:06:00-06:00"
   },
   "news": [
+    {
+      "body": "San Antonio lost Dylan Harper (ankle) and Keldon Johnson (hamstring) during Tuesday's semifinal win at Memphis; both were set for further testing on Wednesday before the team flew to Indianapolis for Friday's NBA Cup championship against Boston at Hinkle Fieldhouse (19:00 CT, Prime Video). Their availability for the final is undecided. Developing.",
+      "date": "Dec 10, 2026",
+      "developing": true,
+      "gameId": "nba-2026-1211-sas-bos",
+      "headline": "Spurs sweat Harper and Johnson for the Cup final",
+      "id": "news-2026-1210-spurs-cup-injuries",
+      "source": "IndyStandard \u2014 Celtics, Spurs to play for NBA Cup title Friday at Hinkle Fieldhouse (Dec 9, 2026) + Washington DC Magazine (Dec 9, 2026)"
+    },
     {
       "body": "Boston won at Atlanta 111-97 and San Antonio won at Memphis 109-91 in Tuesday's semifinals, so the Emirates NBA Cup championship is set: San Antonio Spurs at Boston Celtics, Friday, Dec. 11 at 8 p.m. ET at Hinkle Fieldhouse in Indianapolis on Prime Video \u2014 and it is on the board. The game is an added game on the schedule and does not count in the regular-season standings; ESPN lists Boston as the home team at the neutral site.",
       "date": "Dec 9, 2026",
