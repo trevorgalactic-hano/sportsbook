@@ -6727,25 +6727,21 @@
         "reason": "Both are 8-1, but No. 19 BYU defends the Marriott Center \u2014 one of the hardest home floors in the country \u2014 in an in-state rivalry.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 95,
+        "homeScore": 82,
+        "winner": "away"
+      },
       "home": "BYU Cougars",
       "id": "ncaam-2026-1209-usu-byu",
       "league": "NCAAM",
-      "live": {
-        "awayScore": 95,
-        "clock": "0:37",
-        "homeScore": 81,
-        "period": "2nd half",
-        "progress": 0.98,
-        "report": "Utah State leads 95-81 in the 2nd half \u2014 Sportradar live play-by-play read this run (Brooks Bahr layup at 1:06 made it 95-81 after Dallin Hall's layup at 1:43 pushed it to 95-79; halftime was 40-40).",
-        "updated": "2026-12-09T23:07:51-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.2,
         "home": 1.7
       },
       "startsAt": "2026-12-09T21:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Arizona State Sun Devils",
@@ -14823,6 +14819,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T23:07:51-06:00",
+  "updated": "2026-12-09T23:20:41-06:00",
   "version": 8
 }
