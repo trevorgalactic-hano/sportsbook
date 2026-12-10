@@ -6732,13 +6732,13 @@
       "id": "ncaam-2026-1209-usu-byu",
       "league": "NCAAM",
       "live": {
-        "awayScore": 61,
-        "clock": "14:22",
-        "homeScore": 55,
+        "awayScore": 70,
+        "clock": "11:43",
+        "homeScore": 60,
         "period": "2nd half",
-        "progress": 0.64,
-        "report": "Utah State leads 61-55 in the 2nd half \u2014 ESPN scoreboard live read this run (14:22 left in the 2nd, TV timeout).",
-        "updated": "2026-12-09T22:20:32-06:00"
+        "progress": 0.71,
+        "report": "Utah State leads 70-60 in the 2nd half \u2014 ESPN scoreboard live read this run (11:43 left in the 2nd, official TV timeout); Sportradar cross-check 70-60 H2 11:44.",
+        "updated": "2026-12-09T22:28:31-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -14823,6 +14823,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T22:20:32-06:00",
+  "updated": "2026-12-09T22:28:31-06:00",
   "version": 8
 }
