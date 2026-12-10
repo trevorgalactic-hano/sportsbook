@@ -6795,13 +6795,13 @@
       "id": "ncaavb-2026-1210-tenn-lou",
       "league": "NCAAVB",
       "live": {
-        "awayScore": 1,
+        "awayScore": 2,
         "clock": "—",
         "homeScore": 2,
-        "period": "Set 4",
-        "progress": 0.93,
-        "report": "Louisville leads 2-1 in sets (Set 1 25-17, Set 2 25-16, Set 3 Tennessee 25-22); Set 4 Tennessee leads 21-19 on points - NCAA.com game 6645219 live at 17:22 CT; Courier Journal live blog agrees match live in Set 4, not final.",
-        "updated": "2026-12-10T17:22:51-06:00"
+        "period": "Set 5",
+        "progress": 0.95,
+        "report": "Tied 2-2 in sets (Set 1 Louisville 25-17, Set 2 Louisville 25-16, Set 3 Tennessee 25-22, Set 4 Tennessee 25-20); Set 5 Tennessee leads 2-1 on points - NCAA.com game 6645219 + ESPN scoreboard agree live at 17:31 CT; match not final.",
+        "updated": "2026-12-10T17:32:21-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -14876,6 +14876,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T17:22:51-06:00",
+  "updated": "2026-12-10T17:32:21-06:00",
   "version": 8
 }
