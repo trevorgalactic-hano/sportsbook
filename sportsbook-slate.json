@@ -6633,13 +6633,13 @@
       "id": "ncaam-2026-1209-msu-md",
       "league": "NCAAM",
       "live": {
-        "awayScore": 54,
-        "clock": "10:25",
-        "homeScore": 51,
+        "awayScore": 59,
+        "clock": "8:01",
+        "homeScore": 52,
         "period": "2nd half",
-        "progress": 0.74,
-        "report": "Michigan State leads 54-51 in the 2nd half \u2014 Sportradar live read this run (10:25 left in the 2nd).",
-        "updated": "2026-12-09T21:28:01-06:00"
+        "progress": 0.8,
+        "report": "Michigan State leads 59-52 in the 2nd half \u2014 Sportradar live read this run (8:01 left in the 2nd).",
+        "updated": "2026-12-09T21:38:00-06:00"
       },
       "mult": {
         "away": 1.55,
@@ -6661,13 +6661,13 @@
       "id": "ncaaw-2026-1209-lou-uk",
       "league": "NCAAW",
       "live": {
-        "awayScore": 45,
-        "clock": "1:38",
-        "homeScore": 40,
-        "period": "3rd quarter",
-        "progress": 0.71,
-        "report": "Louisville leads 45-40 in the 3rd \u2014 Sportradar live read this run (1:38 left in the 3rd).",
-        "updated": "2026-12-09T21:28:01-06:00"
+        "awayScore": 47,
+        "clock": "7:14",
+        "homeScore": 48,
+        "period": "4th quarter",
+        "progress": 0.82,
+        "report": "Kentucky leads 48-47 in the 4th \u2014 Sportradar live read this run (7:14 left in the 4th).",
+        "updated": "2026-12-09T21:38:00-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -6740,13 +6740,13 @@
       "id": "ncaam-2026-1209-usu-byu",
       "league": "NCAAM",
       "live": {
-        "awayScore": 23,
-        "clock": "9:13",
-        "homeScore": 23,
+        "awayScore": 25,
+        "clock": "5:48",
+        "homeScore": 29,
         "period": "1st half",
-        "progress": 0.27,
-        "report": "Utah State and BYU tied 23-23 in the 1st \u2014 Sportradar live read this run (9:13 left in the 1st).",
-        "updated": "2026-12-09T21:28:01-06:00"
+        "progress": 0.36,
+        "report": "BYU leads 29-25 in the 1st \u2014 Sportradar live read this run (5:48 left in the 1st).",
+        "updated": "2026-12-09T21:38:00-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -14831,6 +14831,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T21:28:01-06:00",
+  "updated": "2026-12-09T21:38:00-06:00",
   "version": 8
 }
