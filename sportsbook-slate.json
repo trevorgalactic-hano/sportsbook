@@ -6775,9 +6775,9 @@
         "clock": "\u2014",
         "homeScore": 2,
         "period": "S3",
-        "progress": 0.64,
-        "report": "Set 3 in Louisville \u2014 SMU leads the match 2-0 in sets; Arizona State leads Set 3 16-15 on points (Set 1: SMU 25-20; Set 2: SMU 25-16); latest: a Suli Davis kill tied Set 3 at 15-15 (NCAA.com game 6645218 live, read this run 13:28 CT), and ESPN's scoreboard then showed ASU ahead 16-15 in Set 3 (read 13:28-13:29 CT). Scores provisional.",
-        "updated": "2026-12-10T13:29:09-06:00"
+        "progress": 0.72,
+        "report": "Set 3 in Louisville \u2014 SMU leads the match 2-0 in sets; Arizona State leads Set 3 24-21 at set point (Set 1: SMU 25-20; Set 2: SMU 25-16); latest: an attack error by Una Vajagic (block by Favor Anyanwu and Hannah Beauford) made it 24-21 (NCAA.com game 6645218 live + ESPN scoreboard agreed exactly, read this run 13:39 CT). Scores provisional.",
+        "updated": "2026-12-10T13:39:29-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -14872,6 +14872,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T13:29:09-06:00",
+  "updated": "2026-12-10T13:39:29-06:00",
   "version": 8
 }
