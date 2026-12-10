@@ -6561,13 +6561,13 @@
       "id": "ncaam-2026-1209-mich-rut",
       "league": "NCAAM",
       "live": {
-        "awayScore": 58,
-        "clock": "6:27",
-        "homeScore": 67,
+        "awayScore": 63,
+        "clock": "4:25",
+        "homeScore": 74,
         "period": "2nd half",
-        "progress": 0.84,
-        "report": "Rutgers leads 67-58 — Lino Mark makes free throw 1 of 2 is the latest play (ESPN Gamecast).",
-        "updated": "2026-12-09T19:23:48-06:00"
+        "progress": 0.89,
+        "report": "Rutgers leads 74-63 — Rasheed Jones makes a 23-foot three-point jumper at 4:39 of the 2nd is the latest scoring play (ESPN Gamecast); TV timeout at 4:25.",
+        "updated": "2026-12-09T19:31:39-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -6589,13 +6589,13 @@
       "id": "ncaaw-2026-1209-uconn-nd",
       "league": "NCAAW",
       "live": {
-        "awayScore": 57,
-        "clock": "0:00",
-        "homeScore": 61,
-        "period": "3rd quarter",
-        "progress": 0.75,
-        "report": "Notre Dame leads 61-57 — Hannah Hidalgo makes a 24-foot three-point step-back jumpshot at 0:03 of the 3rd; end of 3rd quarter (ESPN Gamecast).",
-        "updated": "2026-12-09T19:23:48-06:00"
+        "awayScore": 61,
+        "clock": "7:23",
+        "homeScore": 66,
+        "period": "4th quarter",
+        "progress": 0.82,
+        "report": "Notre Dame leads 66-61 — Hannah Hidalgo defensive rebound is the latest play (ESPN Gamecast).",
+        "updated": "2026-12-09T19:31:39-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -6617,13 +6617,13 @@
       "id": "ncaaw-2026-1209-isu-iowa",
       "league": "NCAAW",
       "live": {
-        "awayScore": 12,
-        "clock": "9:48",
-        "homeScore": 17,
+        "awayScore": 19,
+        "clock": "4:47",
+        "homeScore": 21,
         "period": "2nd quarter",
-        "progress": 0.26,
-        "report": "Iowa leads 17-12 — Ava Heiden defensive rebound is the latest play (ESPN Gamecast).",
-        "updated": "2026-12-09T19:23:48-06:00"
+        "progress": 0.38,
+        "report": "Iowa leads 21-19 — Layla Hays makes a layup at 5:57 of the 2nd is the latest scoring play; TV timeout at 4:47 (ESPN Gamecast).",
+        "updated": "2026-12-09T19:31:39-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -14819,6 +14819,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T19:23:48-06:00",
+  "updated": "2026-12-09T19:31:39-06:00",
   "version": 8
 }
