@@ -6628,25 +6628,21 @@
         "reason": "No. 2 Michigan State is the highest-ranked team on the Wednesday board (On3 Week 7 schedule).",
         "side": "away"
       },
-      "final": null,
+      "final": {
+        "awayScore": 76,
+        "homeScore": 66,
+        "winner": "away"
+      },
       "home": "Maryland Terrapins",
       "id": "ncaam-2026-1209-msu-md",
       "league": "NCAAM",
-      "live": {
-        "awayScore": 76,
-        "clock": "0:08",
-        "homeScore": 66,
-        "period": "2nd half",
-        "progress": 0.99,
-        "report": "Michigan State leads 76-66 in the 2nd half \u2014 Sportradar live read this run (0:08 left in the 2nd).",
-        "updated": "2026-12-09T22:08:09-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.55,
         "home": 2.45
       },
       "startsAt": "2026-12-09T19:30:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Louisville Cardinals",
@@ -6656,25 +6652,21 @@
         "reason": "No. 11 Kentucky is 10-0 with the nation's No. 1 scoring defense (44.7 points allowed per game) and is favored at Rupp Arena (FirstFeed line UK -5.5, Dec. 9).",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 65,
+        "homeScore": 66,
+        "winner": "home"
+      },
       "home": "Kentucky Wildcats",
       "id": "ncaaw-2026-1209-lou-uk",
       "league": "NCAAW",
-      "live": {
-        "awayScore": 65,
-        "clock": "0:03",
-        "homeScore": 66,
-        "period": "4th quarter",
-        "progress": 0.99,
-        "report": "Kentucky leads 66-65 in the 4th \u2014 Sportradar live read this run (0:03 left in the 4th).",
-        "updated": "2026-12-09T22:08:09-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.3,
         "home": 1.65
       },
       "startsAt": "2026-12-09T20:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "contenders": [
@@ -6740,13 +6732,13 @@
       "id": "ncaam-2026-1209-usu-byu",
       "league": "NCAAM",
       "live": {
-        "awayScore": 40,
-        "clock": "0:00",
-        "homeScore": 40,
-        "period": "1st half",
-        "progress": 0.5,
-        "report": "Tied 40-40 at halftime \u2014 Sportradar live read this run (0:00 left in the 1st).",
-        "updated": "2026-12-09T21:57:00-06:00"
+        "awayScore": 61,
+        "clock": "14:22",
+        "homeScore": 55,
+        "period": "2nd half",
+        "progress": 0.64,
+        "report": "Utah State leads 61-55 in the 2nd half \u2014 ESPN scoreboard live read this run (14:22 left in the 2nd, TV timeout).",
+        "updated": "2026-12-09T22:20:32-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -14831,6 +14823,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T22:08:09-06:00",
+  "updated": "2026-12-09T22:20:32-06:00",
   "version": 8
 }
