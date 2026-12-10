@@ -6633,13 +6633,13 @@
       "id": "ncaam-2026-1209-msu-md",
       "league": "NCAAM",
       "live": {
-        "awayScore": 61,
-        "clock": "5:34",
-        "homeScore": 60,
+        "awayScore": 70,
+        "clock": "2:49",
+        "homeScore": 61,
         "period": "2nd half",
-        "progress": 0.86,
-        "report": "Michigan State leads 61-60 in the 2nd half \u2014 Sportradar live read this run (5:34 left in the 2nd).",
-        "updated": "2026-12-09T21:48:00-06:00"
+        "progress": 0.93,
+        "report": "Michigan State leads 70-61 in the 2nd half \u2014 Sportradar live read this run (2:49 left in the 2nd).",
+        "updated": "2026-12-09T21:57:00-06:00"
       },
       "mult": {
         "away": 1.55,
@@ -6661,13 +6661,13 @@
       "id": "ncaaw-2026-1209-lou-uk",
       "league": "NCAAW",
       "live": {
-        "awayScore": 51,
-        "clock": "3:54",
-        "homeScore": 57,
+        "awayScore": 58,
+        "clock": "1:39",
+        "homeScore": 62,
         "period": "4th quarter",
-        "progress": 0.9,
-        "report": "Kentucky leads 57-51 in the 4th \u2014 Sportradar live read this run (3:54 left in the 4th).",
-        "updated": "2026-12-09T21:48:00-06:00"
+        "progress": 0.96,
+        "report": "Kentucky leads 62-58 in the 4th \u2014 Sportradar live read this run (1:39 left in the 4th).",
+        "updated": "2026-12-09T21:57:00-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -6740,13 +6740,13 @@
       "id": "ncaam-2026-1209-usu-byu",
       "league": "NCAAM",
       "live": {
-        "awayScore": 30,
-        "clock": "3:13",
-        "homeScore": 38,
+        "awayScore": 40,
+        "clock": "0:00",
+        "homeScore": 40,
         "period": "1st half",
-        "progress": 0.42,
-        "report": "BYU leads 38-30 in the 1st \u2014 Sportradar live read this run (3:13 left in the 1st).",
-        "updated": "2026-12-09T21:48:00-06:00"
+        "progress": 0.5,
+        "report": "Tied 40-40 at halftime \u2014 Sportradar live read this run (0:00 left in the 1st).",
+        "updated": "2026-12-09T21:57:00-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -14831,6 +14831,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T21:48:00-06:00",
+  "updated": "2026-12-09T21:57:00-06:00",
   "version": 8
 }
