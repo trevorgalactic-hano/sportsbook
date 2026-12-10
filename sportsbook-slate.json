@@ -6794,7 +6794,15 @@
       "home": "Louisville Cardinals",
       "id": "ncaavb-2026-1210-tenn-lou",
       "league": "NCAAVB",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "\u2014",
+        "homeScore": 0,
+        "period": "Set 1",
+        "progress": 0.14,
+        "report": "Louisville leads Set 1 on points 14-11, sets 0-0 \u2014 NCAA.com scoreboard 11-14 at 15:21 CT; ESPN agreed exactly at 9-11 at 15:19 CT.",
+        "updated": "2026-12-10T15:21:00-06:00"
+      },
       "mult": {
         "away": 2.6,
         "home": 1.5
@@ -14868,6 +14876,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T14:39:01-06:00",
+  "updated": "2026-12-10T15:22:14-06:00",
   "version": 8
 }
