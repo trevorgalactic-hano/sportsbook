@@ -6561,13 +6561,13 @@
       "id": "ncaam-2026-1209-mich-rut",
       "league": "NCAAM",
       "live": {
-        "awayScore": 54,
-        "homeScore": 62,
+        "awayScore": 58,
+        "clock": "6:27",
+        "homeScore": 67,
         "period": "2nd half",
-        "clock": "8:34",
-        "progress": 0.79,
-        "report": "Rutgers leads 62-54 — Jalen Reed subbing in for Michigan is the latest play (ESPN Gamecast).",
-        "updated": "2026-12-09T19:14:39-06:00"
+        "progress": 0.84,
+        "report": "Rutgers leads 67-58 — Lino Mark makes free throw 1 of 2 is the latest play (ESPN Gamecast).",
+        "updated": "2026-12-09T19:23:48-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -6589,13 +6589,13 @@
       "id": "ncaaw-2026-1209-uconn-nd",
       "league": "NCAAW",
       "live": {
-        "awayScore": 49,
-        "homeScore": 45,
+        "awayScore": 57,
+        "clock": "0:00",
+        "homeScore": 61,
         "period": "3rd quarter",
-        "clock": "4:43",
-        "progress": 0.63,
-        "report": "UConn leads 49-45 — Official TV Timeout is the latest stoppage (ESPN Gamecast).",
-        "updated": "2026-12-09T19:14:39-06:00"
+        "progress": 0.75,
+        "report": "Notre Dame leads 61-57 — Hannah Hidalgo makes a 24-foot three-point step-back jumpshot at 0:03 of the 3rd; end of 3rd quarter (ESPN Gamecast).",
+        "updated": "2026-12-09T19:23:48-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -6617,13 +6617,13 @@
       "id": "ncaaw-2026-1209-isu-iowa",
       "league": "NCAAW",
       "live": {
-        "awayScore": 6,
-        "homeScore": 12,
-        "period": "1st quarter",
-        "clock": "4:25",
-        "progress": 0.14,
-        "report": "Iowa leads 12-6 — Official TV Timeout is the latest stoppage (ESPN Gamecast).",
-        "updated": "2026-12-09T19:14:39-06:00"
+        "awayScore": 12,
+        "clock": "9:48",
+        "homeScore": 17,
+        "period": "2nd quarter",
+        "progress": 0.26,
+        "report": "Iowa leads 17-12 — Ava Heiden defensive rebound is the latest play (ESPN Gamecast).",
+        "updated": "2026-12-09T19:23:48-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -14819,6 +14819,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-09T19:14:39-06:00",
+  "updated": "2026-12-09T19:23:48-06:00",
   "version": 8
 }
