@@ -6775,9 +6775,9 @@
         "clock": "\u2014",
         "homeScore": 0,
         "period": "S1",
-        "progress": 0.15,
-        "report": "Set 1 in Louisville \u2014 SMU leads Arizona State 14-10 in the opening set; sets level 0-0 (NCAA.com game 6645218 live + ESPN scoreboard, read this run). Scores provisional.",
-        "updated": "2026-12-10T12:20:34-06:00"
+        "progress": 0.19,
+        "report": "Set 1 in Louisville \u2014 SMU leads Arizona State 19-15 in the opening set; sets level 0-0 (NCAA.com game 6645218 live + ESPN scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-10T12:29:26-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -14872,6 +14872,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T12:20:34-06:00",
+  "updated": "2026-12-10T12:29:26-06:00",
   "version": 8
 }
