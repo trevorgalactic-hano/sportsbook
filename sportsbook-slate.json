@@ -7059,12 +7059,12 @@
       "league": "NFL",
       "live": {
         "awayScore": 10,
-        "homeScore": 6,
+        "homeScore": 9,
         "period": "Q4",
-        "clock": "10:48",
-        "progress": 0.82,
-        "report": "Fourth quarter at Gillette Stadium — Minnesota leads New England 10-6 with 10:48 left in Q4, New England ball 2nd & 8 at the New England 33 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:47:57-06:00"
+        "clock": "5:44",
+        "progress": 0.9,
+        "report": "Fourth quarter at Gillette Stadium — Minnesota leads New England 10-9 with 5:44 left in Q4, Minnesota ball 1st & 10 at its own 32 after a New England field goal cut the lead to one (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:57:52-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7086,13 +7086,13 @@
       "id": "nba-2026-1210-okc-phx",
       "league": "NBA",
       "live": {
-        "awayScore": 80,
-        "homeScore": 72,
+        "awayScore": 90,
+        "homeScore": 78,
         "period": "Q3",
-        "clock": "4:30",
-        "progress": 0.66,
-        "report": "Third quarter at Mortgage Matchup Center — Oklahoma City leads Phoenix 80-72 with 4:30 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:47:57-06:00"
+        "clock": "0:00",
+        "progress": 0.75,
+        "report": "End of the third quarter at Mortgage Matchup Center — Oklahoma City leads Phoenix 90-78 after a 31-21 third quarter (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:57:52-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -7211,13 +7211,13 @@
       "id": "nba-2026-1210-den-gsw",
       "league": "NBA",
       "live": {
-        "awayScore": 33,
-        "homeScore": 38,
+        "awayScore": 44,
+        "homeScore": 44,
         "period": "Q2",
-        "clock": "9:32",
-        "progress": 0.3,
-        "report": "Second quarter at Chase Center — Golden State leads Denver 38-33 with 9:32 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:47:57-06:00"
+        "clock": "5:09",
+        "progress": 0.39,
+        "report": "Second quarter at Chase Center — Denver and Golden State are tied 44-44 with 5:09 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:57:52-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -7239,13 +7239,13 @@
       "id": "nba-2026-1210-min-sac",
       "league": "NBA",
       "live": {
-        "awayScore": 30,
-        "homeScore": 32,
+        "awayScore": 46,
+        "homeScore": 41,
         "period": "Q2",
-        "clock": "7:41",
-        "progress": 0.34,
-        "report": "Second quarter at Golden 1 Center — Sacramento leads Minnesota 32-30 with 7:41 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:47:57-06:00"
+        "clock": "3:57",
+        "progress": 0.42,
+        "report": "Second quarter at Golden 1 Center — Minnesota leads Sacramento 46-41 with 3:57 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:57:52-06:00"
       },
       "mult": {
         "away": 1.55,
@@ -7267,13 +7267,13 @@
       "id": "nba-2026-1210-uta-lal",
       "league": "NBA",
       "live": {
-        "awayScore": 35,
-        "homeScore": 43,
+        "awayScore": 37,
+        "homeScore": 49,
         "period": "Q2",
-        "clock": "10:53",
-        "progress": 0.27,
-        "report": "Second quarter at Crypto.com Arena — Los Angeles leads Utah 43-35 with 10:53 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:47:57-06:00"
+        "clock": "8:42",
+        "progress": 0.32,
+        "report": "Second quarter at Crypto.com Arena — Los Angeles leads Utah 49-37 with 8:42 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:57:52-06:00"
       },
       "mult": {
         "away": 2.5,
@@ -7295,13 +7295,13 @@
       "id": "nba-2026-1210-hou-lac",
       "league": "NBA",
       "live": {
-        "awayScore": 13,
-        "homeScore": 2,
+        "awayScore": 27,
+        "homeScore": 20,
         "period": "Q1",
-        "clock": "9:16",
-        "progress": 0.06,
-        "report": "First quarter at Intuit Dome — Houston leads the LA Clippers 13-2 with 9:16 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:47:57-06:00"
+        "clock": "3:19",
+        "progress": 0.18,
+        "report": "First quarter at Intuit Dome — Houston leads the LA Clippers 27-20 with 3:19 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:57:52-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -14967,6 +14967,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T21:47:57-06:00",
+  "updated": "2026-12-10T21:57:52-06:00",
   "version": 8
 }
