@@ -7199,13 +7199,13 @@
       "id": "nba-2026-1210-den-gsw",
       "league": "NBA",
       "live": {
-        "awayScore": 74,
-        "clock": "3:40",
-        "homeScore": 92,
-        "period": "Q3",
-        "progress": 0.67,
-        "report": "Third quarter at Chase Center — Golden State leads Denver 92-74 with 3:40 left in Q3 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:48:06-06:00"
+        "awayScore": 88,
+        "clock": "11:08",
+        "homeScore": 101,
+        "period": "Q4",
+        "progress": 0.77,
+        "report": "Fourth quarter at Chase Center — Golden State leads Denver 101-88 with 11:08 left in Q4 (ESPN live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:57:43-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -7227,13 +7227,13 @@
       "id": "nba-2026-1210-min-sac",
       "league": "NBA",
       "live": {
-        "awayScore": 66,
-        "clock": "4:23",
-        "homeScore": 65,
+        "awayScore": 81,
+        "clock": "0:10",
+        "homeScore": 73,
         "period": "Q3",
-        "progress": 0.66,
-        "report": "Third quarter at Golden 1 Center — Minnesota leads Sacramento 66-65 with 4:23 left in Q3 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:48:06-06:00"
+        "progress": 0.75,
+        "report": "Third quarter at Golden 1 Center — Minnesota leads Sacramento 81-73 with 10 seconds left in Q3 (ESPN live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:57:43-06:00"
       },
       "mult": {
         "away": 1.55,
@@ -7255,13 +7255,13 @@
       "id": "nba-2026-1210-uta-lal",
       "league": "NBA",
       "live": {
-        "awayScore": 67,
-        "clock": "6:50",
-        "homeScore": 78,
+        "awayScore": 76,
+        "clock": "2:56",
+        "homeScore": 91,
         "period": "Q3",
-        "progress": 0.61,
-        "report": "Third quarter at Crypto.com Arena — Los Angeles leads Utah 78-67 with 6:50 left in Q3 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:48:06-06:00"
+        "progress": 0.69,
+        "report": "Third quarter at Crypto.com Arena — Los Angeles leads Utah 91-76 with 2:56 left in Q3 (ESPN live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:57:43-06:00"
       },
       "mult": {
         "away": 2.5,
@@ -7284,12 +7284,12 @@
       "league": "NBA",
       "live": {
         "awayScore": 70,
-        "clock": "0:00",
+        "clock": "11:57",
         "homeScore": 55,
-        "period": "Q2",
+        "period": "Q3",
         "progress": 0.5,
-        "report": "Halftime at Intuit Dome — Houston leads the LA Clippers 70-55 at halftime (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:48:06-06:00"
+        "report": "Third quarter at Intuit Dome — Houston leads the LA Clippers 70-55 with 11:57 left in Q3 (ESPN live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:57:43-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -14955,6 +14955,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T22:48:06-06:00",
+  "updated": "2026-12-10T22:57:43-06:00",
   "version": 8
 }
