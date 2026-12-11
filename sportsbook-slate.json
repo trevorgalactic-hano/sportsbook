@@ -6790,25 +6790,21 @@
         "reason": "No. 1 seed Louisville is 30-4 and hosts the regional on its own floor in Louisville.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 2,
+        "homeScore": 3,
+        "winner": "home"
+      },
       "home": "Louisville Cardinals",
       "id": "ncaavb-2026-1210-tenn-lou",
       "league": "NCAAVB",
-      "live": {
-        "awayScore": 2,
-        "clock": "—",
-        "homeScore": 2,
-        "period": "Set 5",
-        "progress": 0.95,
-        "report": "Tied 2-2 in sets (Set 1 Louisville 25-17, Set 2 Louisville 25-16, Set 3 Tennessee 25-22, Set 4 Tennessee 25-20); Set 5 Tennessee leads 2-1 on points - NCAA.com game 6645219 + ESPN scoreboard agree live at 17:31 CT; match not final.",
-        "updated": "2026-12-10T17:32:21-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.6,
         "home": 1.5
       },
       "startsAt": "2026-12-10T14:30:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Iowa State Cyclones",
@@ -14876,6 +14872,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T17:32:21-06:00",
+  "updated": "2026-12-10T18:01:39-06:00",
   "version": 8
 }
