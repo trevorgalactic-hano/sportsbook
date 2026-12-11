@@ -6838,25 +6838,21 @@
         "reason": "Orlando is 9-10 to Chicago's 7-12, and the Magic host at the Kia Center.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 106,
+        "homeScore": 101,
+        "winner": "away"
+      },
       "home": "Orlando Magic",
       "id": "nba-2026-1210-chi-orl",
       "league": "NBA",
-      "live": {
-        "awayScore": 103,
-        "clock": "0:14",
-        "homeScore": 101,
-        "period": "Q4",
-        "progress": 0.99,
-        "report": "Fourth quarter at the Kia Center — Chicago leads Orlando 103-101 with 0:14 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:28:26-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.2,
         "home": 1.7
       },
       "startsAt": "2026-12-10T18:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Indiana Pacers",
@@ -6866,25 +6862,21 @@
         "reason": "Indiana is 6-14 and Washington 7-13 — two struggling teams and a pick'em line; Fairy will not fake an edge.",
         "side": "none"
       },
-      "final": null,
+      "final": {
+        "awayScore": 105,
+        "homeScore": 106,
+        "winner": "home"
+      },
       "home": "Washington Wizards",
       "id": "nba-2026-1210-ind-was",
       "league": "NBA",
-      "live": {
-        "awayScore": 99,
-        "clock": "1:42",
-        "homeScore": 100,
-        "period": "Q4",
-        "progress": 0.96,
-        "report": "Fourth quarter at Capital One Arena — Washington leads Indiana 100-99 with 1:42 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:17:21-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.9,
         "home": 1.9
       },
       "startsAt": "2026-12-10T18:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "New York Knicks",
@@ -6894,25 +6886,21 @@
         "reason": "New York is 12-8; Charlotte hosts but the Knicks carry the better record into this newly scheduled game.",
         "side": "away"
       },
-      "final": null,
+      "final": {
+        "awayScore": 114,
+        "homeScore": 103,
+        "winner": "away"
+      },
       "home": "Charlotte Hornets",
       "id": "nba-2026-1210-nyk-cha",
       "league": "NBA",
-      "live": {
-        "awayScore": 102,
-        "clock": "3:48",
-        "homeScore": 98,
-        "period": "Q4",
-        "progress": 0.92,
-        "report": "Fourth quarter at Spectrum Center — New York leads Charlotte 102-98 with 3:48 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:28:26-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.6,
         "home": 2.4
       },
       "startsAt": "2026-12-10T18:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Detroit Pistons",
@@ -6975,13 +6963,13 @@
       "id": "nba-2026-1210-cle-mia",
       "league": "NBA",
       "live": {
-        "awayScore": 70,
-        "clock": "10:50",
-        "homeScore": 110,
+        "awayScore": 80,
+        "clock": "5:33",
+        "homeScore": 124,
         "period": "Q4",
-        "progress": 0.77,
-        "report": "Fourth quarter at Kaseya Center — Miami leads Cleveland 110-70 with 10:50 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:28:26-06:00"
+        "progress": 0.88,
+        "report": "Fourth quarter at Kaseya Center — Miami leads Cleveland 124-80 with 5:33 left in Q4 (ESPN scoreboard live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T20:38:47-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7003,13 +6991,13 @@
       "id": "nba-2026-1210-nop-bkn",
       "league": "NBA",
       "live": {
-        "awayScore": 81,
-        "clock": "11:05",
-        "homeScore": 78,
+        "awayScore": 92,
+        "clock": "6:38",
+        "homeScore": 90,
         "period": "Q4",
-        "progress": 0.77,
-        "report": "Fourth quarter at Barclays Center — New Orleans leads Brooklyn 81-78 with 11:05 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:28:26-06:00"
+        "progress": 0.86,
+        "report": "Fourth quarter at Barclays Center — New Orleans leads Brooklyn 92-90 with 6:38 left in Q4 (ESPN scoreboard live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T20:38:47-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -7031,13 +7019,13 @@
       "id": "nba-2026-1210-tor-mil",
       "league": "NBA",
       "live": {
-        "awayScore": 67,
-        "clock": "9:49",
-        "homeScore": 61,
+        "awayScore": 82,
+        "clock": "5:44",
+        "homeScore": 75,
         "period": "Q3",
-        "progress": 0.55,
-        "report": "Third quarter at Fiserv Forum — Toronto leads Milwaukee 67-61 with 9:49 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:28:26-06:00"
+        "progress": 0.63,
+        "report": "Third quarter at Fiserv Forum — Toronto leads Milwaukee 82-75 with 5:44 left in Q3 (ESPN scoreboard live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T20:38:47-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -7059,13 +7047,13 @@
       "id": "nba-2026-1210-por-dal",
       "league": "NBA",
       "live": {
-        "awayScore": 55,
-        "clock": "0:00",
-        "homeScore": 69,
-        "period": "Q2",
-        "progress": 0.5,
-        "report": "Halftime at American Airlines Center — Dallas leads Portland 69-55 at halftime (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:28:26-06:00"
+        "awayScore": 61,
+        "clock": "9:14",
+        "homeScore": 76,
+        "period": "Q3",
+        "progress": 0.56,
+        "report": "Third quarter at American Airlines Center — Dallas leads Portland 76-61 with 9:14 left in Q3 (ESPN scoreboard live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T20:38:47-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7088,12 +7076,12 @@
       "league": "NFL",
       "live": {
         "awayScore": 0,
-        "clock": "0:24",
+        "clock": "0:00",
         "homeScore": 3,
         "period": "Q2",
-        "progress": 0.49,
-        "report": "Second quarter at Gillette Stadium — New England leads Minnesota 3-0 with 0:24 left in Q2; Minnesota ball 2nd & 15 at its own 18 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:28:26-06:00"
+        "progress": 0.5,
+        "report": "Halftime at Gillette Stadium — New England leads Minnesota 3-0 at halftime (ESPN scoreboard live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T20:38:47-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7115,13 +7103,13 @@
       "id": "nba-2026-1210-okc-phx",
       "league": "NBA",
       "live": {
-        "awayScore": 26,
-        "clock": "2:45",
-        "homeScore": 22,
+        "awayScore": 33,
+        "clock": "0:00",
+        "homeScore": 29,
         "period": "Q1",
-        "progress": 0.19,
-        "report": "First quarter at Mortgage Matchup Center — Oklahoma City leads Phoenix 26-22 with 2:45 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:28:26-06:00"
+        "progress": 0.25,
+        "report": "End of the first quarter at Mortgage Matchup Center — Oklahoma City leads Phoenix 33-29 after Q1 (ESPN scoreboard live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T20:38:47-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -7142,7 +7130,15 @@
       "home": "Florida Gators",
       "id": "ncaavb-2026-1210-byu-fla",
       "league": "NCAAVB",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "—",
+        "homeScore": 0,
+        "period": "S1",
+        "progress": 0.12,
+        "report": "Set 1 in Pittsburgh — BYU leads Florida 13-10 on points in Set 1, sets 0-0 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-10T20:38:47-06:00"
+      },
       "mult": {
         "away": 2.2,
         "home": 1.7
@@ -14956,6 +14952,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T20:28:26-06:00",
+  "updated": "2026-12-10T20:38:47-06:00",
   "version": 8
 }
