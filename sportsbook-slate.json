@@ -7368,9 +7368,9 @@
         "clock": "—",
         "homeScore": 2,
         "period": "S3",
-        "progress": 0.5,
-        "report": "Set 2 final in Lexington — Wisconsin beat Indiana 25-12 in Set 2 after winning Set 1 25-15, sets 0-2, Set 3 next (ESPN scoreboard + NCAA.com live, read this run). Scores provisional.",
-        "updated": "2026-12-11T12:01:09-06:00"
+        "progress": 0.62,
+        "report": "Set 3 in progress in Lexington — Wisconsin leads Indiana 10-7 on points in Set 3 after winning Set 1 25-15 and Set 2 25-12, sets 0-2 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T12:08:45-06:00"
       },
       "mult": {
         "away": 2.4,
@@ -15116,6 +15116,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T12:01:09-06:00",
+  "updated": "2026-12-11T12:08:45-06:00",
   "version": 8
 }
