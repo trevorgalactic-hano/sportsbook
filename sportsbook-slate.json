@@ -7006,25 +7006,20 @@
         "reason": "Milwaukee is 3-18, the league's coldest start; Toronto is 8-11 and the steadier side on the road.",
         "side": "away"
       },
-      "final": null,
+      "final": {
+        "awayScore": 130,
+        "homeScore": 119,
+        "winner": "away"
+      },
       "home": "Milwaukee Bucks",
       "id": "nba-2026-1210-tor-mil",
       "league": "NBA",
-      "live": {
-        "awayScore": 127,
-        "homeScore": 116,
-        "period": "Q4",
-        "clock": "1:15",
-        "progress": 0.97,
-        "report": "Fourth quarter at Fiserv Forum — Toronto leads Milwaukee 127-116 with 1:15 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:27:46-06:00"
-      },
       "mult": {
         "away": 1.6,
         "home": 2.4
       },
       "startsAt": "2026-12-10T19:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Portland Trail Blazers",
@@ -7039,13 +7034,13 @@
       "id": "nba-2026-1210-por-dal",
       "league": "NBA",
       "live": {
-        "awayScore": 90,
-        "homeScore": 110,
+        "awayScore": 93,
+        "homeScore": 123,
         "period": "Q4",
-        "clock": "5:49",
-        "progress": 0.88,
-        "report": "Fourth quarter at American Airlines Center — Dallas leads Portland 110-90 with 5:49 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:27:46-06:00"
+        "clock": "1:05",
+        "progress": 0.98,
+        "report": "Fourth quarter at American Airlines Center — Dallas leads Portland 123-93 with 1:05 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:37:53-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7068,12 +7063,12 @@
       "league": "NFL",
       "live": {
         "awayScore": 7,
-        "homeScore": 3,
-        "period": "Q3",
-        "clock": "0:50",
-        "progress": 0.74,
-        "report": "Third quarter at Gillette Stadium — Minnesota leads New England 7-3 with 0:50 left in Q3, Minnesota ball 3rd & 3 at the Minnesota 38 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:27:46-06:00"
+        "homeScore": 6,
+        "period": "Q4",
+        "clock": "14:34",
+        "progress": 0.76,
+        "report": "Fourth quarter at Gillette Stadium — Minnesota leads New England 7-6 with 14:34 left in Q4, Minnesota ball 3rd & 8 at the Minnesota 28 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:37:53-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7095,13 +7090,13 @@
       "id": "nba-2026-1210-okc-phx",
       "league": "NBA",
       "live": {
-        "awayScore": 59,
-        "homeScore": 57,
-        "period": "Q2",
-        "clock": "0:00",
-        "progress": 0.5,
-        "report": "Halftime at Mortgage Matchup Center — Oklahoma City leads Phoenix 59-57 at the half (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:27:46-06:00"
+        "awayScore": 64,
+        "homeScore": 66,
+        "period": "Q3",
+        "clock": "8:49",
+        "progress": 0.57,
+        "report": "Third quarter at Mortgage Matchup Center — Phoenix leads Oklahoma City 66-64 with 8:49 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:37:53-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -7220,13 +7215,13 @@
       "id": "nba-2026-1210-den-gsw",
       "league": "NBA",
       "live": {
-        "awayScore": 16,
-        "homeScore": 23,
+        "awayScore": 26,
+        "homeScore": 35,
         "period": "Q1",
-        "clock": "4:06",
-        "progress": 0.16,
-        "report": "First quarter at Chase Center — Golden State leads Denver 23-16 with 4:06 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:27:46-06:00"
+        "clock": "0:30",
+        "progress": 0.24,
+        "report": "First quarter at Chase Center — Golden State leads Denver 35-26 with 0:30 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:37:53-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -7248,13 +7243,13 @@
       "id": "nba-2026-1210-min-sac",
       "league": "NBA",
       "live": {
-        "awayScore": 15,
-        "homeScore": 13,
-        "period": "Q1",
-        "clock": "3:58",
-        "progress": 0.17,
-        "report": "First quarter at Golden 1 Center — Minnesota leads Sacramento 15-13 with 3:58 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:27:46-06:00"
+        "awayScore": 22,
+        "homeScore": 26,
+        "period": "Q2",
+        "clock": "11:40",
+        "progress": 0.26,
+        "report": "Second quarter at Golden 1 Center — Sacramento leads Minnesota 26-22 with 11:40 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:37:53-06:00"
       },
       "mult": {
         "away": 1.55,
@@ -7276,13 +7271,13 @@
       "id": "nba-2026-1210-uta-lal",
       "league": "NBA",
       "live": {
-        "awayScore": 16,
-        "homeScore": 20,
+        "awayScore": 22,
+        "homeScore": 27,
         "period": "Q1",
-        "clock": "6:11",
-        "progress": 0.12,
-        "report": "First quarter at Crypto.com Arena — Los Angeles leads Utah 20-16 with 6:11 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T21:27:46-06:00"
+        "clock": "3:04",
+        "progress": 0.19,
+        "report": "First quarter at Crypto.com Arena — Los Angeles leads Utah 27-22 with 3:04 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:37:53-06:00"
       },
       "mult": {
         "away": 2.5,
@@ -14968,6 +14963,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T21:27:46-06:00",
+  "updated": "2026-12-10T21:37:53-06:00",
   "version": 8
 }
