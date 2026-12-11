@@ -7271,13 +7271,13 @@
       "id": "nba-2026-1210-hou-lac",
       "league": "NBA",
       "live": {
-        "awayScore": 116,
-        "clock": "4:03",
-        "homeScore": 101,
+        "awayScore": 124,
+        "clock": "1:04",
+        "homeScore": 111,
         "period": "Q4",
-        "progress": 0.92,
-        "report": "Fourth quarter at Intuit Dome — Houston leads the LA Clippers 116-101 with 4:03 left in Q4 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T23:48:30-06:00"
+        "progress": 0.98,
+        "report": "Fourth quarter at Intuit Dome — Houston leads the LA Clippers 124-111 with 1:04 left in Q4; Baba Miller makes free throw 1 of 2 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T23:57:47-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -14943,6 +14943,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T23:48:30-06:00",
+  "updated": "2026-12-10T23:57:47-06:00",
   "version": 8
 }
