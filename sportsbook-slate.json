@@ -2,7 +2,7 @@
   "athletes": [
     {
       "affiliation": "Green Bay Packers",
-      "focus": "Week 14 vs Buffalo — limited Wednesday (finger/ankle), expected to play",
+      "focus": "Week 14 vs Buffalo — limited Wednesday and Thursday (finger/ankle), expected to play",
       "name": "Josh Jacobs",
       "sport": "NFL · Running Back",
       "updates": [
@@ -65,6 +65,11 @@
           "date": "Dec 9, 2026",
           "source": "RotoBaller — Josh Jacobs limited on Wednesday (Dec 9, 2026) + Packers Wire (USA Today) — First injury report for Packers and Bills in Week 14 (Dec 9, 2026)",
           "text": "Limited in Wednesday's walkthrough with a new ankle injury picked up in the Saints win, on top of the surgically repaired right ring finger (listed finger/ankle). Reports expect him to play Sunday night against Buffalo, but the ankle is a new watch item on top of the completed finger comeback. Developing."
+        },
+        {
+          "date": "Dec 10, 2026",
+          "source": "RotoWire — Jacobs limited Thursday (Dec 10, 2026) + NBC Sports player news (Dec 10, 2026)",
+          "text": "Limited for a second straight day on Thursday (finger/ankle). Per ESPN's Rob Demovsky, his surgically repaired right ring finger was stepped on late in the Saints win, but Jacobs expressed confidence it will not affect him; the expectation remains that he leads the Green Bay backfield Sunday night against Buffalo. Developing."
         }
       ]
     },
@@ -7407,6 +7412,26 @@
       "status": "open"
     },
     {
+      "away": "Michigan Wolverines",
+      "fairy": {
+        "confidence": "Fairy's lean",
+        "otherWay": "No. 16 Maryland is 8-2 at home in the Xfinity Center Whiteout, and this is the Terps' third shot at a ranked titan — a home crowd in a conference opener is the other way.",
+        "reason": "No. 2 Michigan is 10-0 and opens Big Ten play on the road — the Wolverines' closest win all season is still 11 points (over UConn).",
+        "side": "away"
+      },
+      "final": null,
+      "home": "Maryland Terrapins",
+      "id": "ncaaw-2026-1211-mich-md",
+      "league": "NCAAW",
+      "live": null,
+      "mult": {
+        "away": 1.6,
+        "home": 2.4
+      },
+      "startsAt": "2026-12-11T18:00:00-06:00",
+      "status": "open"
+    },
+    {
       "away": "Tennessee Volunteers",
       "fairy": {
         "confidence": "Fairy's lean",
@@ -7489,6 +7514,26 @@
       "status": "open"
     },
     {
+      "away": "Oklahoma State Cowgirls",
+      "fairy": {
+        "confidence": "Fairy's lean",
+        "otherWay": "It is Bedlam on a neutral floor — the Cowgirls play this rivalry like a season unto itself, and one hot morning in Oklahoma City is the other way.",
+        "reason": "No. 21 Oklahoma is the ranked side in the Bedlam meeting at the Paycom Center in Oklahoma City (ESPN2, noon ET).",
+        "side": "home"
+      },
+      "final": null,
+      "home": "Oklahoma Sooners",
+      "id": "ncaaw-2026-1212-okst-okla",
+      "league": "NCAAW",
+      "live": null,
+      "mult": {
+        "away": 2.3,
+        "home": 1.65
+      },
+      "startsAt": "2026-12-12T11:00:00-06:00",
+      "status": "open"
+    },
+    {
       "away": "Chelsea",
       "drawMult": 3.4,
       "fairy": {
@@ -7508,6 +7553,26 @@
         "home": 1.8
       },
       "startsAt": "2026-12-12T11:30:00-06:00",
+      "status": "open"
+    },
+    {
+      "away": "Tennessee Lady Volunteers",
+      "fairy": {
+        "confidence": "Fairy's lean",
+        "otherWay": "Tennessee arrives 10-2, better on paper than UConn's 7-4 — the Lady Vols' record and this rivalry's history are the other way.",
+        "reason": "No. 6/7 UConn hosts the renewed home-and-home at PeoplesBank Arena in Hartford on FOX — the Huskies have won three straight at home.",
+        "side": "home"
+      },
+      "final": null,
+      "home": "UConn Huskies",
+      "id": "ncaaw-2026-1212-tenn-uconn",
+      "league": "NCAAW",
+      "live": null,
+      "mult": {
+        "away": 2.4,
+        "home": 1.6
+      },
+      "startsAt": "2026-12-12T13:30:00-06:00",
       "status": "open"
     },
     {
@@ -7608,6 +7673,26 @@
         "away": 3.2,
         "draw": 3.4,
         "home": 1.85
+      },
+      "startsAt": "2026-12-12T17:30:00-06:00",
+      "status": "open"
+    },
+    {
+      "away": "Florida Gators",
+      "fairy": {
+        "confidence": "Fairy's lean",
+        "otherWay": "Florida is in its first regional final since 2020 and swept a 27-2 BYU side — a Gators team playing that clean is the other way.",
+        "reason": "No. 1 seed Pittsburgh hosts the regional final at the Petersen Events Center and swept Kansas in the semifinal; Florida swept BYU to get here.",
+        "side": "home"
+      },
+      "final": null,
+      "home": "Pittsburgh Panthers",
+      "id": "ncaavb-2026-1212-fla-pitt",
+      "league": "NCAAVB",
+      "live": null,
+      "mult": {
+        "away": 2.3,
+        "home": 1.65
       },
       "startsAt": "2026-12-12T17:30:00-06:00",
       "status": "open"
@@ -7770,6 +7855,26 @@
         "away": 3.4,
         "draw": 3.5,
         "home": 1.8
+      },
+      "startsAt": "2026-12-12T20:00:00-06:00",
+      "status": "open"
+    },
+    {
+      "away": "SMU Mustangs",
+      "fairy": {
+        "confidence": "Fairy's lean",
+        "otherWay": "SMU has already won one five-setter this week and took the second round in five too — a Mustangs team that lives in fifth sets is the other way.",
+        "reason": "No. 1 seed Louisville hosts at Freedom Hall and survived Tennessee in five sets in the semifinal; SMU needed five to beat Arizona State.",
+        "side": "home"
+      },
+      "final": null,
+      "home": "Louisville Cardinals",
+      "id": "ncaavb-2026-1212-smu-lou",
+      "league": "NCAAVB",
+      "live": null,
+      "mult": {
+        "away": 2.3,
+        "home": 1.65
       },
       "startsAt": "2026-12-12T20:00:00-06:00",
       "status": "open"
@@ -8416,6 +8521,26 @@
       "mult": {
         "away": 1.55,
         "home": 2.5
+      },
+      "startsAt": "2026-12-13T17:00:00-06:00",
+      "status": "open"
+    },
+    {
+      "away": "NC State Wolfpack",
+      "fairy": {
+        "confidence": "too close to call",
+        "otherWay": "Somebody wins Tobacco Road by a possession and makes it look obvious afterward. It always looks obvious afterward.",
+        "reason": "Both teams are 9-3 in the ACC opener at Carmichael Arena on ESPN (6 p.m. ET) — the published prediction line splits them by a single point, and so does this board.",
+        "side": "none"
+      },
+      "final": null,
+      "home": "North Carolina Tar Heels",
+      "id": "ncaaw-2026-1213-ncst-unc",
+      "league": "NCAAW",
+      "live": null,
+      "mult": {
+        "away": 1.9,
+        "home": 1.9
       },
       "startsAt": "2026-12-13T17:00:00-06:00",
       "status": "open"
@@ -14603,11 +14728,34 @@
       "Pass 1 daily reconciliation (Dec 10, 2026): Mountainwatch — Australians Spread Across World Cup Tour This Week (read Dec 10, 2026) — Scotty James crashed on his first Secret Garden halfpipe qualifying run (Dec 9), did not start his second run and missed Friday's final; he was removed from the event's priced contenders and rank table (placed bets keep their frozen terms and settle on the verified winner's name), and his roster update was appended. The event's qualifier block stays pending — the official qualifier start list was never read by name, so no qualifier names were ever priced",
       "Pass 1 daily reconciliation (Dec 10, 2026): RotoBaller (Dec 9, 2026) + Packers Wire (USA Today) first Week 14 injury report (Dec 9, 2026) — Josh Jacobs athlete update appended (limited Wednesday, finger/ankle — a new ankle injury from the Saints win on top of the repaired finger; expected to play Sunday night vs Buffalo; developing)",
       "Pass 1 daily reconciliation (Dec 10, 2026): IndyStandard (Dec 9, 2026) + NBC Sports NBA Cup Final how-to-watch (Dec 10, 2026) — NBA Cup championship verified on the board (San Antonio at Boston, Fri Dec 11, 19:00 CT, Hinkle Fieldhouse); Spurs injuries to Dylan Harper (ankle) and Keldon Johnson (hamstring) from the semifinal ride the news desk as developing",
-      "Pass 1 daily reconciliation (Dec 10, 2026): Sportradar NCAA Women upcoming list + PodiumOracle NCAAW forecasts (read Dec 10, 2026) — no ranked-vs-ranked NCAAW feature runs Dec 10-11 (the ranked teams face unranked opponents), so no women's game was seeded; the Dec 19-20 ranked features stand on the board"
+      "Pass 1 daily reconciliation (Dec 10, 2026): Sportradar NCAA Women upcoming list + PodiumOracle NCAAW forecasts (read Dec 10, 2026) — no ranked-vs-ranked NCAAW feature runs Dec 10-11 (the ranked teams face unranked opponents), so no women's game was seeded; the Dec 19-20 ranked features stand on the board",
+      "Pass 1 daily reconciliation (Dec 11, 2026): NCAA.com official bracket + AVCA broadcasts + ChannelTonight + Sync2Cal + The Platinum Board (all read Dec 11, 2026) — Dec 10 volleyball regional semifinal results (Pitt 3-0 Kansas, Florida 3-0 BYU, SMU 3-2 Arizona State, Louisville 3-2 Tennessee) set the Dec 12 regional finals, seeded this pass: Florida at Pittsburgh (Dec 12, 17:30 CT, ESPN2) and SMU at Louisville (Dec 12, 20:00 CT, ESPN2); Sunday's Lincoln/Lexington finals await Friday's semifinals and were not seeded",
+      "Pass 1 daily reconciliation (Dec 11, 2026): ESPN Press Room women's Dec 9-15 release + 506 Sports Week 6 + SEC Sports schedule + OnePageSeason women's TV list (all read Dec 11, 2026) — four NCAAW features seeded: No. 2 Michigan at No. 16 Maryland (Dec 11, 18:00 CT, NBCSN), Oklahoma State vs No. 21 Oklahoma in Oklahoma City (Dec 12, 11:00 CT, ESPN2), Tennessee at No. 6/7 UConn (Dec 12, 13:30 CT, FOX), NC State at North Carolina (Dec 13, 17:00 CT, ESPN)",
+      "Pass 1 daily reconciliation (Dec 11, 2026): Sportradar NBA fixtures + NBA-Schedule.net + OnePageSeason NFL schedule + PremierLeague.com fixtures + FullTime.Media PL weekend guide (all read Dec 11, 2026) — NBA Dec 11-14 (Cup final Dec 11; 8 games Dec 12; 6 Dec 13; 11 Dec 14), NFL Week 15 (13 games Sun Dec 13 + PIT at JAX Mon Dec 14; Thu Dec 10 MIN at NE was Week 14), and the Premier League Dec 12-14 featured board all match the slate with no moves or stale games; NCAAM Dec 12-13 ranked-vs-ranked features (St. John's-Alabama, Louisville-Kentucky, Miami-Texas, Nebraska-Missouri, Kansas-UConn, Gonzaga-Creighton, USC-Texas Tech, LSU-Houston) verified against FanSided / ESPN Press Room / WhatChannelTonight Dec 8-14 guide, all already on the board",
+      "Pass 1 daily reconciliation (Dec 11, 2026): Golf.com + Golfweek Grant Thornton Round 1 tee sheet (read Dec 11, 2026) — first tee Fri Dec 11 09:00 ET at Tiburón; the board's six featured teams are all real tee-sheet teams (Korda & Brennan and defending champions Coughlin & Novak share the 10:45 a.m. ET final group; Ko & Brown 10:15 a.m. ET), so no field correction was needed; the Dec 10 note's Kupcho/Novak pairing does not appear on the published tee sheet — Kupcho pairs with Gotterup (10:30 a.m. ET), a team outside the board's featured six, and no board game carried the wrong pairing",
+      "Pass 1 daily reconciliation (Dec 11, 2026): RotoWire (Dec 10, 2026) + NBC Sports (Dec 10, 2026) + FantasyPros (Dec 10, 2026) — Josh Jacobs athlete update appended (limited Wednesday and Thursday, finger/ankle; finger stepped on in the Saints win per Rob Demovsky; expected to play Sunday night vs Buffalo; developing)"
     ],
-    "updated": "2026-12-10T09:06:00-06:00"
+    "updated": "2026-12-11T09:04:13-06:00"
   },
   "news": [
+    {
+      "body": "Thursday's regional semifinals set Saturday's first two Elite Eight matches, and both are on the board: No. 2 Florida at No. 1 Pittsburgh (6:30 p.m. ET, ESPN2, Petersen Events Center) after Pitt swept Kansas and Florida swept BYU, and No. 2 SMU at No. 1 Louisville (9 p.m. ET, ESPN2, Freedom Hall) after both hosts' semifinal winners went five sets. Sunday's Lincoln and Lexington finals (1 and 3:30 p.m. ET, ABC) join the board once Friday's semifinals set them.",
+      "date": "Dec 11, 2026",
+      "developing": false,
+      "gameId": null,
+      "headline": "Volleyball regional finals are set — Florida at Pitt and SMU at Louisville join the board for Saturday",
+      "id": "news-2026-1211-vb-regional-finals",
+      "source": "AVCA volleyball broadcasts (Dec 12 listings) + ChannelTonight NCAA volleyball TV schedule + The Platinum Board Sweet 16 scores / Elite Eight matchups (Dec 11, 2026); all read Dec 11, 2026"
+    },
+    {
+      "body": "Four national-TV women's features join the board: No. 2 Michigan (10-0) at No. 16 Maryland in the Big Ten opener Friday (7 p.m. ET, NBCSN/Peacock); Oklahoma State vs. No. 21 Oklahoma in Bedlam at the Paycom Center (Saturday noon ET, ESPN2) and Tennessee (10-2) at No. 6/7 UConn (Saturday 2:30 p.m. ET, FOX, PeoplesBank Arena); and NC State at North Carolina in the ACC opener Sunday (6 p.m. ET, ESPN, Carmichael Arena) with both teams 9-3.",
+      "date": "Dec 11, 2026",
+      "developing": false,
+      "gameId": null,
+      "headline": "Women's weekend joins the board — Michigan at Maryland tonight, Bedlam and Tennessee at UConn Saturday, Tobacco Road Sunday",
+      "id": "news-2026-1211-ncaaw-weekend",
+      "source": "ESPN Press Room — women's coverage Dec 9-15 (Dec 9, 2026) + NBC Sports / Michigan Athletics (mgoblue.com, Dec 9, 2026) + Tennessee Athletics preview (Dec 10, 2026) + ESPN commentators schedule (Dec 2026); all read Dec 11, 2026"
+    },
     {
       "body": "San Antonio lost Dylan Harper (ankle) and Keldon Johnson (hamstring) during Tuesday's semifinal win at Memphis; both were set for further testing on Wednesday before the team flew to Indianapolis for Friday's NBA Cup championship against Boston at Hinkle Fieldhouse (19:00 CT, Prime Video). Their availability for the final is undecided. Developing.",
       "date": "Dec 10, 2026",
@@ -14960,6 +15108,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T07:08:39-06:00",
+  "updated": "2026-12-11T09:04:13-06:00",
   "version": 8
 }
