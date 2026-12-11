@@ -7411,7 +7411,15 @@
       "home": "Penn State Nittany Lions",
       "id": "ncaavb-2026-1211-ore-psu",
       "league": "NCAAVB",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "—",
+        "homeScore": 0,
+        "period": "S1",
+        "progress": 0.05,
+        "report": "Set 1 in progress in Lincoln — Penn State leads Oregon 7-1 on points in Set 1, sets 0-0 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T17:38:42-06:00"
+      },
       "mult": {
         "away": 2.2,
         "home": 1.7
@@ -15116,6 +15124,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T14:58:47-06:00",
+  "updated": "2026-12-11T17:38:42-06:00",
   "version": 8
 }
