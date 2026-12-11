@@ -7077,25 +7077,21 @@
         "reason": "Oklahoma City and Phoenix sit within a game of each other in the West — a pick'em line in Phoenix, and Fairy calls it that way.",
         "side": "none"
       },
-      "final": null,
+      "final": {
+        "awayScore": 123,
+        "homeScore": 104,
+        "winner": "away"
+      },
       "home": "Phoenix Suns",
       "id": "nba-2026-1210-okc-phx",
       "league": "NBA",
-      "live": {
-        "awayScore": 120,
-        "clock": "0:59",
-        "homeScore": 104,
-        "period": "Q4",
-        "progress": 0.98,
-        "report": "Fourth quarter at Mortgage Matchup Center — Oklahoma City leads Phoenix 120-104 with 0:59 left in Q4 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:27:21-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.9,
         "home": 1.9
       },
       "startsAt": "2026-12-10T20:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "BYU Cougars",
@@ -7203,13 +7199,13 @@
       "id": "nba-2026-1210-den-gsw",
       "league": "NBA",
       "live": {
-        "awayScore": 55,
-        "clock": "10:53",
-        "homeScore": 66,
+        "awayScore": 67,
+        "clock": "6:30",
+        "homeScore": 84,
         "period": "Q3",
-        "progress": 0.52,
-        "report": "Third quarter at Chase Center — Golden State leads Denver 66-55 with 10:53 left in Q3 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:27:21-06:00"
+        "progress": 0.61,
+        "report": "Third quarter at Chase Center — Golden State leads Denver 84-67 with 6:30 left in Q3 (ESPN live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:38:03-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -7231,13 +7227,13 @@
       "id": "nba-2026-1210-min-sac",
       "league": "NBA",
       "live": {
-        "awayScore": 52,
-        "clock": "9:28",
-        "homeScore": 54,
+        "awayScore": 58,
+        "clock": "6:49",
+        "homeScore": 61,
         "period": "Q3",
-        "progress": 0.55,
-        "report": "Third quarter at Golden 1 Center — Sacramento leads Minnesota 54-52 with 9:28 left in Q3 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:27:21-06:00"
+        "progress": 0.61,
+        "report": "Third quarter at Golden 1 Center — Sacramento leads Minnesota 61-58 with 6:49 left in Q3 (ESPN live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:38:03-06:00"
       },
       "mult": {
         "away": 1.55,
@@ -7260,12 +7256,12 @@
       "league": "NBA",
       "live": {
         "awayScore": 64,
-        "clock": "0:00",
-        "homeScore": 62,
-        "period": "Q2",
-        "progress": 0.5,
-        "report": "Halftime at Crypto.com Arena — Utah leads Los Angeles 64-62 at the half (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:27:21-06:00"
+        "clock": "9:46",
+        "homeScore": 67,
+        "period": "Q3",
+        "progress": 0.55,
+        "report": "Third quarter at Crypto.com Arena — Los Angeles leads Utah 67-64 with 9:46 left in Q3 (ESPN live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:38:03-06:00"
       },
       "mult": {
         "away": 2.5,
@@ -7287,13 +7283,13 @@
       "id": "nba-2026-1210-hou-lac",
       "league": "NBA",
       "live": {
-        "awayScore": 52,
-        "clock": "5:44",
-        "homeScore": 41,
+        "awayScore": 66,
+        "clock": "1:23",
+        "homeScore": 49,
         "period": "Q2",
-        "progress": 0.38,
-        "report": "Second quarter at Intuit Dome — Houston leads the LA Clippers 52-41 with 5:44 left in Q2 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:27:21-06:00"
+        "progress": 0.47,
+        "report": "Second quarter at Intuit Dome — Houston leads the LA Clippers 66-49 with 1:23 left in Q2 (ESPN live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:38:03-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -14959,6 +14955,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T22:27:21-06:00",
+  "updated": "2026-12-10T22:38:03-06:00",
   "version": 8
 }
