@@ -7059,12 +7059,12 @@
       "league": "NFL",
       "live": {
         "awayScore": 10,
+        "clock": "1:10",
         "homeScore": 9,
         "period": "Q4",
-        "clock": "3:41",
-        "progress": 0.94,
-        "report": "Fourth quarter at Gillette Stadium — Minnesota leads New England 10-9 with 3:41 left in Q4, New England ball 1st & 10 at its own 20 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:08:05-06:00"
+        "progress": 0.98,
+        "report": "Fourth quarter at Gillette Stadium — Minnesota leads New England 10-9 with 1:10 left in Q4, New England ball 1st & 10 at its own 28 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:18:11-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7086,13 +7086,13 @@
       "id": "nba-2026-1210-okc-phx",
       "league": "NBA",
       "live": {
-        "awayScore": 99,
-        "homeScore": 85,
+        "awayScore": 110,
+        "clock": "5:35",
+        "homeScore": 92,
         "period": "Q4",
-        "clock": "9:17",
-        "progress": 0.81,
-        "report": "Fourth quarter at Mortgage Matchup Center — Oklahoma City leads Phoenix 99-85 with 9:17 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:08:05-06:00"
+        "progress": 0.88,
+        "report": "Fourth quarter at Mortgage Matchup Center — Oklahoma City leads Phoenix 110-92 with 5:35 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:18:11-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -7109,25 +7109,21 @@
         "reason": "No. 2 seed Florida is 25-3 and survived a five-set fight with Stanford to reach its 31st regional semifinal.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 0,
+        "homeScore": 3,
+        "winner": "home"
+      },
       "home": "Florida Gators",
       "id": "ncaavb-2026-1210-byu-fla",
       "league": "NCAAVB",
-      "live": {
-        "awayScore": 0,
-        "homeScore": 2,
-        "period": "S3",
-        "clock": "—",
-        "progress": 0.75,
-        "report": "Third set in Pittsburgh — Florida leads BYU 2-0 in sets (25-20, 25-14) with Set 3 underway (Gainesville Sun + NCAA.com live, read this run). One published results list (USA TODAY) already shows a 3-0 Florida final, but it is not triple-verified yet, so the match stays live. Scores provisional.",
-        "updated": "2026-12-10T22:08:05-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.2,
         "home": 1.7
       },
       "startsAt": "2026-12-10T20:30:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "contenders": [
@@ -7211,13 +7207,13 @@
       "id": "nba-2026-1210-den-gsw",
       "league": "NBA",
       "live": {
-        "awayScore": 53,
-        "homeScore": 59,
+        "awayScore": 55,
+        "clock": "0:00",
+        "homeScore": 61,
         "period": "Q2",
-        "clock": "1:27",
-        "progress": 0.47,
-        "report": "Second quarter at Chase Center — Golden State leads Denver 59-53 with 1:27 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:08:05-06:00"
+        "progress": 0.5,
+        "report": "Halftime at Chase Center — Golden State leads Denver 61-55 at the half (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:18:11-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -7240,12 +7236,12 @@
       "league": "NBA",
       "live": {
         "awayScore": 52,
+        "clock": "0:00",
         "homeScore": 50,
         "period": "Q2",
-        "clock": "0:01",
         "progress": 0.5,
-        "report": "Second quarter at Golden 1 Center — Minnesota leads Sacramento 52-50 with 0:01 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:08:05-06:00"
+        "report": "Halftime at Golden 1 Center — Minnesota leads Sacramento 52-50 at the half (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:18:11-06:00"
       },
       "mult": {
         "away": 1.55,
@@ -7267,13 +7263,13 @@
       "id": "nba-2026-1210-uta-lal",
       "league": "NBA",
       "live": {
-        "awayScore": 49,
-        "homeScore": 55,
+        "awayScore": 62,
+        "clock": "0:04",
+        "homeScore": 60,
         "period": "Q2",
-        "clock": "4:36",
-        "progress": 0.4,
-        "report": "Second quarter at Crypto.com Arena — Los Angeles leads Utah 55-49 with 4:36 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:08:05-06:00"
+        "progress": 0.5,
+        "report": "Second quarter at Crypto.com Arena — Utah leads Los Angeles 62-60 with 0:04 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:18:11-06:00"
       },
       "mult": {
         "away": 2.5,
@@ -7295,13 +7291,13 @@
       "id": "nba-2026-1210-hou-lac",
       "league": "NBA",
       "live": {
-        "awayScore": 40,
-        "homeScore": 28,
-        "period": "Q1",
-        "clock": "0:00",
-        "progress": 0.25,
-        "report": "End of the first quarter at Intuit Dome — Houston leads the LA Clippers 40-28 after one quarter (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T22:08:05-06:00"
+        "awayScore": 48,
+        "clock": "9:08",
+        "homeScore": 35,
+        "period": "Q2",
+        "progress": 0.31,
+        "report": "Second quarter at Intuit Dome — Houston leads the LA Clippers 48-35 with 9:08 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T22:18:11-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -14967,6 +14963,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T22:08:05-06:00",
+  "updated": "2026-12-10T22:18:11-06:00",
   "version": 8
 }
