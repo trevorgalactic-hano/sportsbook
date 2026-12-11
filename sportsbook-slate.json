@@ -7242,25 +7242,21 @@
         "reason": "The Lakers are 16-4, second in the West; Utah hosts but carries one of the league's coldest records.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 120,
+        "homeScore": 119,
+        "winner": "away"
+      },
       "home": "Los Angeles Lakers",
       "id": "nba-2026-1210-uta-lal",
       "league": "NBA",
-      "live": {
-        "awayScore": 113,
-        "clock": "0:11",
-        "homeScore": 118,
-        "period": "Q4",
-        "progress": 0.99,
-        "report": "Fourth quarter at Crypto.com Arena — Los Angeles leads Utah 118-113 with 0:11 left in Q4 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T23:37:45-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.5,
         "home": 1.55
       },
       "startsAt": "2026-12-10T21:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Houston Rockets",
@@ -7275,13 +7271,13 @@
       "id": "nba-2026-1210-hou-lac",
       "league": "NBA",
       "live": {
-        "awayScore": 98,
-        "clock": "8:35",
-        "homeScore": 87,
+        "awayScore": 116,
+        "clock": "4:03",
+        "homeScore": 101,
         "period": "Q4",
-        "progress": 0.82,
-        "report": "Fourth quarter at Intuit Dome — Houston leads the LA Clippers 98-87 with 8:35 left in Q4 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T23:37:45-06:00"
+        "progress": 0.92,
+        "report": "Fourth quarter at Intuit Dome — Houston leads the LA Clippers 116-101 with 4:03 left in Q4 (ESPN live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T23:48:30-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -14947,6 +14943,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T23:37:45-06:00",
+  "updated": "2026-12-10T23:48:30-06:00",
   "version": 8
 }
