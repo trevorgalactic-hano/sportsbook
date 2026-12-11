@@ -7383,25 +7383,21 @@
         "reason": "No. 1 seed Kentucky hosts the Lexington regional at Memorial Coliseum after sweeping Furman.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 0,
+        "homeScore": 3,
+        "winner": "home"
+      },
       "home": "Kentucky Wildcats",
       "id": "ncaavb-2026-1211-pur-uk",
       "league": "NCAAVB",
-      "live": {
-        "awayScore": 0,
-        "homeScore": 2,
-        "period": "S3",
-        "clock": "—",
-        "progress": 0.82,
-        "report": "Set 3 in progress in Lexington — Kentucky leads Purdue 23-22 on points in Set 3 after Kentucky won Set 1 25-23 and Set 2 25-22; Kentucky leads 2-0 in sets (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T14:48:01-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.6,
         "home": 1.5
       },
       "startsAt": "2026-12-11T13:30:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Oregon Ducks",
@@ -15120,6 +15116,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T14:48:01-06:00",
+  "updated": "2026-12-11T14:58:47-06:00",
   "version": 8
 }
