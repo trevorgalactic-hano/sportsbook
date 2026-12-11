@@ -6987,13 +6987,13 @@
       "id": "nba-2026-1210-nop-bkn",
       "league": "NBA",
       "live": {
-        "awayScore": 108,
-        "homeScore": 108,
-        "period": "Q4",
-        "clock": "0:00",
+        "awayScore": 113,
+        "homeScore": 116,
+        "period": "OT",
+        "clock": "1:03",
         "progress": 0.98,
-        "report": "End of regulation at Barclays Center — New Orleans and Brooklyn tied 108-108, heading to overtime (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:58:29-06:00"
+        "report": "Overtime at Barclays Center — Brooklyn leads New Orleans 116-113 with 1:03 left in OT (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:07:54-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -7015,13 +7015,13 @@
       "id": "nba-2026-1210-tor-mil",
       "league": "NBA",
       "live": {
-        "awayScore": 101,
-        "homeScore": 91,
+        "awayScore": 112,
+        "homeScore": 103,
         "period": "Q4",
-        "clock": "11:30",
-        "progress": 0.76,
-        "report": "Fourth quarter at Fiserv Forum — Toronto leads Milwaukee 101-91 with 11:30 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:58:29-06:00"
+        "clock": "7:05",
+        "progress": 0.85,
+        "report": "Fourth quarter at Fiserv Forum — Toronto leads Milwaukee 112-103 with 7:05 left in Q4 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:07:54-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -7043,13 +7043,13 @@
       "id": "nba-2026-1210-por-dal",
       "league": "NBA",
       "live": {
-        "awayScore": 67,
-        "homeScore": 91,
+        "awayScore": 77,
+        "homeScore": 101,
         "period": "Q3",
-        "clock": "4:05",
-        "progress": 0.66,
-        "report": "Third quarter at American Airlines Center — Dallas leads Portland 91-67 with 4:05 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:58:29-06:00"
+        "clock": "0:00",
+        "progress": 0.75,
+        "report": "End of the third quarter at American Airlines Center — Dallas leads Portland 101-77 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:07:54-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7074,10 +7074,10 @@
         "awayScore": 0,
         "homeScore": 3,
         "period": "Q3",
-        "clock": "11:05",
-        "progress": 0.57,
-        "report": "Third quarter at Gillette Stadium — New England leads Minnesota 3-0 with 11:05 left in Q3, Patriots ball 1st & 10 at their 19 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:58:29-06:00"
+        "clock": "6:56",
+        "progress": 0.63,
+        "report": "Third quarter at Gillette Stadium — New England leads Minnesota 3-0 with 6:56 left in Q3, Minnesota ball 2nd & 7 at the New England 12 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:07:54-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7099,13 +7099,13 @@
       "id": "nba-2026-1210-okc-phx",
       "league": "NBA",
       "live": {
-        "awayScore": 52,
-        "homeScore": 42,
+        "awayScore": 54,
+        "homeScore": 50,
         "period": "Q2",
-        "clock": "4:46",
-        "progress": 0.4,
-        "report": "Second quarter at Mortgage Matchup Center — Oklahoma City leads Phoenix 52-42 with 4:46 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T20:58:29-06:00"
+        "clock": "2:24",
+        "progress": 0.45,
+        "report": "Second quarter at Mortgage Matchup Center — Oklahoma City leads Phoenix 54-50 with 2:24 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T21:07:54-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -14948,6 +14948,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T20:58:29-06:00",
+  "updated": "2026-12-10T21:07:54-06:00",
   "version": 8
 }
