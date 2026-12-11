@@ -7367,7 +7367,7 @@
       "home": "Wisconsin Badgers",
       "id": "ncaavb-2026-1211-ind-wis",
       "league": "NCAAVB",
-"live": null,
+      "live": null,
       "mult": {
         "away": 2.4,
         "home": 1.6
@@ -15112,6 +15112,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-"updated": "2026-12-11T12:49:10-06:00",
+  "updated": "2026-12-11T12:49:10-06:00",
   "version": 8
 }
