@@ -7387,7 +7387,15 @@
       "home": "Kentucky Wildcats",
       "id": "ncaavb-2026-1211-pur-uk",
       "league": "NCAAVB",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "—",
+        "homeScore": 0,
+        "period": "S1",
+        "progress": 0.17,
+        "report": "Set 1 in progress in Lexington — Kentucky leads Purdue 15-14 on points in Set 1, sets 0-0; first serve moved up to 1:14 p.m. CT after Wisconsin's sweep closed the first semifinal early (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T13:28:08-06:00"
+      },
       "mult": {
         "away": 2.6,
         "home": 1.5
@@ -15112,6 +15120,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T12:49:10-06:00",
+  "updated": "2026-12-11T13:28:08-06:00",
   "version": 8
 }
