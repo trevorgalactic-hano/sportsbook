@@ -7368,9 +7368,9 @@
         "clock": "—",
         "homeScore": 0,
         "period": "S1",
-        "progress": 0.05,
-        "report": "Set 1 in Lexington — Wisconsin leads Indiana 4-0 on points in Set 1, sets 0-0 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T11:08:53-06:00"
+        "progress": 0.15,
+        "report": "Set 1 in Lexington — Wisconsin leads Indiana 15-7 on points in Set 1, sets 0-0 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T11:18:31-06:00"
       },
       "mult": {
         "away": 2.4,
@@ -15116,6 +15116,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T11:08:53-06:00",
+  "updated": "2026-12-11T11:18:31-06:00",
   "version": 8
 }
