@@ -6819,13 +6819,13 @@
       "id": "ncaam-2026-1210-isu-iowa",
       "league": "NCAAM",
       "live": {
-        "awayScore": 37,
-        "clock": "14:12",
-        "homeScore": 37,
+        "awayScore": 44,
+        "clock": "11:56",
+        "homeScore": 44,
         "period": "2H",
-        "progress": 0.65,
-        "report": "Second half at Carver-Hawkeye Arena — Iowa State and Iowa tied 37-37 with 14:12 left in the 2nd half (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T19:28:05-06:00"
+        "progress": 0.7,
+        "report": "Second half at Carver-Hawkeye Arena — Iowa State and Iowa tied 44-44 with 11:56 left in the 2nd half (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T19:38:08-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -6847,13 +6847,13 @@
       "id": "nba-2026-1210-chi-orl",
       "league": "NBA",
       "live": {
-        "awayScore": 59,
-        "clock": "9:09",
-        "homeScore": 60,
+        "awayScore": 69,
+        "clock": "5:53",
+        "homeScore": 62,
         "period": "Q3",
-        "progress": 0.56,
-        "report": "Third quarter at the Kia Center — Orlando leads Chicago 60-59 with 9:09 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T19:28:05-06:00"
+        "progress": 0.63,
+        "report": "Third quarter at the Kia Center — Chicago leads Orlando 69-62 with 5:53 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T19:38:08-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -6875,13 +6875,13 @@
       "id": "nba-2026-1210-ind-was",
       "league": "NBA",
       "live": {
-        "awayScore": 54,
-        "clock": "12:00",
-        "homeScore": 54,
+        "awayScore": 62,
+        "clock": "6:34",
+        "homeScore": 62,
         "period": "Q3",
-        "progress": 0.5,
-        "report": "Third quarter at Capital One Arena — Indiana and Washington tied 54-54 with 12:00 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T19:28:05-06:00"
+        "progress": 0.61,
+        "report": "Third quarter at Capital One Arena — Indiana and Washington tied 62-62 with 6:34 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T19:38:08-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -6903,13 +6903,13 @@
       "id": "nba-2026-1210-nyk-cha",
       "league": "NBA",
       "live": {
-        "awayScore": 51,
-        "clock": "0:00",
-        "homeScore": 62,
-        "period": "Q2",
-        "progress": 0.5,
-        "report": "End of the second quarter at Spectrum Center — Charlotte leads New York 62-51 with 0.1 left in Q2 (ESPN live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T19:18:09-06:00"
+        "awayScore": 60,
+        "clock": "9:38",
+        "homeScore": 68,
+        "period": "Q3",
+        "progress": 0.55,
+        "report": "Third quarter at Spectrum Center — Charlotte leads New York 68-60 with 9:38 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T19:38:08-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -6931,13 +6931,13 @@
       "id": "nba-2026-1210-det-phi",
       "league": "NBA",
       "live": {
-        "awayScore": 74,
-        "clock": "8:25",
-        "homeScore": 49,
+        "awayScore": 87,
+        "clock": "3:55",
+        "homeScore": 60,
         "period": "Q3",
-        "progress": 0.57,
-        "report": "Third quarter at Xfinity Mobile Arena — Detroit leads Philadelphia 74-49 with 8:25 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T19:28:05-06:00"
+        "progress": 0.67,
+        "report": "Third quarter at Xfinity Mobile Arena — Detroit leads Philadelphia 87-60 with 3:55 left in Q3 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T19:38:08-06:00"
       },
       "mult": {
         "away": 2.5,
@@ -6987,13 +6987,13 @@
       "id": "nba-2026-1210-cle-mia",
       "league": "NBA",
       "live": {
-        "awayScore": 33,
-        "clock": "4:46",
-        "homeScore": 55,
+        "awayScore": 35,
+        "clock": "1:47",
+        "homeScore": 64,
         "period": "Q2",
-        "progress": 0.4,
-        "report": "Second quarter at Kaseya Center — Miami leads Cleveland 55-33 with 4:46 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T19:28:05-06:00"
+        "progress": 0.46,
+        "report": "Second quarter at Kaseya Center — Miami leads Cleveland 64-35 with 1:47 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T19:38:08-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7015,13 +7015,13 @@
       "id": "nba-2026-1210-nop-bkn",
       "league": "NBA",
       "live": {
-        "awayScore": 39,
-        "clock": "6:04",
-        "homeScore": 39,
+        "awayScore": 49,
+        "clock": "2:10",
+        "homeScore": 44,
         "period": "Q2",
-        "progress": 0.37,
-        "report": "Second quarter at Barclays Center — New Orleans and Brooklyn tied 39-39 with 6:04 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T19:28:05-06:00"
+        "progress": 0.45,
+        "report": "Second quarter at Barclays Center — New Orleans leads Brooklyn 49-44 with 2:10 left in Q2 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T19:38:08-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -7043,13 +7043,13 @@
       "id": "nba-2026-1210-tor-mil",
       "league": "NBA",
       "live": {
-        "awayScore": 16,
-        "clock": "3:54",
-        "homeScore": 18,
+        "awayScore": 31,
+        "clock": "0:00",
+        "homeScore": 24,
         "period": "Q1",
-        "progress": 0.17,
-        "report": "First quarter at Fiserv Forum — Milwaukee leads Toronto 18-16 with 3:54 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T19:28:05-06:00"
+        "progress": 0.25,
+        "report": "End of the first quarter at Fiserv Forum — Toronto leads Milwaukee 31-24 with 0:00 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T19:38:08-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -7071,13 +7071,13 @@
       "id": "nba-2026-1210-por-dal",
       "league": "NBA",
       "live": {
-        "awayScore": 20,
-        "clock": "5:26",
-        "homeScore": 24,
+        "awayScore": 34,
+        "clock": "1:36",
+        "homeScore": 34,
         "period": "Q1",
-        "progress": 0.14,
-        "report": "First quarter at American Airlines Center — Dallas leads Portland 24-20 with 5:26 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T19:28:05-06:00"
+        "progress": 0.22,
+        "report": "First quarter at American Airlines Center — Portland and Dallas tied 34-34 with 1:36 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T19:38:08-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7100,12 +7100,12 @@
       "league": "NFL",
       "live": {
         "awayScore": 0,
-        "clock": "9:07",
+        "clock": "2:42",
         "homeScore": 0,
         "period": "Q1",
-        "progress": 0.1,
-        "report": "First quarter at Gillette Stadium — Minnesota at New England scoreless with 9:07 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
-        "updated": "2026-12-10T19:28:05-06:00"
+        "progress": 0.21,
+        "report": "First quarter at Gillette Stadium — Minnesota at New England scoreless with 2:42 left in Q1 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T19:38:08-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -14960,6 +14960,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T19:28:05-06:00",
+  "updated": "2026-12-10T19:38:08-06:00",
   "version": 8
 }
