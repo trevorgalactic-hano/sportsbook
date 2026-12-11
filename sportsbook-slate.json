@@ -147,6 +147,11 @@
           "date": "Dec 9, 2026",
           "source": "FIS (fis-ski.com) — Olympic medalists reunite for Secret Garden Halfpipe World Cup season opener (read Dec 9, 2026)",
           "text": "Qualification day at Secret Garden: the men's snowboard halfpipe qualifiers run Wednesday, Dec. 9, with the top 12 advancing to Friday's final (11:00 a.m. local). FIS's preview notes Totsuka — the Milano Cortina 2026 men's champion — holds 26 World Cup podiums, second among active riders to Cai Xuetong's 35."
+        },
+        {
+          "date": "Dec 11, 2026",
+          "source": "FIS (fis-ski.com) — Secret Garden Halfpipe World Cup review + official Overall Results (Dec 11, 2026)",
+          "text": "Outcome — qualified second for Friday's Secret Garden final but did not start it after suffering a concussion in his second qualification run on Wednesday; the official results list him 12th (DNS) as Ryusei Yamada won with 90.00. His Copper Mountain start (Dec 17-19) is now a watch item. Developing."
         }
       ]
     },
@@ -7143,7 +7148,23 @@
         "pick": "Yuto Totsuka",
         "reason": "The defending Overall Park & Pipe Crystal Globe winner and the FIS elite list's No. 1 halfpipe seed opens the pipe season at the Beijing 2022 Olympic venue."
       },
-      "final": null,
+      "final": {
+        "winner": "Ryusei Yamada",
+        "standings": [
+          "Ryusei Yamada",
+          "Ruka Hirano",
+          "David Habluetzel",
+          "Konosuke Murakami",
+          "Shuichiro Shigeno",
+          "Jingzhe Li",
+          "Kade Martin",
+          "Chase Blackwell",
+          "Campbell Melville-Ives",
+          "Chaeun Lee",
+          "Levko Fedorowycz",
+          "Yuto Totsuka"
+        ]
+      },
       "format": "field",
       "id": "action-2026-1211-secretgarden-hp",
       "league": "ACTION",
@@ -7183,7 +7204,7 @@
         }
       },
       "startsAt": "2026-12-10T21:00:00-06:00",
-      "status": "open",
+      "status": "final",
       "venue": "Secret Garden · Chongli, China"
     },
     {
@@ -14939,6 +14960,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T00:08:01-06:00",
+  "updated": "2026-12-11T07:08:39-06:00",
   "version": 8
 }
