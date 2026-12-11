@@ -7389,12 +7389,12 @@
       "league": "NCAAVB",
       "live": {
         "awayScore": 0,
-        "homeScore": 1,
+        "homeScore": 2,
         "period": "S2",
         "clock": "—",
-        "progress": 0.45,
-        "report": "Set 2 in progress in Lexington — Purdue leads Kentucky 17-15 on points in Set 2 after Kentucky won Set 1 25-23; Kentucky leads 1-0 in sets (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T14:07:00-06:00"
+        "progress": 0.53,
+        "report": "End of Set 2 in Lexington — Kentucky beat Purdue 25-22 in Set 2 after winning Set 1 25-23; Kentucky leads 2-0 in sets (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T14:17:53-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -15120,6 +15120,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T14:07:00-06:00",
+  "updated": "2026-12-11T14:17:53-06:00",
   "version": 8
 }
