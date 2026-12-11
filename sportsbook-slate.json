@@ -6819,13 +6819,13 @@
       "id": "ncaam-2026-1210-isu-iowa",
       "league": "NCAAM",
       "live": {
-        "awayScore": 13,
-        "clock": "11:51",
-        "homeScore": 9,
+        "awayScore": 17,
+        "clock": "8:12",
+        "homeScore": 16,
         "period": "1H",
-        "progress": 0.2,
-        "report": "First half at Carver-Hawkeye Arena — Iowa State leads Iowa 13-9 (ESPN men's college basketball scoreboard live, read 6:18 PM CT this run; Sportradar's earlier read had the Cyclones up 5-2 at 15:55). Scores provisional.",
-        "updated": "2026-12-10T18:19:06-06:00"
+        "progress": 0.3,
+        "report": "First half at Carver-Hawkeye Arena — Iowa State leads Iowa 17-16 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T18:31:57-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -6847,13 +6847,13 @@
       "id": "nba-2026-1210-chi-orl",
       "league": "NBA",
       "live": {
-        "awayScore": 5,
-        "clock": "8:45",
-        "homeScore": 7,
+        "awayScore": 19,
+        "clock": "2:40",
+        "homeScore": 14,
         "period": "Q1",
-        "progress": 0.07,
-        "report": "First quarter at the Kia Center — Orlando leads Chicago 7-5 early (ESPN NBA scoreboard live, read 6:17 PM CT this run). Scores provisional.",
-        "updated": "2026-12-10T18:19:06-06:00"
+        "progress": 0.19,
+        "report": "First quarter at the Kia Center — Chicago leads Orlando 19-14 late in Q1 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T18:31:57-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -6875,13 +6875,13 @@
       "id": "nba-2026-1210-ind-was",
       "league": "NBA",
       "live": {
-        "awayScore": 0,
-        "clock": "10:46",
-        "homeScore": 6,
+        "awayScore": 23,
+        "clock": "2:43",
+        "homeScore": 13,
         "period": "Q1",
-        "progress": 0.03,
-        "report": "First quarter at Capital One Arena — Washington leads Indiana 6-0 early; the Pacers took an early full timeout (ESPN NBA scoreboard live, read 6:17 PM CT this run). Scores provisional.",
-        "updated": "2026-12-10T18:19:06-06:00"
+        "progress": 0.19,
+        "report": "First quarter at Capital One Arena — Indiana leads Washington 23-13 late in Q1 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T18:31:57-06:00"
       },
       "mult": {
         "away": 1.9,
@@ -6903,13 +6903,13 @@
       "id": "nba-2026-1210-nyk-cha",
       "league": "NBA",
       "live": {
-        "awayScore": 13,
-        "clock": "8:45",
-        "homeScore": 7,
+        "awayScore": 17,
+        "clock": "4:00",
+        "homeScore": 20,
         "period": "Q1",
-        "progress": 0.07,
-        "report": "First quarter at Spectrum Center — New York leads Charlotte 13-7 early (ESPN NBA scoreboard live, read 6:17 PM CT this run). Scores provisional.",
-        "updated": "2026-12-10T18:19:06-06:00"
+        "progress": 0.17,
+        "report": "First quarter at Spectrum Center — Charlotte leads New York 20-17 in Q1 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T18:31:57-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -6931,13 +6931,13 @@
       "id": "nba-2026-1210-det-phi",
       "league": "NBA",
       "live": {
-        "awayScore": 11,
-        "clock": "8:24",
-        "homeScore": 8,
+        "awayScore": 22,
+        "clock": "3:58",
+        "homeScore": 18,
         "period": "Q1",
-        "progress": 0.08,
-        "report": "First quarter at Xfinity Mobile Arena — Detroit leads Philadelphia 11-8 early (ESPN NBA scoreboard live, read 6:17 PM CT this run). Scores provisional.",
-        "updated": "2026-12-10T18:19:06-06:00"
+        "progress": 0.17,
+        "report": "First quarter at Xfinity Mobile Arena — Detroit leads Philadelphia 22-18 in Q1 (Sportradar live, read just now this run). Scores provisional.",
+        "updated": "2026-12-10T18:31:57-06:00"
       },
       "mult": {
         "away": 2.5,
@@ -6959,13 +6959,13 @@
       "id": "ncaavb-2026-1210-ku-pitt",
       "league": "NCAAVB",
       "live": {
-        "awayScore": 0,
+        "awayScore": 17,
         "clock": "—",
-        "homeScore": 0,
+        "homeScore": 25,
         "period": "S1",
-        "progress": 0.02,
-        "report": "Set 1 underway at the Petersen Events Center — NCAA.com's scoreboard shows the regional semifinal LIVE in the first set, 0-0 in sets, with no set score published yet (NCAA.com scoreboard, read 6:18 PM CT this run). Scores provisional.",
-        "updated": "2026-12-10T18:19:06-06:00"
+        "progress": 0.25,
+        "report": "Set 1 final at the Petersen Events Center — Pitt took the opener 25-17 over Kansas, Babcock with five kills (Pitt Athletics live blog + NCAA.com live updates, read this run). Pitt leads the match 1-0 in sets. Scores provisional.",
+        "updated": "2026-12-10T18:31:57-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -6986,7 +6986,15 @@
       "home": "Miami Heat",
       "id": "nba-2026-1210-cle-mia",
       "league": "NBA",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "—",
+        "homeScore": 0,
+        "period": "Q1",
+        "progress": 0.02,
+        "report": "Tip-off at Kaseya Center — start time has passed; Sportradar still shows the game Created at 0-0 with no scoring play published yet (read this run). Scores provisional.",
+        "updated": "2026-12-10T18:31:57-06:00"
+      },
       "mult": {
         "away": 2.3,
         "home": 1.65
@@ -7006,7 +7014,15 @@
       "home": "Brooklyn Nets",
       "id": "nba-2026-1210-nop-bkn",
       "league": "NBA",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "—",
+        "homeScore": 0,
+        "period": "Q1",
+        "progress": 0.02,
+        "report": "Tip-off at Barclays Center — start time has passed; Sportradar still shows the game Created at 0-0 with no scoring play published yet (read this run). Scores provisional.",
+        "updated": "2026-12-10T18:31:57-06:00"
+      },
       "mult": {
         "away": 1.9,
         "home": 1.9
@@ -14920,6 +14936,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-10T18:19:06-06:00",
+  "updated": "2026-12-10T18:31:57-06:00",
   "version": 8
 }
