@@ -7637,13 +7637,13 @@
       "id": "ncaaf-2026-1212-navy-army",
       "league": "NCAAF",
       "live": {
-        "awayScore": 17,
+        "awayScore": 24,
         "homeScore": 17,
-        "period": "Q2",
-        "clock": "0:00",
-        "progress": 0.5,
-        "report": "Navy and Army are tied 17-17 at halftime at MetLife Stadium — Nolan Bartley's 53-yard field goal at 0:03 Q2 levelled the 127th Army-Navy Game after Dawson Jones' 44-yarder had put Army ahead (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:59:23-06:00"
+        "period": "Q3",
+        "clock": "14:04",
+        "progress": 0.52,
+        "report": "Navy leads Army 24-17, Q3 14:04 at MetLife Stadium — Jackson Gutierrez hit Casey Smith for a 66-yard touchdown at 14:16 Q3 on the second play of the half, Nolan Bartley added the extra point, and Navy has the ball at its own 35 after the kickoff (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T16:08:18-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7665,13 +7665,13 @@
       "id": "ncaam-2026-1212-sju-ala",
       "league": "NCAAM",
       "live": {
-        "awayScore": 50,
-        "homeScore": 54,
+        "awayScore": 60,
+        "homeScore": 61,
         "period": "H2",
-        "clock": "13:55",
-        "progress": 0.65,
-        "report": "Alabama leads St. John's 54-50, H2 13:55 at Legacy Arena in the C.M. Newton Classic — St. John's has cut into the halftime lead, outscoring the Tide 14-11 so far in the second half (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:59:23-06:00"
+        "clock": "11:11",
+        "progress": 0.72,
+        "report": "Alabama leads St. John's 61-60, H2 11:11 at Legacy Arena in the C.M. Newton Classic — St. John's has outscored the Tide 24-18 in the second half to cut a seven-point halftime deficit to one (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T16:08:18-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7696,10 +7696,10 @@
         "awayScore": 38,
         "homeScore": 40,
         "period": "H1",
-        "clock": "0:09",
+        "clock": "0:00",
         "progress": 0.5,
-        "report": "Kentucky leads Louisville 40-38, H1 0:09 at Rupp Arena — the Wildcats edged ahead late in the half after the teams were tied 34-34 at the under-4 timeout (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:59:23-06:00"
+        "report": "Kentucky leads Louisville 40-38 at halftime at Rupp Arena — the Wildcats edged ahead late in the half after the teams were tied 34-34 at the under-4 timeout; no second-half score published yet (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T16:08:18-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -15249,6 +15249,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T15:59:23-06:00",
+  "updated": "2026-12-12T16:08:18-06:00",
   "version": 8
 }
