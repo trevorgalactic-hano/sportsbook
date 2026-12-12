@@ -7613,13 +7613,13 @@
       "id": "ncaaw-2026-1212-tenn-uconn",
       "league": "NCAAW",
       "live": {
-        "awayScore": 3,
-        "clock": "7:47",
-        "homeScore": 4,
+        "awayScore": 11,
+        "clock": "4:03",
+        "homeScore": 13,
         "period": "Q1",
-        "progress": 0.06,
-        "report": "UConn leads Tennessee 4-3 early in Q1 at PeoplesBank Arena in Hartford — Sarah Strong's layup opened the scoring, Nya Robertson's 3 put the Lady Vols up 3-2, and Ashlynn Shade's layup at 8:58 put UConn back in front (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T13:38:27-06:00"
+        "progress": 0.15,
+        "report": "UConn leads Tennessee 13-11 at the first media timeout in Q1 at PeoplesBank Arena — the Huskies' early 8-0 run made it 11-3, then the Lady Vols answered with an 8-0 run on Kaylene Smikle free throws and 3-pointers from Rylie Theuerkauf and Fatmata Janneh (Sportradar live + Knox News live, read this run). Scores provisional.",
+        "updated": "2026-12-12T13:47:59-06:00"
       },
       "mult": {
         "away": 2.4,
@@ -15229,6 +15229,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T13:38:27-06:00",
+  "updated": "2026-12-12T13:47:59-06:00",
   "version": 8
 }
