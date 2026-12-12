@@ -7412,13 +7412,13 @@
       "id": "ncaavb-2026-1211-ore-psu",
       "league": "NCAAVB",
       "live": {
-        "awayScore": 0,
+        "awayScore": 1,
         "clock": "—",
         "homeScore": 2,
-        "period": "S3",
-        "progress": 0.69,
-        "report": "Set 3 in progress in Lincoln — Penn State took Set 1 25-12 and Set 2 25-12, and Set 3 is tied 18-18 on points, sets 0-2 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T18:48:47-06:00"
+        "period": "S4",
+        "progress": 0.8,
+        "report": "Set 4 in progress in Lincoln — Oregon took Set 3 25-22 after Penn State took Set 1 25-12 and Set 2 25-12, and Penn State leads Set 4 7-5 on points, sets 1-2 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T19:07:05-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -7440,13 +7440,13 @@
       "id": "ncaaw-2026-1211-mich-md",
       "league": "NCAAW",
       "live": {
-        "awayScore": 46,
-        "clock": "0:00",
+        "awayScore": 53,
+        "clock": "7:52",
         "homeScore": 28,
-        "period": "Q2",
-        "progress": 0.5,
-        "report": "Halftime in College Park — No. 2 Michigan leads Maryland 46-28 at halftime (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T18:48:47-06:00"
+        "period": "Q3",
+        "progress": 0.55,
+        "report": "Third quarter in College Park — No. 2 Michigan leads Maryland 53-28, Q3 7:52 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T19:07:05-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -7467,7 +7467,15 @@
       "home": "Purdue Boilermakers",
       "id": "ncaam-2026-1211-tenn-pur",
       "league": "NCAAM",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "19:28",
+        "homeScore": 0,
+        "period": "H1",
+        "progress": 0.01,
+        "report": "First half just underway at Mackey Arena — Tennessee and Purdue scoreless, H1 19:28 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T19:07:05-06:00"
+      },
       "mult": {
         "away": 1.7,
         "home": 2.2
@@ -15132,6 +15140,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T18:48:47-06:00",
+  "updated": "2026-12-11T19:07:05-06:00",
   "version": 8
 }
