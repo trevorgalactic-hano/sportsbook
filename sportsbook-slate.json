@@ -7613,13 +7613,13 @@
       "id": "ncaaw-2026-1212-tenn-uconn",
       "league": "NCAAW",
       "live": {
-        "awayScore": 46,
-        "clock": "4:19",
-        "homeScore": 55,
+        "awayScore": 52,
+        "clock": "0:34",
+        "homeScore": 60,
         "period": "Q3",
-        "progress": 0.64,
-        "report": "UConn leads Tennessee 55-46, Q3 4:19 at PeoplesBank Arena \u2014 Aaliyah Moore's layup at 4:19 Q3 cut it to 55-46 after Sarah Strong's two free throws at 4:45; Strong 18 pts for UConn, Q3 so far UConn 15-11 (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T14:58:26-06:00"
+        "progress": 0.74,
+        "report": "UConn leads Tennessee 60-52, Q3 0:34 at PeoplesBank Arena \u2014 the Huskies' 9-0 third-quarter run built a 12-point lead before Tennessee trimmed it back to eight late in the quarter (Sportradar live + Norwich Bulletin, read this run). Scores provisional.",
+        "updated": "2026-12-12T15:08:09-06:00"
       },
       "mult": {
         "away": 2.4,
@@ -7641,13 +7641,13 @@
       "id": "ncaaf-2026-1212-navy-army",
       "league": "NCAAF",
       "live": {
-        "awayScore": 7,
-        "clock": "10:56",
+        "awayScore": 14,
+        "clock": "7:32",
         "homeScore": 14,
         "period": "Q2",
-        "progress": 0.32,
-        "report": "Army leads Navy 14-7, Q2 10:56 at MetLife Stadium \u2014 Cale Hellums' 34-yard TD pass to Brady Anderson at 14:18 Q2 put Army ahead; Navy ball 2nd & 2 at the Army 47 after Jackson Gutierrez's 8-yard run (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T14:58:26-06:00"
+        "progress": 0.37,
+        "report": "Tied 14-14, Q2 7:32 at MetLife Stadium \u2014 Navy answered in the second quarter to level the 127th Army-Navy Game after Army's 14-7 lead; Army ball, 1st & 10 at its own 25 (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T15:08:09-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7669,13 +7669,13 @@
       "id": "ncaam-2026-1212-sju-ala",
       "league": "NCAAM",
       "live": {
-        "awayScore": 17,
-        "clock": "8:41",
-        "homeScore": 22,
+        "awayScore": 23,
+        "clock": "5:55",
+        "homeScore": 31,
         "period": "H1",
-        "progress": 0.28,
-        "report": "Alabama leads St. John's 22-17, H1 8:41 at Legacy Arena in the C.M. Newton Classic \u2014 Aden Holloway's 3 at 9:54 made it 21-17 and Jaxon Richardson's free throw at 9:29 pushed it to 22-17; Qayden Samuels 8 pts for Alabama, Keyshawn Hall 9 pts for St. John's (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T14:58:26-06:00"
+        "progress": 0.35,
+        "report": "Alabama leads St. John's 31-23, H1 5:55 at Legacy Arena in the C.M. Newton Classic \u2014 a 9-2 Tide run started by Amari Allen's dunk pushed the lead to double digits before the Red Storm trimmed it (Sportradar live + Tuscaloosa News, read this run). Scores provisional.",
+        "updated": "2026-12-12T15:08:09-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7696,7 +7696,15 @@
       "home": "Kentucky Wildcats",
       "id": "ncaam-2026-1212-lou-uk",
       "league": "NCAAM",
-      "live": null,
+      "live": {
+        "awayScore": 2,
+        "clock": "18:58",
+        "homeScore": 2,
+        "period": "H1",
+        "progress": 0.03,
+        "report": "Tied 2-2, H1 18:58 at Rupp Arena \u2014 the Louisville-Kentucky rivalry game is just underway; Louisville is without leading scorer Seth Trimble (right ankle), ruled out by the Cards before tip (Sportradar live + Louisville Courier Journal, read this run). Scores provisional.",
+        "updated": "2026-12-12T15:08:09-06:00"
+      },
       "mult": {
         "away": 1.7,
         "home": 2.2
@@ -15245,6 +15253,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T14:58:26-06:00",
+  "updated": "2026-12-12T15:08:09-06:00",
   "version": 8
 }
