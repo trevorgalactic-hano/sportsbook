@@ -7640,10 +7640,10 @@
         "awayScore": 24,
         "homeScore": 17,
         "period": "Q3",
-        "clock": "10:42",
-        "progress": 0.57,
-        "report": "Navy leads Army 24-17, Q3 10:42 at MetLife Stadium — Navy has the ball, 2nd & 6 at its own 38, after opening the half with a 66-yard touchdown (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T16:18:14-06:00"
+        "clock": "5:50",
+        "progress": 0.65,
+        "report": "Navy leads Army 24-17, Q3 5:50 — Navy still up seven in the third quarter (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T16:28:22-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7665,13 +7665,13 @@
       "id": "ncaam-2026-1212-sju-ala",
       "league": "NCAAM",
       "live": {
-        "awayScore": 68,
-        "homeScore": 69,
+        "awayScore": 70,
+        "homeScore": 80,
         "period": "H2",
-        "clock": "7:44",
-        "progress": 0.81,
-        "report": "Alabama leads St. John's 69-68, H2 7:44 at Legacy Arena in the C.M. Newton Classic — St. John's has outscored the Tide 32-26 in the second half to cut a seven-point halftime deficit to one (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T16:18:14-06:00"
+        "clock": "3:50",
+        "progress": 0.9,
+        "report": "Alabama leads St. John's 80-70, H2 3:50 — the Tide have pushed the lead to ten late in the second half (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T16:28:22-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7693,13 +7693,13 @@
       "id": "ncaam-2026-1212-lou-uk",
       "league": "NCAAM",
       "live": {
-        "awayScore": 43,
-        "homeScore": 43,
+        "awayScore": 50,
+        "homeScore": 51,
         "period": "H2",
-        "clock": "18:26",
-        "progress": 0.54,
-        "report": "Louisville and Kentucky are tied 43-43, H2 18:26 at Rupp Arena — the Cardinals have outscored the Wildcats 5-3 early in the second half after trailing 40-38 at halftime (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T16:18:14-06:00"
+        "clock": "14:37",
+        "progress": 0.63,
+        "report": "Kentucky leads Louisville 51-50, H2 14:37 — a one-point game early in the second half (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T16:28:22-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -7721,13 +7721,13 @@
       "id": "nba-2026-1212-mil-mem",
       "league": "NBA",
       "live": {
-        "awayScore": 8,
-        "homeScore": 12,
+        "awayScore": 10,
+        "homeScore": 21,
         "period": "Q1",
-        "clock": "7:30",
-        "progress": 0.09,
-        "report": "Memphis leads Milwaukee 12-8, Q1 7:30 at FedExForum — the Grizzlies are ahead early in the first quarter (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T16:18:14-06:00"
+        "clock": "3:56",
+        "progress": 0.17,
+        "report": "Memphis leads Milwaukee 21-10, Q1 3:56 — the Grizzlies have opened an eleven-point lead in the first quarter (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T16:28:22-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -15257,6 +15257,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T16:18:14-06:00",
+  "updated": "2026-12-12T16:28:22-06:00",
   "version": 8
 }
