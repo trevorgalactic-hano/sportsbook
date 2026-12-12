@@ -7503,25 +7503,21 @@
         "reason": "No. 1 overall seed Nebraska is unbeaten, hosts in Lincoln, and swept Texas back in August.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 1,
+        "homeScore": 3,
+        "winner": "home"
+      },
       "home": "Nebraska Cornhuskers",
       "id": "ncaavb-2026-1211-tex-neb",
       "league": "NCAAVB",
-      "live": {
-        "awayScore": 1,
-        "clock": "0:00",
-        "homeScore": 2,
-        "period": "S4",
-        "progress": 0.9,
-        "report": "Regional semifinal in Lincoln — Nebraska leads 2-1 in sets (Set 1: Nebraska 25-19; Set 2: Texas 25-18; Set 3: Nebraska 25-22); Set 4 underway, Nebraska leads 18-9 on points (ESPN scoreboard live, event 401933355, STATUS_IN_PROGRESS, 4th Set, read this run). Scores provisional.",
-        "updated": "2026-12-11T22:18:04-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.6,
         "home": 1.5
       },
       "startsAt": "2026-12-11T20:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Leeds United",
@@ -15140,6 +15136,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T22:18:04-06:00",
+  "updated": "2026-12-11T22:29:12-06:00",
   "version": 8
 }
