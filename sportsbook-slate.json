@@ -7613,13 +7613,13 @@
       "id": "ncaaw-2026-1212-tenn-uconn",
       "league": "NCAAW",
       "live": {
-        "awayScore": 28,
-        "clock": "4:55",
-        "homeScore": 34,
+        "awayScore": 30,
+        "clock": "2:19",
+        "homeScore": 35,
         "period": "Q2",
-        "progress": 0.38,
-        "report": "UConn leads Tennessee 34-28, Q2 4:55 at PeoplesBank Arena — Jovana Popovic's 3-pointer at 5:44 Q2 pushed UConn to 32-26, Fatmata Janneh's layup at 5:15 cut it to 32-28, and UConn moved back ahead by six by 4:55 (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T14:08:34-06:00"
+        "progress": 0.44,
+        "report": "UConn leads Tennessee 35-30, Q2 2:19 at PeoplesBank Arena — Olivia Vukosa's free throw at 4:12 Q2 made it 35-30 after Kennedy Fauntleroy's free throws cut it to 34-30 at 4:55; Q1 went to UConn 21-16 (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T14:18:01-06:00"
       },
       "mult": {
         "away": 2.4,
@@ -7640,7 +7640,15 @@
       "home": "Army Black Knights",
       "id": "ncaaf-2026-1212-navy-army",
       "league": "NCAAF",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "12:53",
+        "homeScore": 0,
+        "period": "Q1",
+        "progress": 0.04,
+        "report": "Army and Navy tied 0-0, Q1 12:53 at MetLife Stadium — Army's opening drive is underway, 2nd & 6 at the Army 40 after Godspower Nwawuihe's 4-yard rush at 13:03 Q1 (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T14:18:01-06:00"
+      },
       "mult": {
         "away": 1.65,
         "home": 2.3
@@ -15229,6 +15237,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T14:08:34-06:00",
+  "updated": "2026-12-12T14:18:01-06:00",
   "version": 8
 }
