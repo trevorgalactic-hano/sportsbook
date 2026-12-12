@@ -7416,9 +7416,9 @@
         "clock": "—",
         "homeScore": 2,
         "period": "S4",
-        "progress": 0.85,
-        "report": "Set 4 in progress in Lincoln — Penn State leads Oregon 2 sets to 1 (25-12, 25-12, Oregon 25-22 in Set 3) and leads Set 4 11-6 on points (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T19:09:21-06:00"
+        "progress": 0.89,
+        "report": "Set 4 in progress in Lincoln — Penn State leads Oregon 2 sets to 1 (25-12, 25-12, Oregon 25-22 in Set 3) and leads Set 4 15-14 on points (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T19:18:47-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -7440,13 +7440,13 @@
       "id": "ncaaw-2026-1211-mich-md",
       "league": "NCAAW",
       "live": {
-        "awayScore": 55,
-        "clock": "7:03",
-        "homeScore": 28,
+        "awayScore": 59,
+        "clock": "4:10",
+        "homeScore": 33,
         "period": "Q3",
-        "progress": 0.57,
-        "report": "Third quarter in College Park — No. 2 Michigan leads Maryland 55-28, Q3 7:03 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T19:09:21-06:00"
+        "progress": 0.65,
+        "report": "Third quarter in College Park — No. 2 Michigan leads Maryland 59-33, Q3 4:10 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T19:18:47-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -7468,13 +7468,13 @@
       "id": "ncaam-2026-1211-tenn-pur",
       "league": "NCAAM",
       "live": {
-        "awayScore": 4,
-        "clock": "17:19",
-        "homeScore": 4,
+        "awayScore": 8,
+        "clock": "14:07",
+        "homeScore": 9,
         "period": "H1",
-        "progress": 0.07,
-        "report": "First half at Mackey Arena — Tennessee and Purdue tied 4-4, H1 17:19 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T19:09:21-06:00"
+        "progress": 0.15,
+        "report": "First half at Mackey Arena — Purdue leads Tennessee 9-8, H1 14:07 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T19:18:47-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -7495,7 +7495,15 @@
       "home": "Boston Celtics",
       "id": "nba-2026-1211-sas-bos",
       "league": "NBA",
-      "live": null,
+      "live": {
+        "awayScore": 6,
+        "clock": "9:28",
+        "homeScore": 3,
+        "period": "Q1",
+        "progress": 0.05,
+        "report": "First quarter — San Antonio leads Boston 6-3, Q1 9:28 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T19:18:47-06:00"
+      },
       "mult": {
         "away": 1.6,
         "home": 2.4
@@ -15140,6 +15148,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T19:09:21-06:00",
+  "updated": "2026-12-11T19:18:47-06:00",
   "version": 8
 }
