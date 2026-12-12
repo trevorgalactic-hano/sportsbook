@@ -7484,13 +7484,13 @@
       "id": "nba-2026-1211-sas-bos",
       "league": "NBA",
       "live": {
-        "awayScore": 68,
-        "clock": "8:33",
-        "homeScore": 73,
+        "awayScore": 70,
+        "clock": "6:33",
+        "homeScore": 76,
         "period": "Q4",
-        "progress": 0.82,
-        "report": "NBA Cup final, fourth quarter — Boston leads San Antonio 73-68, Q4 8:33; the Spurs have cut a 12-point third-quarter deficit to five (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T21:09:08-06:00"
+        "progress": 0.86,
+        "report": "NBA Cup final, fourth quarter — Boston leads San Antonio 76-70, Q4 6:33; Paul George 3-pointer at 7:30 Q4 made it 76-70 (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-11T21:18:56-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -15144,6 +15144,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T21:09:08-06:00",
+  "updated": "2026-12-11T21:18:56-06:00",
   "version": 8
 }
