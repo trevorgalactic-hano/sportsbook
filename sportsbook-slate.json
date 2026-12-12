@@ -7460,13 +7460,13 @@
       "id": "ncaam-2026-1211-tenn-pur",
       "league": "NCAAM",
       "live": {
-        "awayScore": 39,
-        "clock": "15:42",
-        "homeScore": 52,
+        "awayScore": 44,
+        "clock": "13:02",
+        "homeScore": 58,
         "period": "H2",
-        "progress": 0.61,
-        "report": "Second half at Mackey Arena — Purdue leads Tennessee 52-39, H2 15:42 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T20:19:08-06:00"
+        "progress": 0.67,
+        "report": "Second half at Mackey Arena — Purdue leads Tennessee 58-44, H2 13:02 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T20:28:17-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -7520,9 +7520,9 @@
         "clock": "0:00",
         "homeScore": 0,
         "period": "S1",
-        "progress": 0.07,
-        "report": "Regional semifinal underway in Lincoln — Texas and Nebraska level 6-6 in Set 1, sets 0-0 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T20:19:08-06:00"
+        "progress": 0.17,
+        "report": "Regional semifinal in Lincoln — Nebraska leads Texas 17-12 in Set 1, sets 0-0 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T20:28:17-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -15148,6 +15148,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T20:19:08-06:00",
+  "updated": "2026-12-11T20:28:17-06:00",
   "version": 8
 }
