@@ -7479,25 +7479,21 @@
         "reason": "San Antonio is 20-5 behind Victor Wembanyama (35 points, 14 rebounds in the semifinal win at Memphis) and beat Boston 126-105 on Nov. 29.",
         "side": "away"
       },
-      "final": null,
+      "final": {
+        "awayScore": 84,
+        "homeScore": 94,
+        "winner": "home"
+      },
       "home": "Boston Celtics",
       "id": "nba-2026-1211-sas-bos",
       "league": "NBA",
-      "live": {
-        "awayScore": 78,
-        "clock": "2:13",
-        "homeScore": 90,
-        "period": "Q4",
-        "progress": 0.95,
-        "report": "NBA Cup final, fourth quarter — Boston leads San Antonio 90-78, Q4 2:13; Dylan Harper's running layup at 2:42 cut it to 87-78 before Boston answered (ESPN scoreboard + play-by-play live, read this run). Scores provisional.",
-        "updated": "2026-12-11T21:29:39-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.6,
         "home": 2.4
       },
       "startsAt": "2026-12-11T19:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Texas Longhorns",
@@ -7516,9 +7512,9 @@
         "clock": "0:00",
         "homeScore": 1,
         "period": "S3",
-        "progress": 0.58,
-        "report": "Regional semifinal in Lincoln — sets tied 1-1 (Set 1: Nebraska 25-19; Set 2: Texas 25-18); Nebraska leads Set 3 11-6 (ESPN scoreboard live + Cornhuskers Wire live updates, read this run). Scores provisional.",
-        "updated": "2026-12-11T21:29:39-06:00"
+        "progress": 0.68,
+        "report": "Regional semifinal in Lincoln — sets tied 1-1 (Set 1: Nebraska 25-19; Set 2: Texas 25-18); Nebraska leads Set 3 19-15 (ESPN scoreboard live + NCAA.com game page, read this run). Scores provisional.",
+        "updated": "2026-12-11T21:41:36-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -15144,6 +15140,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T21:29:39-06:00",
+  "updated": "2026-12-11T21:41:36-06:00",
   "version": 8
 }
