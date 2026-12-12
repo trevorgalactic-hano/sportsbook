@@ -7416,9 +7416,9 @@
         "clock": "—",
         "homeScore": 2,
         "period": "S3",
-        "progress": 0.62,
-        "report": "Set 3 in progress in Lincoln — Penn State took Set 1 25-12 and Set 2 25-12, and Oregon leads 12-7 on points in Set 3, sets 0-2 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T18:38:34-06:00"
+        "progress": 0.69,
+        "report": "Set 3 in progress in Lincoln — Penn State took Set 1 25-12 and Set 2 25-12, and Set 3 is tied 18-18 on points, sets 0-2 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T18:48:47-06:00"
       },
       "mult": {
         "away": 2.2,
@@ -7440,13 +7440,13 @@
       "id": "ncaaw-2026-1211-mich-md",
       "league": "NCAAW",
       "live": {
-        "awayScore": 36,
-        "clock": "3:52",
-        "homeScore": 23,
+        "awayScore": 46,
+        "clock": "0:00",
+        "homeScore": 28,
         "period": "Q2",
-        "progress": 0.4,
-        "report": "2nd quarter in College Park — No. 2 Michigan leads Maryland 36-23 late in the 2nd quarter (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T18:38:34-06:00"
+        "progress": 0.5,
+        "report": "Halftime in College Park — No. 2 Michigan leads Maryland 46-28 at halftime (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T18:48:47-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -15132,6 +15132,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T18:38:34-06:00",
+  "updated": "2026-12-11T18:48:47-06:00",
   "version": 8
 }
