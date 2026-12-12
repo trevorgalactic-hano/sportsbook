@@ -7539,12 +7539,12 @@
       "league": "SOCCER",
       "live": {
         "awayScore": 0,
-        "clock": "26'",
+        "clock": "36'",
         "homeScore": 0,
         "period": "1H",
-        "progress": 0.29,
-        "report": "Leeds United 0-0 at Liverpool in 1H, 26' played — level, no goals yet at Anfield; Florian Wirtz shot off target at 20' is the latest chance (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T09:27:54-06:00"
+        "progress": 0.4,
+        "report": "Leeds United 0-0 at Liverpool in 1H, 36' played — level, no goals yet at Anfield; Ao Tanaka shot off target at 35' is the latest chance (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T09:37:50-06:00"
       },
       "mult": {
         "away": 2.7,
@@ -15217,6 +15217,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T09:27:54-06:00",
+  "updated": "2026-12-12T09:37:50-06:00",
   "version": 8
 }
