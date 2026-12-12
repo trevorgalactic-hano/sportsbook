@@ -7563,13 +7563,13 @@
       "id": "ncaaw-2026-1212-okst-okla",
       "league": "NCAAW",
       "live": {
-        "awayScore": 44,
-        "clock": "0:55",
+        "awayScore": 47,
+        "clock": "0:00",
         "homeScore": 40,
         "period": "Q2",
-        "progress": 0.48,
-        "report": "Oklahoma State leads 44-40 late in Q2 at Paycom Center — Oklahoma has cut a 17-point deficit with a 13-0 run since 4:08 (Aaliyah Chavez jumper at 0:55, 14 pts); Liv McGill leads the Cowgirls with 22 points. Scores provisional.",
-        "updated": "2026-12-12T11:48:17-06:00"
+        "progress": 0.5,
+        "report": "Oklahoma State leads 47-40 at halftime at Paycom Center — Callin Hake 3-pointer at 0:25 Q2 closed the half; Liv McGill leads the Cowgirls with 22 points, Aaliyah Chavez leads Oklahoma with 14. Scores provisional.",
+        "updated": "2026-12-12T11:58:28-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7592,13 +7592,13 @@
       "id": "soccer-2026-1212-che-mci",
       "league": "SOCCER",
       "live": {
-        "awayScore": 0,
-        "clock": "16'",
+        "awayScore": 1,
+        "clock": "26'",
         "homeScore": 0,
         "period": "1H",
-        "progress": 0.18,
-        "report": "Chelsea 0-0 at Manchester City at the Etihad — goalless at 16'; Pedro Neto shot off target at 14', Chelsea have 2 corners and 52% possession (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T11:48:17-06:00"
+        "progress": 0.29,
+        "report": "Chelsea leads 1-0 at Manchester City at the Etihad — Levi Colwill goal at 20' (Pedro Neto assist); Danny Welbeck on for injured Emanuel Emegha at 26' (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T11:58:28-06:00"
       },
       "mult": {
         "away": 3.5,
@@ -15229,6 +15229,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T11:48:17-06:00",
+  "updated": "2026-12-12T11:58:28-06:00",
   "version": 8
 }
