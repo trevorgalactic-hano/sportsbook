@@ -7488,13 +7488,13 @@
       "id": "nba-2026-1211-sas-bos",
       "league": "NBA",
       "live": {
-        "awayScore": 29,
-        "clock": "5:35",
-        "homeScore": 42,
+        "awayScore": 39,
+        "clock": "2:17",
+        "homeScore": 45,
         "period": "Q2",
-        "progress": 0.38,
-        "report": "NBA Cup final, second quarter — Boston leads San Antonio 42-29, Q2 5:35 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T19:58:38-06:00"
+        "progress": 0.45,
+        "report": "NBA Cup final, second quarter — Boston leads San Antonio 45-39, Q2 2:17 (ESPN scoreboard live + Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-11T20:07:57-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -15140,6 +15140,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T19:58:38-06:00",
+  "updated": "2026-12-11T20:07:57-06:00",
   "version": 8
 }
