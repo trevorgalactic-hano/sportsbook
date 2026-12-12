@@ -7638,12 +7638,12 @@
       "league": "NCAAF",
       "live": {
         "awayScore": 24,
-        "clock": "5:28",
+        "clock": "1:10",
         "homeScore": 27,
         "period": "Q4",
-        "progress": 0.91,
-        "report": "Army leads Navy 27-24, Q4 5:28 — Army ball, 3rd & 1 at its own 25 (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:08:00-06:00"
+        "progress": 0.98,
+        "report": "Army leads Navy 27-24, Q4 1:10 — Army ball, 1st & 10 at the Navy 27, closing in on the win (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:18:00-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7689,13 +7689,13 @@
       "id": "ncaam-2026-1212-lou-uk",
       "league": "NCAAM",
       "live": {
-        "awayScore": 62,
-        "clock": "2:31",
-        "homeScore": 64,
+        "awayScore": 66,
+        "clock": "0:00",
+        "homeScore": 68,
         "period": "H2",
-        "progress": 0.94,
-        "report": "Kentucky leads Louisville 64-62, H2 2:31 — Kentucky holding a two-point lead late in the second half (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:08:00-06:00"
+        "progress": 1.0,
+        "report": "Kentucky leads Louisville 68-66, H2 0:00 — Sportradar shows End of H2; the final is not yet triple-verified, so the game stays live and no settlement posts this pass (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:18:00-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -7745,13 +7745,13 @@
       "id": "ncaam-2026-1212-mia-tex",
       "league": "NCAAM",
       "live": {
-        "awayScore": 13,
-        "clock": "11:59",
-        "homeScore": 10,
+        "awayScore": 20,
+        "clock": "8:26",
+        "homeScore": 16,
         "period": "H1",
-        "progress": 0.2,
-        "report": "Miami leads Texas 13-10, H1 11:59 — Malik Reneau layup puts Miami ahead in the first half (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:08:00-06:00"
+        "progress": 0.29,
+        "report": "Miami leads Texas 20-16, H1 8:26 — Hurricanes up four midway through the first half at the Houston Hoopfest (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:18:00-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -15261,6 +15261,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T17:08:00-06:00",
+  "updated": "2026-12-12T17:18:00-06:00",
   "version": 8
 }
