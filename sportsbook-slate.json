@@ -7461,12 +7461,12 @@
       "league": "NCAAM",
       "live": {
         "awayScore": 30,
-        "clock": "1:03",
-        "homeScore": 37,
+        "clock": "0:02",
+        "homeScore": 39,
         "period": "H1",
-        "progress": 0.47,
-        "report": "First half at Mackey Arena — Purdue leads Tennessee 37-30, H1 1:03 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T19:49:46-06:00"
+        "progress": 0.5,
+        "report": "First half at Mackey Arena — Purdue leads Tennessee 39-30, H1 0:02 (ESPN scoreboard live, read this run; Sportradar live 37-30 H1 0:24 moments earlier). Scores provisional.",
+        "updated": "2026-12-11T19:52:38-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -7488,13 +7488,13 @@
       "id": "nba-2026-1211-sas-bos",
       "league": "NBA",
       "live": {
-        "awayScore": 27,
-        "clock": "9:06",
-        "homeScore": 35,
+        "awayScore": 29,
+        "clock": "7:11",
+        "homeScore": 37,
         "period": "Q2",
-        "progress": 0.31,
-        "report": "Second quarter — Boston leads San Antonio 35-27, Q2 9:06 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T19:49:46-06:00"
+        "progress": 0.35,
+        "report": "NBA Cup final, second quarter — Boston leads San Antonio 37-29, Q2 7:11 (ESPN scoreboard live, read this run; Sportradar live 37-29 Q2 7:37 moments earlier). Scores provisional.",
+        "updated": "2026-12-11T19:52:38-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -15140,6 +15140,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T19:49:46-06:00",
+  "updated": "2026-12-11T19:52:38-06:00",
   "version": 8
 }
