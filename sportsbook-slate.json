@@ -7539,12 +7539,12 @@
       "league": "SOCCER",
       "live": {
         "awayScore": 0,
-        "clock": "58'",
+        "clock": "67'",
         "homeScore": 0,
         "period": "2H",
-        "progress": 0.64,
-        "report": "Leeds United 0-0 at Liverpool in the second half — still goalless at 58', Gudmundsson off target after Szoboszlai was saved and Gakpo went wide (Sportradar + Liverpool.com live, read this run). Scores provisional.",
-        "updated": "2026-12-12T10:17:56-06:00"
+        "progress": 0.74,
+        "report": "Leeds United 0-0 at Liverpool in the second half — still goalless at 67', Ngumoha on for Munoz at 63' as Liverpool press for a breakthrough and Wilson went off target for Leeds (Sportradar + Liverpool.com + The Times live, read this run). Scores provisional.",
+        "updated": "2026-12-12T10:27:59-06:00"
       },
       "mult": {
         "away": 2.7,
@@ -15217,6 +15217,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T10:17:56-06:00",
+  "updated": "2026-12-12T10:27:59-06:00",
   "version": 8
 }
