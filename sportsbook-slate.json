@@ -7484,13 +7484,13 @@
       "id": "nba-2026-1211-sas-bos",
       "league": "NBA",
       "live": {
-        "awayScore": 70,
-        "clock": "6:33",
-        "homeScore": 76,
+        "awayScore": 78,
+        "clock": "2:13",
+        "homeScore": 90,
         "period": "Q4",
-        "progress": 0.86,
-        "report": "NBA Cup final, fourth quarter — Boston leads San Antonio 76-70, Q4 6:33; Paul George 3-pointer at 7:30 Q4 made it 76-70 (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-11T21:18:56-06:00"
+        "progress": 0.95,
+        "report": "NBA Cup final, fourth quarter — Boston leads San Antonio 90-78, Q4 2:13; Dylan Harper's running layup at 2:42 cut it to 87-78 before Boston answered (ESPN scoreboard + play-by-play live, read this run). Scores provisional.",
+        "updated": "2026-12-11T21:29:39-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -7512,13 +7512,13 @@
       "id": "ncaavb-2026-1211-tex-neb",
       "league": "NCAAVB",
       "live": {
-        "awayScore": 0,
+        "awayScore": 1,
         "clock": "0:00",
         "homeScore": 1,
-        "period": "S2",
-        "progress": 0.49,
-        "report": "Regional semifinal in Lincoln — Nebraska leads Texas 1-0 in sets (Set 1: 25-19); Texas leads Set 2 21-16 on points (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T21:09:08-06:00"
+        "period": "S3",
+        "progress": 0.58,
+        "report": "Regional semifinal in Lincoln — sets tied 1-1 (Set 1: Nebraska 25-19; Set 2: Texas 25-18); Nebraska leads Set 3 11-6 (ESPN scoreboard live + Cornhuskers Wire live updates, read this run). Scores provisional.",
+        "updated": "2026-12-11T21:29:39-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -15144,6 +15144,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T21:18:56-06:00",
+  "updated": "2026-12-11T21:29:39-06:00",
   "version": 8
 }
