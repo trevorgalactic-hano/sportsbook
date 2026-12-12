@@ -7512,9 +7512,9 @@
         "clock": "0:00",
         "homeScore": 2,
         "period": "S4",
-        "progress": 0.77,
-        "report": "Regional semifinal in Lincoln — Nebraska leads 2-1 in sets (Set 1: Nebraska 25-19; Set 2: Texas 25-18; Set 3: Nebraska 25-22); Set 4 underway, Nebraska leads 2-1 on points (ESPN scoreboard live, event 401933355, STATUS_IN_PROGRESS, 4th Set, read this run; USA Today live — Nebraska took Set 3, 25-22). Scores provisional.",
-        "updated": "2026-12-11T21:58:27-06:00"
+        "progress": 0.84,
+        "report": "Regional semifinal in Lincoln — Nebraska leads 2-1 in sets (Set 1: Nebraska 25-19; Set 2: Texas 25-18; Set 3: Nebraska 25-22); Set 4 underway, Nebraska leads 9-2 on points (ESPN scoreboard live, event 401933355, STATUS_IN_PROGRESS, 4th Set, read this run). Scores provisional.",
+        "updated": "2026-12-11T22:08:19-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -15140,6 +15140,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T21:58:27-06:00",
+  "updated": "2026-12-11T22:08:19-06:00",
   "version": 8
 }
