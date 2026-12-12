@@ -7558,25 +7558,21 @@
         "reason": "No. 21 Oklahoma is the ranked side in the Bedlam meeting at the Paycom Center in Oklahoma City (ESPN2, noon ET).",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 90,
+        "homeScore": 92,
+        "winner": "home"
+      },
       "home": "Oklahoma Sooners",
       "id": "ncaaw-2026-1212-okst-okla",
       "league": "NCAAW",
-      "live": {
-        "awayScore": 90,
-        "clock": "0:09",
-        "homeScore": 90,
-        "period": "Q4",
-        "progress": 0.99,
-        "report": "Oklahoma State and Oklahoma tied 90-90 in Q4 at Paycom Center — Aaliyah Chavez's layup at 0:09 tied it (LeeLee Bell assist) after Nene Ndiaye's free throw at 0:13; Chavez 39 pts for the Sooners, Liv McGill 34 for the Cowgirls (Sportradar live + Soonersports Game Center, read this run). Scores provisional.",
-        "updated": "2026-12-12T13:07:21-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.3,
         "home": 1.65
       },
       "startsAt": "2026-12-12T11:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Chelsea",
@@ -7592,13 +7588,13 @@
       "id": "soccer-2026-1212-che-mci",
       "league": "SOCCER",
       "live": {
-        "awayScore": 1,
-        "clock": "74'",
-        "homeScore": 2,
+        "awayScore": 3,
+        "clock": "84'",
+        "homeScore": 3,
         "period": "2H",
-        "progress": 0.82,
-        "report": "Manchester City leads Chelsea 2-1 in the second half at the Etihad — Iliman Ndiaye scored at 62' (Elliot Anderson assist) to put City ahead after Haaland's 52' equalizer cancelled Colwill's 20' opener; latest play Ruben Dias yellow card at 72' and Bouaddi shot saved at 71' (Sportradar live + Sky Sports live, read this run). Scores provisional.",
-        "updated": "2026-12-12T13:07:21-06:00"
+        "progress": 0.93,
+        "report": "Chelsea and Manchester City tied 3-3 in the second half at the Etihad — Levi Colwill's own goal at 84' levelled it after Cole Palmer (78') and Morgan Rogers' header (75', Pedro Neto assist) put Chelsea 3-2 up, answering Haaland (52') and Ndiaye (62') for City; Colwill scored Chelsea's 20' opener (Sportradar live + BeSoccer live, read this run). Scores provisional.",
+        "updated": "2026-12-12T13:17:21-06:00"
       },
       "mult": {
         "away": 3.5,
@@ -15229,6 +15225,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T13:07:21-06:00",
+  "updated": "2026-12-12T13:17:21-06:00",
   "version": 8
 }
