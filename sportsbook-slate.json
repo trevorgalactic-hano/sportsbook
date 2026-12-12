@@ -7608,25 +7608,21 @@
         "reason": "No. 6/7 UConn hosts the renewed home-and-home at PeoplesBank Arena in Hartford on FOX — the Huskies have won three straight at home.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 78,
+        "homeScore": 86,
+        "winner": "home"
+      },
       "home": "UConn Huskies",
       "id": "ncaaw-2026-1212-tenn-uconn",
       "league": "NCAAW",
-      "live": {
-        "awayScore": 74,
-        "homeScore": 84,
-        "period": "Q4",
-        "clock": "1:21",
-        "progress": 0.97,
-        "report": "UConn leads Tennessee 84-74, Q4 1:21 at PeoplesBank Arena — Fatmata Janneh's layup at 1:32 cut it to ten; Sarah Strong has 29 points for UConn (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:38:12-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.4,
         "home": 1.6
       },
       "startsAt": "2026-12-12T13:30:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Navy Midshipmen",
@@ -7647,7 +7643,7 @@
         "clock": "0:00",
         "progress": 0.5,
         "report": "Navy and Army are tied 17-17 at halftime at MetLife Stadium — Nolan Bartley's 53-yard field goal at 0:03 Q2 levelled the 127th Army-Navy Game after Dawson Jones' 44-yarder had put Army ahead (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:38:12-06:00"
+        "updated": "2026-12-12T15:59:23-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7669,13 +7665,13 @@
       "id": "ncaam-2026-1212-sju-ala",
       "league": "NCAAM",
       "live": {
-        "awayScore": 36,
-        "homeScore": 43,
-        "period": "H1",
-        "clock": "0:00",
-        "progress": 0.5,
-        "report": "Alabama leads St. John's 43-36 at halftime at Legacy Arena in the C.M. Newton Classic — the Tide closed the first half with a seven-point lead (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:38:12-06:00"
+        "awayScore": 50,
+        "homeScore": 54,
+        "period": "H2",
+        "clock": "13:55",
+        "progress": 0.65,
+        "report": "Alabama leads St. John's 54-50, H2 13:55 at Legacy Arena in the C.M. Newton Classic — St. John's has cut into the halftime lead, outscoring the Tide 14-11 so far in the second half (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T15:59:23-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7697,13 +7693,13 @@
       "id": "ncaam-2026-1212-lou-uk",
       "league": "NCAAM",
       "live": {
-        "awayScore": 22,
-        "homeScore": 23,
+        "awayScore": 38,
+        "homeScore": 40,
         "period": "H1",
-        "clock": "6:25",
-        "progress": 0.34,
-        "report": "Kentucky leads Louisville 23-22, H1 6:25 at Rupp Arena — Zoom Diallo's jump shot at 6:40 put Kentucky ahead; Flory Bidunga has 12 points for Louisville (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:38:12-06:00"
+        "clock": "0:09",
+        "progress": 0.5,
+        "report": "Kentucky leads Louisville 40-38, H1 0:09 at Rupp Arena — the Wildcats edged ahead late in the half after the teams were tied 34-34 at the under-4 timeout (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T15:59:23-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -15253,6 +15249,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T15:38:12-06:00",
+  "updated": "2026-12-12T15:59:23-06:00",
   "version": 8
 }
