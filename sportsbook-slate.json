@@ -7613,13 +7613,13 @@
       "id": "ncaaw-2026-1212-tenn-uconn",
       "league": "NCAAW",
       "live": {
-        "awayScore": 35,
-        "clock": "0:00",
-        "homeScore": 40,
-        "period": "Q2",
-        "progress": 0.5,
-        "report": "UConn leads Tennessee 40-35 at halftime at PeoplesBank Arena \u2014 Kayleigh Heckel's free throw at 0:04 Q2 closed the half after Aaliyah Moore's 3-pointer at 0:09 cut it to 39-35; Q1 went to UConn 21-16, Q2 tied 19-19 (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T14:28:23-06:00"
+        "awayScore": 41,
+        "clock": "6:57",
+        "homeScore": 49,
+        "period": "Q3",
+        "progress": 0.58,
+        "report": "UConn leads Tennessee 49-41, Q3 6:57 at PeoplesBank Arena \u2014 Jovana Popovic's 3-point jump shot at 6:57 Q3 pushed it to 49-41 after Sarah Strong's layup and free throw at 7:47; Q1 went to UConn 21-16, Q2 tied 19-19 (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T14:48:35-06:00"
       },
       "mult": {
         "away": 2.4,
@@ -7642,12 +7642,12 @@
       "league": "NCAAF",
       "live": {
         "awayScore": 7,
-        "clock": "2:55",
+        "clock": "15:00",
         "homeScore": 7,
-        "period": "Q1",
-        "progress": 0.2,
-        "report": "Navy tied Army 7-7, Q1 2:55 at MetLife Stadium \u2014 J. Gutierrez's 2-yard TD pass to Cha. Robinson at 2:55 Q1 answered Bryson Luter's 57-yard TD run; Navy ball at the Navy 35 (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T14:38:04-06:00"
+        "period": "Q2",
+        "progress": 0.25,
+        "report": "Navy tied Army 7-7, Q2 15:00 at MetLife Stadium \u2014 Q1 ended tied after Jackson Gutierrez's 2-yard TD pass to Charles Robinson answered Bryson Luter's 57-yard TD run; Army ball 2nd & 8 at the Navy 47 to start Q2 (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T14:48:35-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7669,13 +7669,13 @@
       "id": "ncaam-2026-1212-sju-ala",
       "league": "NCAAM",
       "live": {
-        "awayScore": 5,
-        "clock": "16:00",
-        "homeScore": 2,
+        "awayScore": 11,
+        "clock": "12:13",
+        "homeScore": 16,
         "period": "H1",
-        "progress": 0.1,
-        "report": "St. John's leads Alabama 5-2, H1 16:00 at Legacy Arena in the C.M. Newton Classic \u2014 early first half (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T14:38:04-06:00"
+        "progress": 0.19,
+        "report": "Alabama leads St. John's 16-11, H1 12:13 at Legacy Arena in the C.M. Newton Classic \u2014 Brandon Garrison's layup at 12:14 made it 16-11 after Aden Holloway's 3 at 12:39; Qayden Samuels 8 pts for Alabama, Keyshawn Hall 9 pts for St. John's (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T14:48:35-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -15245,6 +15245,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T14:38:04-06:00",
+  "updated": "2026-12-12T14:48:35-06:00",
   "version": 8
 }
