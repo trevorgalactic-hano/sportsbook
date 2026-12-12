@@ -7632,25 +7632,21 @@
         "reason": "Navy has won the last two meetings and rides a three-game win streak into the 127th Army-Navy Game at MetLife; the market makes the Midshipmen a small favorite.",
         "side": "away"
       },
-      "final": null,
+      "final": {
+        "awayScore": 24,
+        "homeScore": 27,
+        "winner": "home"
+      },
       "home": "Army Black Knights",
       "id": "ncaaf-2026-1212-navy-army",
       "league": "NCAAF",
-      "live": {
-        "awayScore": 24,
-        "clock": "1:10",
-        "homeScore": 27,
-        "period": "Q4",
-        "progress": 0.98,
-        "report": "Army leads Navy 27-24, Q4 1:10 — Army ball, 1st & 10 at the Navy 27, closing in on the win (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:18:00-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.65,
         "home": 2.3
       },
       "startsAt": "2026-12-12T14:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "St. John's Red Storm",
@@ -7684,25 +7680,21 @@
         "reason": "Louisville is 7-1 and the projection models favor the Cardinals even at Rupp Arena (Talisman Red, Dec 12).",
         "side": "away"
       },
-      "final": null,
+      "final": {
+        "awayScore": 66,
+        "homeScore": 68,
+        "winner": "home"
+      },
       "home": "Kentucky Wildcats",
       "id": "ncaam-2026-1212-lou-uk",
       "league": "NCAAM",
-      "live": {
-        "awayScore": 66,
-        "clock": "0:00",
-        "homeScore": 68,
-        "period": "H2",
-        "progress": 1.0,
-        "report": "Kentucky leads Louisville 68-66, H2 0:00 — Sportradar shows End of H2; the final is not yet triple-verified, so the game stays live and no settlement posts this pass (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:18:00-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.7,
         "home": 2.2
       },
       "startsAt": "2026-12-12T15:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Milwaukee Bucks",
@@ -7717,13 +7709,13 @@
       "id": "nba-2026-1212-mil-mem",
       "league": "NBA",
       "live": {
-        "awayScore": 43,
-        "clock": "0:00",
-        "homeScore": 67,
-        "period": "Q2",
-        "progress": 0.5,
-        "report": "Memphis leads Milwaukee 67-43, Q2 0:00 — the Grizzlies take a 24-point lead into halftime (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:08:00-06:00"
+        "awayScore": 55,
+        "clock": "8:11",
+        "homeScore": 76,
+        "period": "Q3",
+        "progress": 0.58,
+        "report": "Memphis leads Milwaukee 76-55, Q3 8:11 — the Grizzlies have stretched their halftime lead to 21 in the third; Cam Spencer leads Memphis with 18 points (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:28:52-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -7745,13 +7737,13 @@
       "id": "ncaam-2026-1212-mia-tex",
       "league": "NCAAM",
       "live": {
-        "awayScore": 20,
-        "clock": "8:26",
-        "homeScore": 16,
+        "awayScore": 23,
+        "clock": "5:11",
+        "homeScore": 22,
         "period": "H1",
-        "progress": 0.29,
-        "report": "Miami leads Texas 20-16, H1 8:26 — Hurricanes up four midway through the first half at the Houston Hoopfest (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:18:00-06:00"
+        "progress": 0.37,
+        "report": "Miami leads Texas 23-22, H1 5:11 — a one-point game late in the first half at the Houston Hoopfest; Shelton Henderson leads Miami with 7 points (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:28:52-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -15261,6 +15253,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T17:18:00-06:00",
+  "updated": "2026-12-12T17:28:52-06:00",
   "version": 8
 }
