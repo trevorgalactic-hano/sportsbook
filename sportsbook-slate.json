@@ -7407,25 +7407,21 @@
         "reason": "No. 2 seed Penn State is 25-6 and swept Yale in the second round.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 1,
+        "homeScore": 3,
+        "winner": "home"
+      },
       "home": "Penn State Nittany Lions",
       "id": "ncaavb-2026-1211-ore-psu",
       "league": "NCAAVB",
-      "live": {
-        "awayScore": 1,
-        "clock": "—",
-        "homeScore": 2,
-        "period": "S4",
-        "progress": 0.89,
-        "report": "Set 4 in progress in Lincoln — Penn State leads Oregon 2 sets to 1 (25-12, 25-12, Oregon 25-22 in Set 3) and leads Set 4 15-14 on points (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T19:18:47-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.2,
         "home": 1.7
       },
       "startsAt": "2026-12-11T17:30:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Michigan Wolverines",
@@ -7435,25 +7431,21 @@
         "reason": "No. 2 Michigan is 10-0 and opens Big Ten play on the road — the Wolverines' closest win all season is still 11 points (over UConn).",
         "side": "away"
       },
-      "final": null,
+      "final": {
+        "awayScore": 93,
+        "homeScore": 51,
+        "winner": "away"
+      },
       "home": "Maryland Terrapins",
       "id": "ncaaw-2026-1211-mich-md",
       "league": "NCAAW",
-      "live": {
-        "awayScore": 59,
-        "clock": "4:10",
-        "homeScore": 33,
-        "period": "Q3",
-        "progress": 0.65,
-        "report": "Third quarter in College Park — No. 2 Michigan leads Maryland 59-33, Q3 4:10 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T19:18:47-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.6,
         "home": 2.4
       },
       "startsAt": "2026-12-11T18:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Tennessee Volunteers",
@@ -7468,13 +7460,13 @@
       "id": "ncaam-2026-1211-tenn-pur",
       "league": "NCAAM",
       "live": {
-        "awayScore": 8,
-        "clock": "14:07",
-        "homeScore": 9,
+        "awayScore": 30,
+        "clock": "1:03",
+        "homeScore": 37,
         "period": "H1",
-        "progress": 0.15,
-        "report": "First half at Mackey Arena — Purdue leads Tennessee 9-8, H1 14:07 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T19:18:47-06:00"
+        "progress": 0.47,
+        "report": "First half at Mackey Arena — Purdue leads Tennessee 37-30, H1 1:03 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T19:49:46-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -7496,13 +7488,13 @@
       "id": "nba-2026-1211-sas-bos",
       "league": "NBA",
       "live": {
-        "awayScore": 6,
-        "clock": "9:28",
-        "homeScore": 3,
-        "period": "Q1",
-        "progress": 0.05,
-        "report": "First quarter — San Antonio leads Boston 6-3, Q1 9:28 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T19:18:47-06:00"
+        "awayScore": 27,
+        "clock": "9:06",
+        "homeScore": 35,
+        "period": "Q2",
+        "progress": 0.31,
+        "report": "Second quarter — Boston leads San Antonio 35-27, Q2 9:06 (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T19:49:46-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -15148,6 +15140,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T19:18:47-06:00",
+  "updated": "2026-12-11T19:49:46-06:00",
   "version": 8
 }
