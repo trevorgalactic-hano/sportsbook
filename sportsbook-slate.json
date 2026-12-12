@@ -7709,13 +7709,13 @@
       "id": "nba-2026-1212-mil-mem",
       "league": "NBA",
       "live": {
-        "awayScore": 55,
-        "clock": "8:11",
-        "homeScore": 76,
+        "awayScore": 70,
+        "homeScore": 85,
         "period": "Q3",
-        "progress": 0.58,
-        "report": "Memphis leads Milwaukee 76-55, Q3 8:11 — the Grizzlies have stretched their halftime lead to 21 in the third; Cam Spencer leads Memphis with 18 points (ESPN live scoreboard, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:28:52-06:00"
+        "clock": "3:49",
+        "progress": 0.67,
+        "report": "Memphis leads Milwaukee 85-70, Q3 3:49 — the Grizzlies remain in control in the third quarter, up 15 (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:38:16-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -7737,13 +7737,13 @@
       "id": "ncaam-2026-1212-mia-tex",
       "league": "NCAAM",
       "live": {
-        "awayScore": 23,
-        "clock": "5:11",
-        "homeScore": 22,
+        "awayScore": 37,
+        "homeScore": 31,
         "period": "H1",
-        "progress": 0.37,
-        "report": "Miami leads Texas 23-22, H1 5:11 — a one-point game late in the first half at the Houston Hoopfest; Shelton Henderson leads Miami with 7 points (ESPN live scoreboard, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:28:52-06:00"
+        "clock": "0:49",
+        "progress": 0.48,
+        "report": "Miami leads Texas 37-31, H1 0:49 — the Hurricanes have opened a six-point edge in the final minute of the first half at the Houston Hoopfest (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:38:16-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -15253,6 +15253,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T17:28:52-06:00",
+  "updated": "2026-12-12T17:38:16-06:00",
   "version": 8
 }
