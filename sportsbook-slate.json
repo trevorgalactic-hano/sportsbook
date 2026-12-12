@@ -7563,13 +7563,13 @@
       "id": "ncaaw-2026-1212-okst-okla",
       "league": "NCAAW",
       "live": {
-        "awayScore": 40,
-        "clock": "5:26",
-        "homeScore": 27,
+        "awayScore": 44,
+        "clock": "0:55",
+        "homeScore": 40,
         "period": "Q2",
-        "progress": 0.36,
-        "report": "Oklahoma State leads 40-27 in Q2 at Paycom Center — Cowgirls have outscored Oklahoma 15-2 in Q2 after a 25-25 Q1; Liv McGill leads with 22 points and Callin Hake's 3 at 5:54 pushed the lead to 13.",
-        "updated": "2026-12-12T11:38:17-06:00"
+        "progress": 0.48,
+        "report": "Oklahoma State leads 44-40 late in Q2 at Paycom Center — Oklahoma has cut a 17-point deficit with a 13-0 run since 4:08 (Aaliyah Chavez jumper at 0:55, 14 pts); Liv McGill leads the Cowgirls with 22 points. Scores provisional.",
+        "updated": "2026-12-12T11:48:17-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7593,12 +7593,12 @@
       "league": "SOCCER",
       "live": {
         "awayScore": 0,
-        "clock": "6'",
+        "clock": "16'",
         "homeScore": 0,
         "period": "1H",
-        "progress": 0.07,
-        "report": "Chelsea 0-0 at Manchester City early at the Etihad — goalless at 6'; Chelsea have the first two corners and a Levi Colwill shot off target at 4' (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T11:38:17-06:00"
+        "progress": 0.18,
+        "report": "Chelsea 0-0 at Manchester City at the Etihad — goalless at 16'; Pedro Neto shot off target at 14', Chelsea have 2 corners and 52% possession (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T11:48:17-06:00"
       },
       "mult": {
         "away": 3.5,
@@ -15229,6 +15229,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T11:38:17-06:00",
+  "updated": "2026-12-12T11:48:17-06:00",
   "version": 8
 }
