@@ -7563,13 +7563,13 @@
       "id": "ncaaw-2026-1212-okst-okla",
       "league": "NCAAW",
       "live": {
-        "awayScore": 60,
-        "clock": "4:59",
-        "homeScore": 50,
+        "awayScore": 67,
+        "clock": "0:21",
+        "homeScore": 59,
         "period": "Q3",
-        "progress": 0.63,
-        "report": "Oklahoma State leads 60-50 in Q3 at Paycom Center — Liv McGill free throws at 5:11 Q3 pushed her to 26 pts; Audi Crooks 15, Aaliyah Chavez 19 for Oklahoma (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T12:17:58-06:00"
+        "progress": 0.74,
+        "report": "Oklahoma State leads 67-59 late in Q3 at Paycom Center — Aaliyah Chavez made two free throws at 0:21 Q3 (24 pts); Liv McGill 28 pts and Audi Crooks 19 for Oklahoma State (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T12:28:18-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7593,12 +7593,12 @@
       "league": "SOCCER",
       "live": {
         "awayScore": 1,
-        "clock": "45'",
+        "clock": "45+7'",
         "homeScore": 0,
-        "period": "1H",
+        "period": "HT",
         "progress": 0.5,
-        "report": "Chelsea leads 1-0 at Manchester City at the Etihad — Levi Colwill goal at 20' (Pedro Neto assist); Ayyoub Bouaddi shot off target at 42' the latest City chance (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T12:17:58-06:00"
+        "report": "Chelsea leads 1-0 at Manchester City at halftime at the Etihad — Levi Colwill goal at 20' (Pedro Neto assist); Ayyoub Bouaddi shot off target at 45+6' the last City chance before the break (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T12:28:18-06:00"
       },
       "mult": {
         "away": 3.5,
@@ -15229,6 +15229,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T12:17:58-06:00",
+  "updated": "2026-12-12T12:28:18-06:00",
   "version": 8
 }
