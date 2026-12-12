@@ -7562,7 +7562,15 @@
       "home": "Oklahoma Sooners",
       "id": "ncaaw-2026-1212-okst-okla",
       "league": "NCAAW",
-      "live": null,
+      "live": {
+        "awayScore": 3,
+        "clock": "7:53",
+        "homeScore": 4,
+        "period": "Q1",
+        "progress": 0.05,
+        "report": "Oklahoma leads 4-3 early in Q1 at Paycom Center — Aaliyah Chavez's layup put the Sooners ahead after Audi Crooks opened the scoring for the Cowgirls.",
+        "updated": "2026-12-12T11:08:33-06:00"
+      },
       "mult": {
         "away": 2.3,
         "home": 1.65
@@ -15213,6 +15221,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T10:58:00-06:00",
+  "updated": "2026-12-12T11:08:33-06:00",
   "version": 8
 }
