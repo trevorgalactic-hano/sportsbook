@@ -7613,13 +7613,13 @@
       "id": "ncaaw-2026-1212-tenn-uconn",
       "league": "NCAAW",
       "live": {
-        "awayScore": 70,
-        "homeScore": 78,
+        "awayScore": 74,
+        "homeScore": 84,
         "period": "Q4",
-        "clock": "3:11",
-        "progress": 0.92,
-        "report": "UConn leads Tennessee 78-70, Q4 3:11 at PeoplesBank Arena — the Huskies hold an eight-point lead late in the fourth (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:27:21-06:00"
+        "clock": "1:21",
+        "progress": 0.97,
+        "report": "UConn leads Tennessee 84-74, Q4 1:21 at PeoplesBank Arena — Fatmata Janneh's layup at 1:32 cut it to ten; Sarah Strong has 29 points for UConn (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T15:38:12-06:00"
       },
       "mult": {
         "away": 2.4,
@@ -7641,13 +7641,13 @@
       "id": "ncaaf-2026-1212-navy-army",
       "league": "NCAAF",
       "live": {
-        "awayScore": 14,
+        "awayScore": 17,
         "homeScore": 17,
         "period": "Q2",
-        "clock": "0:38",
-        "progress": 0.49,
-        "report": "Army leads Navy 17-14, Q2 0:38 at MetLife Stadium — Dawson Jones' 44-yard field goal at 1:12 put Army ahead late in the half in the 127th Army-Navy Game (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:27:21-06:00"
+        "clock": "0:00",
+        "progress": 0.5,
+        "report": "Navy and Army are tied 17-17 at halftime at MetLife Stadium — Nolan Bartley's 53-yard field goal at 0:03 Q2 levelled the 127th Army-Navy Game after Dawson Jones' 44-yarder had put Army ahead (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T15:38:12-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7675,7 +7675,7 @@
         "clock": "0:00",
         "progress": 0.5,
         "report": "Alabama leads St. John's 43-36 at halftime at Legacy Arena in the C.M. Newton Classic — the Tide closed the first half with a seven-point lead (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:27:21-06:00"
+        "updated": "2026-12-12T15:38:12-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7697,13 +7697,13 @@
       "id": "ncaam-2026-1212-lou-uk",
       "league": "NCAAM",
       "live": {
-        "awayScore": 18,
-        "homeScore": 16,
+        "awayScore": 22,
+        "homeScore": 23,
         "period": "H1",
-        "clock": "10:06",
-        "progress": 0.25,
-        "report": "Louisville leads Kentucky 18-16, H1 10:06 at Rupp Arena — the Cardinals still ahead on the glass in the rivalry game; Louisville is without leading scorer Seth Trimble (right ankle) (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T15:27:21-06:00"
+        "clock": "6:25",
+        "progress": 0.34,
+        "report": "Kentucky leads Louisville 23-22, H1 6:25 at Rupp Arena — Zoom Diallo's jump shot at 6:40 put Kentucky ahead; Flory Bidunga has 12 points for Louisville (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T15:38:12-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -15253,6 +15253,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T15:27:21-06:00",
+  "updated": "2026-12-12T15:38:12-06:00",
   "version": 8
 }
