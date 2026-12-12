@@ -7533,26 +7533,22 @@
         "reason": "The Matchweek 15 model splits Anfield 38-33 with the draw live at 28% — too close for Fairy to call, and the three-way line says so.",
         "side": "none"
       },
-      "final": null,
+      "final": {
+        "awayScore": 0,
+        "homeScore": 0,
+        "winner": "tie"
+      },
       "home": "Liverpool",
       "id": "soccer-2026-1212-lee-liv",
       "league": "SOCCER",
-      "live": {
-        "awayScore": 0,
-        "clock": "87'",
-        "homeScore": 0,
-        "period": "2H",
-        "progress": 0.97,
-        "report": "Leeds United 0-0 at Liverpool in the second half — still goalless at 87', Bogle's shot on target saved at 87' and Wirtz's shot on target saved at 88' as both sides press for a late winner (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T10:47:00-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.7,
         "draw": 3.2,
         "home": 2.4
       },
       "startsAt": "2026-12-12T09:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Oklahoma State Cowgirls",
@@ -15217,6 +15213,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T10:47:00-06:00",
+  "updated": "2026-12-12T10:58:00-06:00",
   "version": 8
 }
