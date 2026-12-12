@@ -7638,12 +7638,12 @@
       "league": "NCAAF",
       "live": {
         "awayScore": 24,
+        "clock": "5:28",
         "homeScore": 27,
         "period": "Q4",
-        "clock": "7:26",
-        "progress": 0.88,
-        "report": "Army leads Navy 27-24, Q4 7:26 — Army has scored 10 in the fourth to take the lead, Army ball at its own 35 (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T16:57:21-06:00"
+        "progress": 0.91,
+        "report": "Army leads Navy 27-24, Q4 5:28 — Army ball, 3rd & 1 at its own 25 (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:08:00-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -7689,13 +7689,13 @@
       "id": "ncaam-2026-1212-lou-uk",
       "league": "NCAAM",
       "live": {
-        "awayScore": 60,
-        "homeScore": 62,
+        "awayScore": 62,
+        "clock": "2:31",
+        "homeScore": 64,
         "period": "H2",
-        "clock": "4:59",
-        "progress": 0.88,
-        "report": "Kentucky leads Louisville 62-60, H2 4:59 — Louisville has cut the Kentucky lead to two late in the second half (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T16:57:21-06:00"
+        "progress": 0.94,
+        "report": "Kentucky leads Louisville 64-62, H2 2:31 — Kentucky holding a two-point lead late in the second half (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:08:00-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -7717,13 +7717,13 @@
       "id": "nba-2026-1212-mil-mem",
       "league": "NBA",
       "live": {
-        "awayScore": 35,
-        "homeScore": 51,
+        "awayScore": 43,
+        "clock": "0:00",
+        "homeScore": 67,
         "period": "Q2",
-        "clock": "4:15",
-        "progress": 0.41,
-        "report": "Memphis leads Milwaukee 51-35, Q2 4:15 — the Grizzlies have pushed the lead to sixteen in the second quarter (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T16:57:21-06:00"
+        "progress": 0.5,
+        "report": "Memphis leads Milwaukee 67-43, Q2 0:00 — the Grizzlies take a 24-point lead into halftime (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:08:00-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -7745,13 +7745,13 @@
       "id": "ncaam-2026-1212-mia-tex",
       "league": "NCAAM",
       "live": {
-        "awayScore": 2,
-        "homeScore": 5,
+        "awayScore": 13,
+        "clock": "11:59",
+        "homeScore": 10,
         "period": "H1",
-        "clock": "16:55",
-        "progress": 0.08,
-        "report": "Texas leads Miami 5-2, H1 16:55 — early going at the Toyota Center Hoopfest (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T16:57:21-06:00"
+        "progress": 0.2,
+        "report": "Miami leads Texas 13-10, H1 11:59 — Malik Reneau layup puts Miami ahead in the first half (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:08:00-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -15261,6 +15261,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T16:57:21-06:00",
+  "updated": "2026-12-12T17:08:00-06:00",
   "version": 8
 }
