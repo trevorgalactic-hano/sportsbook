@@ -7563,13 +7563,13 @@
       "id": "ncaaw-2026-1212-okst-okla",
       "league": "NCAAW",
       "live": {
-        "awayScore": 16,
-        "clock": "4:12",
-        "homeScore": 15,
-        "period": "Q1",
-        "progress": 0.15,
-        "report": "Oklahoma State leads 16-15 in Q1 at Paycom Center — Liv McGill has 11 points for the Cowgirls; Sahara Williams' layup kept Oklahoma within one.",
-        "updated": "2026-12-12T11:17:47-06:00"
+        "awayScore": 25,
+        "clock": "9:33",
+        "homeScore": 25,
+        "period": "Q2",
+        "progress": 0.26,
+        "report": "Tied 25-25 early in Q2 at Paycom Center — Audi Crooks' layup at the Q1 buzzer (Liv McGill assist) leveled it; McGill leads the Cowgirls with 16 points.",
+        "updated": "2026-12-12T11:28:04-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -15221,6 +15221,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T11:17:47-06:00",
+  "updated": "2026-12-12T11:28:04-06:00",
   "version": 8
 }
