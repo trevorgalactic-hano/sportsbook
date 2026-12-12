@@ -7613,13 +7613,13 @@
       "id": "ncaaw-2026-1212-tenn-uconn",
       "league": "NCAAW",
       "live": {
-        "awayScore": 11,
-        "clock": "4:03",
-        "homeScore": 13,
+        "awayScore": 16,
+        "clock": "0:00",
+        "homeScore": 21,
         "period": "Q1",
-        "progress": 0.15,
-        "report": "UConn leads Tennessee 13-11 at the first media timeout in Q1 at PeoplesBank Arena — the Huskies' early 8-0 run made it 11-3, then the Lady Vols answered with an 8-0 run on Kaylene Smikle free throws and 3-pointers from Rylie Theuerkauf and Fatmata Janneh (Sportradar live + Knox News live, read this run). Scores provisional.",
-        "updated": "2026-12-12T13:47:59-06:00"
+        "progress": 0.25,
+        "report": "UConn leads Tennessee 21-16 at the end of Q1 at PeoplesBank Arena — Tennessee tied it 16-16 on Kennedy Fauntleroy's 3-pointer at 1:38 Q1, then Blanca Quiñonez hit two free throws and Allie Ziebell's 3-pointer at 0:41 Q1 pushed UConn ahead (Sportradar live play-by-play, read this run; Vols Wire had UConn 18-16 at 0:54 Q1). Scores provisional.",
+        "updated": "2026-12-12T13:58:16-06:00"
       },
       "mult": {
         "away": 2.4,
@@ -15229,6 +15229,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T13:47:59-06:00",
+  "updated": "2026-12-12T13:58:16-06:00",
   "version": 8
 }
