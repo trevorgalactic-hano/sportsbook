@@ -7455,25 +7455,21 @@
         "reason": "No. 17 Tennessee catches Purdue at 4-6 and reeling from home losses to Iowa and Iowa State — the Vols' defense travels.",
         "side": "away"
       },
-      "final": null,
+      "final": {
+        "awayScore": 63,
+        "homeScore": 90,
+        "winner": "home"
+      },
       "home": "Purdue Boilermakers",
       "id": "ncaam-2026-1211-tenn-pur",
       "league": "NCAAM",
-      "live": {
-        "awayScore": 57,
-        "clock": "2:45",
-        "homeScore": 87,
-        "period": "H2",
-        "progress": 0.93,
-        "report": "Second half at Mackey Arena — Purdue leads Tennessee 87-57, H2 2:45 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T20:59:02-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 1.7,
         "home": 2.2
       },
       "startsAt": "2026-12-11T19:00:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "San Antonio Spurs",
@@ -7488,13 +7484,13 @@
       "id": "nba-2026-1211-sas-bos",
       "league": "NBA",
       "live": {
-        "awayScore": 59,
-        "clock": "0:03",
-        "homeScore": 71,
-        "period": "Q3",
-        "progress": 0.75,
-        "report": "NBA Cup final, third quarter — Boston leads San Antonio 71-59 with 3.5 seconds left in Q3 (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T20:59:02-06:00"
+        "awayScore": 68,
+        "clock": "8:33",
+        "homeScore": 73,
+        "period": "Q4",
+        "progress": 0.82,
+        "report": "NBA Cup final, fourth quarter — Boston leads San Antonio 73-68, Q4 8:33; the Spurs have cut a 12-point third-quarter deficit to five (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T21:09:08-06:00"
       },
       "mult": {
         "away": 1.6,
@@ -7520,9 +7516,9 @@
         "clock": "0:00",
         "homeScore": 1,
         "period": "S2",
-        "progress": 0.42,
-        "report": "Regional semifinal in Lincoln — Nebraska leads Texas 1-0 in sets (Set 1: 25-19); Texas leads Set 2 13-8 on points (ESPN scoreboard live, read this run). Scores provisional.",
-        "updated": "2026-12-11T20:59:02-06:00"
+        "progress": 0.49,
+        "report": "Regional semifinal in Lincoln — Nebraska leads Texas 1-0 in sets (Set 1: 25-19); Texas leads Set 2 21-16 on points (ESPN scoreboard live, read this run). Scores provisional.",
+        "updated": "2026-12-11T21:09:08-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -15148,6 +15144,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-11T20:59:02-06:00",
+  "updated": "2026-12-11T21:09:08-06:00",
   "version": 8
 }
