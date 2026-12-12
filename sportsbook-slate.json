@@ -7563,13 +7563,13 @@
       "id": "ncaaw-2026-1212-okst-okla",
       "league": "NCAAW",
       "live": {
-        "awayScore": 78,
-        "clock": "3:59",
-        "homeScore": 76,
+        "awayScore": 89,
+        "clock": "1:08",
+        "homeScore": 83,
         "period": "Q4",
-        "progress": 0.9,
-        "report": "Oklahoma State leads 78-76 in Q4 at Paycom Center — Aaliyah Chavez's jumper at 4:40 cut it to two; Liv McGill 30 pts for the Cowgirls, Chavez 32 for the Sooners (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T12:48:07-06:00"
+        "progress": 0.97,
+        "report": "Oklahoma State leads 89-83 in Q4 at Paycom Center — Aaliyah Chavez's jumper at 1:08 cut it to six after Liv McGill's layup at 1:16; McGill 34 pts for the Cowgirls, Chavez 34 for the Sooners (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T12:58:07-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7593,12 +7593,12 @@
       "league": "SOCCER",
       "live": {
         "awayScore": 1,
-        "clock": "54'",
-        "homeScore": 1,
+        "clock": "64'",
+        "homeScore": 2,
         "period": "2H",
-        "progress": 0.6,
-        "report": "Chelsea and Manchester City tied 1-1 in the second half at the Etihad — Erling Haaland equalized at 52' (Jeremy Doku assist) after Levi Colwill's 20' opener; Marco Palestra shot off target at 53' (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T12:48:07-06:00"
+        "progress": 0.71,
+        "report": "Manchester City leads Chelsea 2-1 in the second half at the Etihad — Iliman Ndiaye scored at 62' (Elliot Anderson assist) to put City ahead after Haaland's 52' equalizer cancelled Colwill's 20' opener (Sportradar live + The Times live, read this run). Scores provisional.",
+        "updated": "2026-12-12T12:58:07-06:00"
       },
       "mult": {
         "away": 3.5,
@@ -15229,6 +15229,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T12:48:07-06:00",
+  "updated": "2026-12-12T12:58:07-06:00",
   "version": 8
 }
