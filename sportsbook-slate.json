@@ -7589,12 +7589,12 @@
       "league": "SOCCER",
       "live": {
         "awayScore": 3,
-        "clock": "84'",
+        "clock": "90+4'",
         "homeScore": 3,
         "period": "2H",
-        "progress": 0.93,
-        "report": "Chelsea and Manchester City tied 3-3 in the second half at the Etihad — Levi Colwill's own goal at 84' levelled it after Cole Palmer (78') and Morgan Rogers' header (75', Pedro Neto assist) put Chelsea 3-2 up, answering Haaland (52') and Ndiaye (62') for City; Colwill scored Chelsea's 20' opener (Sportradar live + BeSoccer live, read this run). Scores provisional.",
-        "updated": "2026-12-12T13:17:21-06:00"
+        "progress": 0.99,
+        "report": "Chelsea and Manchester City level 3-3 deep in second-half stoppage time at the Etihad — 11 minutes added after two long VAR reviews; Colwill (20') opened for Chelsea, Haaland (52') and Ndiaye (62') flipped it for City, Rogers (75') and Palmer (78') put Chelsea back in front, then a Colwill own goal (84') levelled it again (Sportradar live + Flashscore live + Sky Sports live, read this run). Scores provisional.",
+        "updated": "2026-12-12T13:28:35-06:00"
       },
       "mult": {
         "away": 3.5,
@@ -15225,6 +15225,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T13:17:21-06:00",
+  "updated": "2026-12-12T13:28:35-06:00",
   "version": 8
 }
