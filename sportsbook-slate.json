@@ -7613,13 +7613,13 @@
       "id": "ncaaw-2026-1212-tenn-uconn",
       "league": "NCAAW",
       "live": {
-        "awayScore": 30,
-        "clock": "2:19",
-        "homeScore": 35,
+        "awayScore": 35,
+        "clock": "0:00",
+        "homeScore": 40,
         "period": "Q2",
-        "progress": 0.44,
-        "report": "UConn leads Tennessee 35-30, Q2 2:19 at PeoplesBank Arena — Olivia Vukosa's free throw at 4:12 Q2 made it 35-30 after Kennedy Fauntleroy's free throws cut it to 34-30 at 4:55; Q1 went to UConn 21-16 (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T14:18:01-06:00"
+        "progress": 0.5,
+        "report": "UConn leads Tennessee 40-35 at halftime at PeoplesBank Arena — Kayleigh Heckel's free throw at 0:04 Q2 closed the half after Aaliyah Moore's 3-pointer at 0:09 cut it to 39-35; Q1 went to UConn 21-16, Q2 tied 19-19 (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T14:28:23-06:00"
       },
       "mult": {
         "away": 2.4,
@@ -7642,12 +7642,12 @@
       "league": "NCAAF",
       "live": {
         "awayScore": 0,
-        "clock": "12:53",
-        "homeScore": 0,
+        "clock": "8:32",
+        "homeScore": 7,
         "period": "Q1",
-        "progress": 0.04,
-        "report": "Army and Navy tied 0-0, Q1 12:53 at MetLife Stadium — Army's opening drive is underway, 2nd & 6 at the Army 40 after Godspower Nwawuihe's 4-yard rush at 13:03 Q1 (Sportradar live, read this run). Scores provisional.",
-        "updated": "2026-12-12T14:18:01-06:00"
+        "progress": 0.11,
+        "report": "Army leads Navy 7-0, Q1 8:32 at MetLife Stadium — Bryson Luter's 57-yard TD run at 11:42 Q1 (Dawson Jones XP) opened the scoring; Navy ball 3rd & 1 at the Army 38 (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T14:28:23-06:00"
       },
       "mult": {
         "away": 1.65,
@@ -15237,6 +15237,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T14:18:01-06:00",
+  "updated": "2026-12-12T14:28:23-06:00",
   "version": 8
 }
