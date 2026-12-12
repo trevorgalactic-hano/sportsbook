@@ -7709,13 +7709,13 @@
       "id": "nba-2026-1212-mil-mem",
       "league": "NBA",
       "live": {
-        "awayScore": 70,
-        "homeScore": 85,
-        "period": "Q3",
-        "clock": "3:49",
-        "progress": 0.67,
-        "report": "Memphis leads Milwaukee 85-70, Q3 3:49 — the Grizzlies remain in control in the third quarter, up 15 (ESPN live scoreboard, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:38:16-06:00"
+        "awayScore": 83,
+        "homeScore": 103,
+        "period": "Q4",
+        "clock": "10:33",
+        "progress": 0.78,
+        "report": "Memphis leads Milwaukee 103-83, Q4 10:33 — the Grizzlies remain in control in the fourth quarter, up 20 (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:49:18-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -7737,13 +7737,13 @@
       "id": "ncaam-2026-1212-mia-tex",
       "league": "NCAAM",
       "live": {
-        "awayScore": 37,
-        "homeScore": 31,
+        "awayScore": 39,
+        "homeScore": 34,
         "period": "H1",
-        "clock": "0:49",
-        "progress": 0.48,
-        "report": "Miami leads Texas 37-31, H1 0:49 — the Hurricanes have opened a six-point edge in the final minute of the first half at the Houston Hoopfest (ESPN live scoreboard, read this run). Scores provisional.",
-        "updated": "2026-12-12T17:38:16-06:00"
+        "clock": "0:00",
+        "progress": 0.5,
+        "report": "Miami leads Texas 39-34 at halftime — the Hurricanes take a five-point edge into the break at the Houston Hoopfest (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:49:18-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7765,7 +7765,15 @@
       "home": "New England Revolution",
       "id": "soccer-2026-1212-cha-ne",
       "league": "SOCCER",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "homeScore": 0,
+        "period": "1H",
+        "clock": "7'",
+        "progress": 0.08,
+        "report": "Charlotte FC and New England Revolution are tied 0-0, 7' — scoreless early in the Eastern Conference Final at Gillette Stadium (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:49:18-06:00"
+      },
       "mult": {
         "away": 3.2,
         "draw": 3.4,
@@ -7786,7 +7794,15 @@
       "home": "Pittsburgh Panthers",
       "id": "ncaavb-2026-1212-fla-pitt",
       "league": "NCAAVB",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "homeScore": 0,
+        "period": "Set 1",
+        "clock": "12-8",
+        "progress": 0.1,
+        "report": "Pittsburgh leads Florida 12-8 on points in Set 1, sets 0-0 — the regional final is underway at the Petersen Events Center (ESPN live scoreboard, read this run). Scores provisional.",
+        "updated": "2026-12-12T17:49:18-06:00"
+      },
       "mult": {
         "away": 2.3,
         "home": 1.65
@@ -15253,6 +15269,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T17:38:16-06:00",
+  "updated": "2026-12-12T17:49:18-06:00",
   "version": 8
 }
