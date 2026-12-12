@@ -7537,7 +7537,15 @@
       "home": "Liverpool",
       "id": "soccer-2026-1212-lee-liv",
       "league": "SOCCER",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "7'",
+        "homeScore": 0,
+        "period": "1H",
+        "progress": 0.08,
+        "report": "Leeds United 0-0 at Liverpool in 1H, 7' played — level, no goals yet at Anfield; Harry Wilson shot on target saved at 7' (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T09:09:26-06:00"
+      },
       "mult": {
         "away": 2.7,
         "draw": 3.2,
@@ -15209,6 +15217,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T09:04:13-06:00",
+  "updated": "2026-12-12T09:09:26-06:00",
   "version": 8
 }
