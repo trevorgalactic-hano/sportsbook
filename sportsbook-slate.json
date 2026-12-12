@@ -7583,26 +7583,22 @@
         "reason": "The model makes Manchester City a 51.5% favorite at the Etihad — the clearest edge on the Matchweek 15 board (scoreAI).",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 3,
+        "homeScore": 3,
+        "winner": "tie"
+      },
       "home": "Manchester City",
       "id": "soccer-2026-1212-che-mci",
       "league": "SOCCER",
-      "live": {
-        "awayScore": 3,
-        "clock": "90+4'",
-        "homeScore": 3,
-        "period": "2H",
-        "progress": 0.99,
-        "report": "Chelsea and Manchester City level 3-3 deep in second-half stoppage time at the Etihad — 11 minutes added after two long VAR reviews; Colwill (20') opened for Chelsea, Haaland (52') and Ndiaye (62') flipped it for City, Rogers (75') and Palmer (78') put Chelsea back in front, then a Colwill own goal (84') levelled it again (Sportradar live + Flashscore live + Sky Sports live, read this run). Scores provisional.",
-        "updated": "2026-12-12T13:28:35-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 3.5,
         "draw": 3.4,
         "home": 1.8
       },
       "startsAt": "2026-12-12T11:30:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Tennessee Lady Volunteers",
@@ -7616,7 +7612,15 @@
       "home": "UConn Huskies",
       "id": "ncaaw-2026-1212-tenn-uconn",
       "league": "NCAAW",
-      "live": null,
+      "live": {
+        "awayScore": 3,
+        "clock": "7:47",
+        "homeScore": 4,
+        "period": "Q1",
+        "progress": 0.06,
+        "report": "UConn leads Tennessee 4-3 early in Q1 at PeoplesBank Arena in Hartford — Sarah Strong's layup opened the scoring, Nya Robertson's 3 put the Lady Vols up 3-2, and Ashlynn Shade's layup at 8:58 put UConn back in front (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T13:38:27-06:00"
+      },
       "mult": {
         "away": 2.4,
         "home": 1.6
@@ -15225,6 +15229,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T13:28:35-06:00",
+  "updated": "2026-12-12T13:38:27-06:00",
   "version": 8
 }
