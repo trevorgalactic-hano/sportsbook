@@ -7563,13 +7563,13 @@
       "id": "ncaaw-2026-1212-okst-okla",
       "league": "NCAAW",
       "live": {
-        "awayScore": 25,
-        "clock": "9:33",
-        "homeScore": 25,
+        "awayScore": 40,
+        "clock": "5:26",
+        "homeScore": 27,
         "period": "Q2",
-        "progress": 0.26,
-        "report": "Tied 25-25 early in Q2 at Paycom Center — Audi Crooks' layup at the Q1 buzzer (Liv McGill assist) leveled it; McGill leads the Cowgirls with 16 points.",
-        "updated": "2026-12-12T11:28:04-06:00"
+        "progress": 0.36,
+        "report": "Oklahoma State leads 40-27 in Q2 at Paycom Center — Cowgirls have outscored Oklahoma 15-2 in Q2 after a 25-25 Q1; Liv McGill leads with 22 points and Callin Hake's 3 at 5:54 pushed the lead to 13.",
+        "updated": "2026-12-12T11:38:17-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7591,7 +7591,15 @@
       "home": "Manchester City",
       "id": "soccer-2026-1212-che-mci",
       "league": "SOCCER",
-      "live": null,
+      "live": {
+        "awayScore": 0,
+        "clock": "6'",
+        "homeScore": 0,
+        "period": "1H",
+        "progress": 0.07,
+        "report": "Chelsea 0-0 at Manchester City early at the Etihad — goalless at 6'; Chelsea have the first two corners and a Levi Colwill shot off target at 4' (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T11:38:17-06:00"
+      },
       "mult": {
         "away": 3.5,
         "draw": 3.4,
@@ -15221,6 +15229,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T11:28:04-06:00",
+  "updated": "2026-12-12T11:38:17-06:00",
   "version": 8
 }
