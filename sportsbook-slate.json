@@ -8235,12 +8235,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 0,
-    "homeScore": 10,
+    "homeScore": 17,
     "period": "Q2",
-    "clock": "8:48",
-    "progress": 0.35,
-    "report": "Cleveland lead Atlanta 10-0 in Q2 at Huntington Bank Field — Cleveland ball, 1st & 10 at the 50 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:49:54-06:00"
+    "clock": "2:45",
+    "progress": 0.45,
+    "report": "Cleveland lead Atlanta 17-0 in Q2 at Huntington Bank Field (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:59:54-06:00"
    },
    "mult": {
     "away": 2.2,
@@ -8265,10 +8265,10 @@
     "awayScore": 16,
     "homeScore": 3,
     "period": "Q2",
-    "clock": "12:30",
-    "progress": 0.29,
-    "report": "Chicago lead Miami 16-3 in Q2 at Hard Rock Stadium — Chicago ball (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:49:54-06:00"
+    "clock": "9:52",
+    "progress": 0.34,
+    "report": "Chicago lead Miami 16-3 in Q2 at Hard Rock Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:59:54-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8293,10 +8293,10 @@
     "awayScore": 7,
     "homeScore": 6,
     "period": "Q2",
-    "clock": "14:39",
-    "progress": 0.26,
-    "report": "Denver lead the New York Jets 7-6 in Q2 at MetLife Stadium — Denver ball, 2nd & 10 at the DEN 29 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:49:54-06:00"
+    "clock": "11:57",
+    "progress": 0.3,
+    "report": "Denver lead the New York Jets 7-6 in Q2 at MetLife Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:59:54-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8319,12 +8319,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 10,
-    "homeScore": 3,
+    "homeScore": 6,
     "period": "Q2",
-    "clock": "7:29",
-    "progress": 0.38,
-    "report": "Houston lead Washington 10-3 in Q2 at Northwest Stadium — Washington ball, 1st & Goal at the HOU 7 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:49:54-06:00"
+    "clock": "2:59",
+    "progress": 0.45,
+    "report": "Houston lead Washington 10-6 in Q2 at Northwest Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:59:54-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8349,10 +8349,10 @@
     "awayScore": 3,
     "homeScore": 0,
     "period": "Q2",
-    "clock": "10:56",
-    "progress": 0.32,
-    "report": "Indianapolis lead Philadelphia 3-0 in Q2 at Lincoln Financial Field — Indianapolis ball, 1st & 10 at the IND 21 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:49:54-06:00"
+    "clock": "7:44",
+    "progress": 0.37,
+    "report": "Indianapolis lead Philadelphia 3-0 in Q2 at Lincoln Financial Field (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:59:54-06:00"
    },
    "mult": {
     "away": 2.4,
@@ -8374,13 +8374,13 @@
    "id": "nfl-2026-1213-no-car",
    "league": "NFL",
    "live": {
-    "awayScore": 7,
+    "awayScore": 14,
     "homeScore": 21,
     "period": "Q2",
-    "clock": "13:45",
-    "progress": 0.27,
-    "report": "Carolina lead New Orleans 21-7 in Q2 at Bank of America Stadium — Carolina ball (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:49:54-06:00"
+    "clock": "11:28",
+    "progress": 0.31,
+    "report": "Carolina lead New Orleans 21-14 in Q2 at Bank of America Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:59:54-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8402,13 +8402,13 @@
    "id": "nfl-2026-1213-tb-bal",
    "league": "NFL",
    "live": {
-    "awayScore": 0,
+    "awayScore": 7,
     "homeScore": 9,
     "period": "Q2",
-    "clock": "12:12",
-    "progress": 0.3,
-    "report": "Baltimore lead Tampa Bay 9-0 in Q2 at M&T Bank Stadium — Tampa Bay ball, 2nd & Goal at the BAL 7 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:49:54-06:00"
+    "clock": "9:47",
+    "progress": 0.34,
+    "report": "Baltimore lead Tampa Bay 9-7 in Q2 at M&T Bank Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:59:54-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8431,12 +8431,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 0,
-    "homeScore": 7,
+    "homeScore": 14,
     "period": "Q2",
-    "clock": "13:39",
+    "clock": "13:35",
     "progress": 0.27,
-    "report": "Detroit lead Tennessee 7-0 in Q2 at Ford Field — Detroit ball, 1st & Goal at the TEN 3 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:49:54-06:00"
+    "report": "Detroit lead Tennessee 14-0 in Q2 at Ford Field (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:59:54-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -8459,12 +8459,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 3,
-    "homeScore": 9,
+    "homeScore": 10,
     "period": "Q2",
-    "clock": "10:06",
-    "progress": 0.33,
-    "report": "Cincinnati lead Kansas City 9-3 in Q2 at Paycor Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:49:54-06:00"
+    "clock": "7:31",
+    "progress": 0.37,
+    "report": "Cincinnati lead Kansas City 10-3 in Q2 at Paycor Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:59:54-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -15477,6 +15477,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T12:49:54-06:00",
+ "updated": "2026-12-13T12:59:54-06:00",
  "version": 8
 }
