@@ -8042,25 +8042,21 @@
     "reason": "Atlanta is 13-6 and Portland is 14-6 — the two best records on the Saturday board, and the line cannot split them. Neither can Fairy.",
     "side": "none"
    },
-   "final": null,
+   "final": {
+    "awayScore": 121,
+    "homeScore": 114,
+    "winner": "away"
+   },
    "home": "Portland Trail Blazers",
    "id": "nba-2026-1212-atl-por",
    "league": "NBA",
-   "live": {
-    "awayScore": 115,
-    "clock": "2:41",
-    "homeScore": 108,
-    "period": "Q4",
-    "progress": 0.94,
-    "report": "Atlanta leads Portland 115-108, Q4 2:41 — the Hawks up seven in the fourth quarter on the road (Sportradar live, read this run). Scores provisional.",
-    "updated": "2026-12-12T23:17:51-06:00"
-   },
+   "live": null,
    "mult": {
     "away": 1.9,
     "home": 1.9
    },
    "startsAt": "2026-12-12T21:00:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "away": "Gonzaga Bulldogs",
@@ -8070,25 +8066,21 @@
     "reason": "No. 22 Gonzaga closes FOX's Saturday doubleheader in Omaha — the ranked side carries the deeper roster into the late window.",
     "side": "away"
    },
-   "final": null,
+   "final": {
+    "awayScore": 69,
+    "homeScore": 73,
+    "winner": "home"
+   },
    "home": "Creighton Bluejays",
    "id": "ncaam-2026-1212-gonz-crei",
    "league": "NCAAM",
-   "live": {
-    "awayScore": 60,
-    "clock": "1:11",
-    "homeScore": 64,
-    "period": "H2",
-    "progress": 0.97,
-    "report": "Creighton leads Gonzaga 64-60, H2 1:11 — the Bluejays up four in the second half in Omaha (Sportradar live, read this run). Scores provisional.",
-    "updated": "2026-12-12T23:17:51-06:00"
-   },
+   "live": null,
    "mult": {
     "away": 1.65,
     "home": 2.3
    },
    "startsAt": "2026-12-12T21:00:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "contenders": [
@@ -15307,6 +15299,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T23:17:51-06:00",
+ "updated": "2026-12-12T23:30:32-06:00",
  "version": 8
 }
