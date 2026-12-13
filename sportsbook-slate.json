@@ -8177,7 +8177,15 @@
    "home": "Arsenal",
    "id": "soccer-2026-1213-bou-ars",
    "league": "SOCCER",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "clock": "9'",
+    "homeScore": 0,
+    "period": "1H",
+    "progress": 0.1,
+    "report": "AFC Bournemouth 0-0 at Arsenal in 1H, 9' played — level, no goals yet at Emirates Stadium (ESPN live). Scores provisional.",
+    "updated": "2026-12-13T08:08:47-06:00"
+   },
    "mult": {
     "away": 4.2,
     "draw": 3.5,
@@ -15301,6 +15309,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T07:09:25-06:00",
+ "updated": "2026-12-13T08:08:47-06:00",
  "version": 8
 }
