@@ -8184,12 +8184,12 @@
    "league": "SOCCER",
    "live": {
     "awayScore": 1,
-    "clock": "49'",
-    "homeScore": 1,
+    "clock": "61'",
+    "homeScore": 3,
     "period": "2H",
-    "progress": 0.54,
-    "report": "Second half underway at Emirates Stadium — AFC Bournemouth 1-1 Arsenal, still level at 49': latest chance Adrien Truffert shot off target 47' for Bournemouth (Sportradar live read this run). Havertz penalty 9', Hill header 32'. Scores provisional.",
-    "updated": "2026-12-13T09:07:55-06:00"
+    "progress": 0.68,
+    "report": "Arsenal pull clear at Emirates Stadium — AFC Bournemouth 1-3 Arsenal at 61': Ødegaard penalty 52' restores the lead, Guimarães 56' doubles it (ESPN live + Sportradar live read this run). Havertz penalty 9', Hill header 32'. Scores provisional.",
+    "updated": "2026-12-13T09:18:38-06:00"
    },
    "mult": {
     "away": 4.2,
@@ -15397,6 +15397,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T09:04:13-06:00",
+ "updated": "2026-12-13T09:18:38-06:00",
  "version": 8
 }
