@@ -7855,13 +7855,13 @@
    "id": "nba-2026-1212-orl-phi",
    "league": "NBA",
    "live": {
-    "awayScore": 106,
-    "homeScore": 91,
+    "awayScore": 118,
+    "homeScore": 100,
     "period": "Q4",
-    "clock": "5:51",
-    "progress": 0.88,
-    "report": "Orlando leads Philadelphia 106-91, Q4 5:51 — the Magic still in control on the road in the fourth quarter (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:59:34-06:00"
+    "clock": "0:04",
+    "progress": 0.99,
+    "report": "Orlando leads Philadelphia 118-100, Q4 0:04 — the Magic in control in the final seconds on the road (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:09:34-06:00"
    },
    "mult": {
     "away": 2.5,
@@ -7883,13 +7883,13 @@
    "id": "nba-2026-1212-gsw-cle",
    "league": "NBA",
    "live": {
-    "awayScore": 83,
-    "homeScore": 81,
-    "period": "Q3",
-    "clock": "0:00",
-    "progress": 0.75,
-    "report": "Golden State leads Cleveland 83-81 at the end of Q3 — the Warriors edge in front heading into the fourth quarter at Rocket Arena (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:59:34-06:00"
+    "awayScore": 94,
+    "homeScore": 86,
+    "period": "Q4",
+    "clock": "8:06",
+    "progress": 0.83,
+    "report": "Golden State leads Cleveland 94-86, Q4 8:06 — the Warriors in front early in the fourth quarter at Rocket Arena (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:09:34-06:00"
    },
    "mult": {
     "away": 1.7,
@@ -7911,13 +7911,13 @@
    "id": "ncaam-2026-1212-kan-uconn",
    "league": "NCAAM",
    "live": {
-    "awayScore": 58,
-    "homeScore": 64,
+    "awayScore": 63,
+    "homeScore": 69,
     "period": "H2",
-    "clock": "7:17",
-    "progress": 0.82,
-    "report": "UConn leads Kansas 64-58, H2 7:17 — the Huskies hold the lead in the second half (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:59:34-06:00"
+    "clock": "4:04",
+    "progress": 0.9,
+    "report": "UConn leads Kansas 69-63, H2 4:04 — the Huskies hold the lead late in the second half (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:09:34-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -7939,13 +7939,13 @@
    "id": "nba-2026-1212-nyk-mia",
    "league": "NBA",
    "live": {
-    "awayScore": 44,
-    "homeScore": 54,
-    "period": "Q2",
-    "clock": "0:00",
-    "progress": 0.5,
-    "report": "Miami leads New York 54-44 at halftime — the Heat in front at the break in Miami (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:59:34-06:00"
+    "awayScore": 56,
+    "homeScore": 66,
+    "period": "Q3",
+    "clock": "7:05",
+    "progress": 0.6,
+    "report": "Miami leads New York 66-56, Q3 7:05 — the Heat in front in the third quarter in Miami (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:09:34-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -7967,13 +7967,13 @@
    "id": "nba-2026-1212-min-phx",
    "league": "NBA",
    "live": {
-    "awayScore": 58,
-    "homeScore": 40,
+    "awayScore": 71,
+    "homeScore": 48,
     "period": "Q2",
-    "clock": "3:21",
-    "progress": 0.43,
-    "report": "Minnesota leads Phoenix 58-40, Q2 3:21 — the Timberwolves rolling on the road (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:59:34-06:00"
+    "clock": "0:00",
+    "progress": 0.5,
+    "report": "Minnesota leads Phoenix 71-48 at halftime — the Timberwolves rolling on the road at the break (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:09:34-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -7999,10 +7999,10 @@
     "awayScore": 0,
     "homeScore": 1,
     "period": "1H",
-    "clock": "42'",
-    "progress": 0.47,
-    "report": "Vancouver leads St. Louis 1-0, 1H 42' — the Whitecaps in front in the MLS Western Conference Final in Vancouver (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:59:34-06:00"
+    "clock": "45'+2'",
+    "progress": 0.5,
+    "report": "Vancouver leads St. Louis 1-0 at halftime — Brian White's 7th-minute goal separates the sides in the MLS Western Conference Final in Vancouver (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:09:34-06:00"
    },
    "mult": {
     "away": 3.4,
@@ -8026,12 +8026,12 @@
    "league": "NCAAVB",
    "live": {
     "awayScore": 1,
-    "homeScore": 0,
+    "homeScore": 1,
     "period": "Set 2",
-    "clock": "6-15",
-    "progress": 0.38,
-    "report": "SMU leads Louisville 1-0 in sets (27-25), Set 2 points 6-15 — Louisville surging in the second set of the regional final at Freedom Hall (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:59:34-06:00"
+    "clock": "11-25",
+    "progress": 0.44,
+    "report": "Sets tied 1-1 (SMU 27-25, Louisville 25-11), Set 2 final — Louisville levels the regional final at Freedom Hall (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:09:34-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8053,13 +8053,13 @@
    "id": "nba-2026-1212-den-uta",
    "league": "NBA",
    "live": {
-    "awayScore": 30,
-    "homeScore": 19,
+    "awayScore": 36,
+    "homeScore": 32,
     "period": "Q1",
-    "clock": "4:15",
-    "progress": 0.16,
-    "report": "Denver leads Utah 30-19, Q1 4:15 — the Nuggets jump out early in Salt Lake City (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:59:34-06:00"
+    "clock": "0:23",
+    "progress": 0.24,
+    "report": "Denver leads Utah 36-32, Q1 0:23 — the Nuggets in front late in the first quarter in Salt Lake City (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:09:34-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -15325,6 +15325,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T20:59:34-06:00",
+ "updated": "2026-12-12T21:09:34-06:00",
  "version": 8
 }
