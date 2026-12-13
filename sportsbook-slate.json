@@ -7802,25 +7802,21 @@
     "reason": "Washington is 7-13 to Charlotte's 4-14, and this one is at Capital One Arena.",
     "side": "home"
    },
-   "final": null,
+   "final": {
+    "awayScore": 96,
+    "homeScore": 90,
+    "winner": "away"
+   },
    "home": "Washington Wizards",
    "id": "nba-2026-1212-cha-was",
    "league": "NBA",
-   "live": {
-    "awayScore": 93,
-    "clock": "8.6",
-    "homeScore": 90,
-    "period": "Q4",
-    "progress": 0.99,
-    "report": "Charlotte leads Washington 93-90, Q4 8.6 — the Hornets edge in front late in the fourth quarter at Capital One Arena (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:32:00-06:00"
-   },
+   "live": null,
    "mult": {
     "away": 2.3,
     "home": 1.65
    },
    "startsAt": "2026-12-12T18:00:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "away": "Nebraska Cornhuskers",
@@ -7859,13 +7855,13 @@
    "id": "nba-2026-1212-orl-phi",
    "league": "NBA",
    "live": {
-    "awayScore": 84,
-    "clock": "4:28",
-    "homeScore": 68,
+    "awayScore": 98,
+    "clock": "0:00",
+    "homeScore": 82,
     "period": "Q3",
-    "progress": 0.66,
-    "report": "Orlando leads Philadelphia 84-68, Q3 4:28 — the Magic extend their lead on the road in Philadelphia (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:32:00-06:00"
+    "progress": 0.75,
+    "report": "Orlando leads Philadelphia 98-82 at the end of the third quarter — the Magic in control on the road in Philadelphia (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:41:42-06:00"
    },
    "mult": {
     "away": 2.5,
@@ -7887,13 +7883,13 @@
    "id": "nba-2026-1212-gsw-cle",
    "league": "NBA",
    "live": {
-    "awayScore": 51,
-    "clock": "0:00",
-    "homeScore": 57,
-    "period": "Q2",
-    "progress": 0.5,
-    "report": "Cleveland leads Golden State 57-51 at halftime — the Cavaliers in front at Rocket Arena (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:18:00-06:00"
+    "awayScore": 69,
+    "clock": "6:00",
+    "homeScore": 67,
+    "period": "Q3",
+    "progress": 0.62,
+    "report": "Golden State leads Cleveland 69-67, Q3 6:00 — the Warriors edge in front in the third quarter at Rocket Arena (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:41:42-06:00"
    },
    "mult": {
     "away": 1.7,
@@ -7915,13 +7911,13 @@
    "id": "ncaam-2026-1212-kan-uconn",
    "league": "NCAAM",
    "live": {
-    "awayScore": 29,
-    "clock": "0:00",
-    "homeScore": 42,
-    "period": "H1",
-    "progress": 0.5,
-    "report": "UConn leads Kansas 42-29 at halftime — the Huskies in control at the break (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:18:00-06:00"
+    "awayScore": 44,
+    "clock": "12:52",
+    "homeScore": 51,
+    "period": "H2",
+    "progress": 0.67,
+    "report": "UConn leads Kansas 51-44, H2 12:52 — the Huskies hold the lead in the second half (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:41:42-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -7943,13 +7939,13 @@
    "id": "nba-2026-1212-nyk-mia",
    "league": "NBA",
    "live": {
-    "awayScore": 29,
-    "clock": "7:04",
-    "homeScore": 36,
+    "awayScore": 43,
+    "clock": "8.6",
+    "homeScore": 53,
     "period": "Q2",
-    "progress": 0.35,
-    "report": "Miami leads New York 36-29, Q2 7:04 — the Heat move in front in the second quarter in Miami (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:32:00-06:00"
+    "progress": 0.49,
+    "report": "Miami leads New York 53-43, Q2 8.6 — the Heat in front late in the second quarter in Miami (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:41:42-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -7971,13 +7967,13 @@
    "id": "nba-2026-1212-min-phx",
    "league": "NBA",
    "live": {
-    "awayScore": 29,
-    "clock": "4:07",
-    "homeScore": 14,
-    "period": "Q1",
-    "progress": 0.16,
-    "report": "Minnesota leads Phoenix 29-14, Q1 4:07 — the Timberwolves jump out early on the road (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:32:00-06:00"
+    "awayScore": 43,
+    "clock": "10:38",
+    "homeScore": 23,
+    "period": "Q2",
+    "progress": 0.27,
+    "report": "Minnesota leads Phoenix 43-23, Q2 10:38 — the Timberwolves rolling early on the road (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:41:42-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8001,12 +7997,12 @@
    "league": "SOCCER",
    "live": {
     "awayScore": 0,
-    "clock": "13'",
+    "clock": "26'",
     "homeScore": 1,
     "period": "1H",
-    "progress": 0.14,
-    "report": "Vancouver leads St. Louis 1-0, 1H 13' — the Whitecaps strike first in the MLS Western Conference Final in Vancouver (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:32:00-06:00"
+    "progress": 0.29,
+    "report": "Vancouver leads St. Louis 1-0, 1H 26' — the Whitecaps strike first in the MLS Western Conference Final in Vancouver (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:41:42-06:00"
    },
    "mult": {
     "away": 3.4,
@@ -8029,13 +8025,13 @@
    "id": "ncaavb-2026-1212-smu-lou",
    "league": "NCAAVB",
    "live": {
-    "awayScore": 0,
-    "clock": "18-19",
+    "awayScore": 1,
+    "clock": "27-25",
     "homeScore": 0,
     "period": "Set 1",
-    "progress": 0.18,
-    "report": "Louisville leads SMU 19-18 on points in Set 1, sets 0-0 — the Cardinals edge ahead late in the first set of the regional final at Freedom Hall (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:32:00-06:00"
+    "progress": 0.22,
+    "report": "SMU leads Louisville 1-0 in sets, winning Set 1 27-25 — the Mustangs take the opener of the regional final at Freedom Hall (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:41:42-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -15321,6 +15317,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T20:32:00-06:00",
+ "updated": "2026-12-12T20:41:42-06:00",
  "version": 8
 }
