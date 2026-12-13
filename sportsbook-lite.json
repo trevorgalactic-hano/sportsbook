@@ -1,0 +1,1108 @@
+{
+ "version": 8,
+ "updated": "2026-12-13T14:22:49-06:00",
+ "games": [
+  {
+   "away": "Atlanta Falcons",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Atlanta's offense on the road is the other way.",
+    "reason": "Cleveland is 6-5 and 4-1 at home — the Browns defend Huntington Bank Field.",
+    "side": "home"
+   },
+   "final": null,
+   "home": "Cleveland Browns",
+   "id": "nfl-2026-1213-atl-cle",
+   "league": "NFL",
+   "live": {
+    "awayScore": 6,
+    "clock": "12:10",
+    "homeScore": 24,
+    "period": "Q4",
+    "progress": 0.8,
+    "report": "Cleveland lead Atlanta 24-6 in Q4 at Huntington Bank Field (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 2.2,
+    "home": 1.7
+   },
+   "startsAt": "2026-12-13T12:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Chicago Bears",
+   "fairy": {
+    "confidence": "Fairy's strong lean",
+    "otherWay": "Miami at home in December warmth is the other way — cold-weather teams have melted there before.",
+    "reason": "Chicago is 9-2 on a six-game win streak; Miami is 1-10 — the widest record gap on the Week 14 board.",
+    "side": "away"
+   },
+   "final": null,
+   "home": "Miami Dolphins",
+   "id": "nfl-2026-1213-chi-mia",
+   "league": "NFL",
+   "live": {
+    "awayScore": 26,
+    "clock": "4:19",
+    "homeScore": 20,
+    "period": "Q3",
+    "progress": 0.68,
+    "report": "Chicago lead Miami 26-20 in Q3 at Hard Rock Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 1.55,
+    "home": 2.5
+   },
+   "startsAt": "2026-12-13T12:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Denver Broncos",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "The Jets have won two straight at home soil — that is the other way.",
+    "reason": "Denver is 8-3 to the Jets' 4-8 — the Broncos carry the record edge to MetLife.",
+    "side": "away"
+   },
+   "final": null,
+   "home": "New York Jets",
+   "id": "nfl-2026-1213-den-nyj",
+   "league": "NFL",
+   "live": {
+    "awayScore": 10,
+    "clock": "2:48",
+    "homeScore": 15,
+    "period": "Q3",
+    "progress": 0.7,
+    "report": "New York Jets lead Denver 15-10 in Q3 at MetLife Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 1.6,
+    "home": 2.4
+   },
+   "startsAt": "2026-12-13T12:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Houston Texans",
+   "fairy": {
+    "confidence": "too close to call",
+    "otherWay": "Washington at home is the nearest edge — that is the other way.",
+    "reason": "Houston is 5-6 and Washington 5-5-1 — dead level on the page, and the line says pick'em; Fairy agrees.",
+    "side": "none"
+   },
+   "final": null,
+   "home": "Washington Commanders",
+   "id": "nfl-2026-1213-hou-was",
+   "league": "NFL",
+   "live": {
+    "awayScore": 19,
+    "clock": "9:38",
+    "homeScore": 13,
+    "period": "Q4",
+    "progress": 0.84,
+    "report": "Houston lead Washington 19-13 in Q4 at Northwest Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 1.9,
+    "home": 1.9
+   },
+   "startsAt": "2026-12-13T12:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Indianapolis Colts",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Indianapolis on the road with nothing to lose is the other way.",
+    "reason": "Philadelphia is 4-7 to Indianapolis's 3-9, and the Eagles host at Lincoln Financial Field.",
+    "side": "home"
+   },
+   "final": null,
+   "home": "Philadelphia Eagles",
+   "id": "nfl-2026-1213-ind-phi",
+   "league": "NFL",
+   "live": {
+    "awayScore": 27,
+    "clock": "9:17",
+    "homeScore": 0,
+    "period": "Q4",
+    "progress": 0.85,
+    "report": "Indianapolis lead Philadelphia 27-0 in Q4 at Lincoln Financial Field (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 2.4,
+    "home": 1.6
+   },
+   "startsAt": "2026-12-13T12:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "New Orleans Saints",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "A division game in December ignores the standings — the Saints are the other way.",
+    "reason": "Carolina leads the NFC South at 5-5 and hosts; New Orleans is 3-8.",
+    "side": "home"
+   },
+   "final": null,
+   "home": "Carolina Panthers",
+   "id": "nfl-2026-1213-no-car",
+   "league": "NFL",
+   "live": {
+    "awayScore": 28,
+    "clock": "2:25",
+    "homeScore": 42,
+    "period": "Q3",
+    "progress": 0.71,
+    "report": "Carolina lead New Orleans 42-28 in Q3 at Bank of America Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 2.3,
+    "home": 1.65
+   },
+   "startsAt": "2026-12-13T12:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Tampa Bay Buccaneers",
+   "fairy": {
+    "confidence": "too close to call",
+    "otherWay": "Baltimore's home crowd is the nearest edge — that is the other way.",
+    "reason": "Tampa Bay is 3-7 and Baltimore 4-8 — two teams below the line meeting in Baltimore; no honest edge on this board.",
+    "side": "none"
+   },
+   "final": null,
+   "home": "Baltimore Ravens",
+   "id": "nfl-2026-1213-tb-bal",
+   "league": "NFL",
+   "live": {
+    "awayScore": 21,
+    "clock": "15:00",
+    "homeScore": 16,
+    "period": "Q4",
+    "progress": 0.75,
+    "report": "Tampa Bay lead Baltimore 21-16 in Q4 at M&T Bank Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 1.9,
+    "home": 1.9
+   },
+   "startsAt": "2026-12-13T12:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Tennessee Titans",
+   "fairy": {
+    "confidence": "Fairy's strong lean",
+    "otherWay": "Tennessee playing spoiler in a dome is the other way.",
+    "reason": "Detroit is 8-3 and 6-1 at home; Tennessee is 1-10 — the record gap plus Ford Field is the edge.",
+    "side": "home"
+   },
+   "final": null,
+   "home": "Detroit Lions",
+   "id": "nfl-2026-1213-ten-det",
+   "league": "NFL",
+   "live": {
+    "awayScore": 10,
+    "clock": "1:00",
+    "homeScore": 31,
+    "period": "Q3",
+    "progress": 0.73,
+    "report": "Detroit lead Tennessee 31-10 in Q3 at Ford Field (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 2.6,
+    "home": 1.5
+   },
+   "startsAt": "2026-12-13T12:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Kansas City Chiefs",
+   "fairy": {
+    "confidence": "too close to call",
+    "otherWay": "It is still Patrick Mahomes in a big game — that is the other way, all by himself.",
+    "reason": "Both teams are 8-3 — Kansas City's +105 point difference against Cincinnati's +93 and home field; the line cannot split them, and neither can Fairy.",
+    "side": "none"
+   },
+   "final": null,
+   "home": "Cincinnati Bengals",
+   "id": "nfl-2026-1213-kc-cin",
+   "league": "NFL",
+   "live": {
+    "awayScore": 20,
+    "clock": "14:19",
+    "homeScore": 20,
+    "period": "Q4",
+    "progress": 0.76,
+    "report": "Kansas City and Cincinnati tied 20-20 in Q4 at Paycor Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 1.9,
+    "home": 1.9
+   },
+   "startsAt": "2026-12-13T12:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "USC Trojans",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "USC is the other way — the Trojans' talent travels, and a sleepy Sunday tip is where home edges go to nap.",
+    "reason": "Texas Tech at home in Lubbock on ESPN2 — the Red Raiders' floor is the checkable edge in a Sunday feature.",
+    "side": "home"
+   },
+   "final": null,
+   "home": "Texas Tech Red Raiders",
+   "id": "ncaam-2026-1213-usc-ttx",
+   "league": "NCAAM",
+   "live": {
+    "awayScore": 38,
+    "clock": "15:24",
+    "homeScore": 42,
+    "period": "H2",
+    "progress": 0.62,
+    "report": "Texas Tech lead USC 42-38, 2nd half 15:24 at Ariat Arena (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 2.2,
+    "home": 1.7
+   },
+   "startsAt": "2026-12-13T13:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Manchester United",
+   "drawMult": 3.3,
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Old Trafford's name still plays for United even on the road — one moment of quality from their front line is the other way.",
+    "reason": "The model favors Crystal Palace 43.6% at Selhurst Park — the table over the badge, again (scoreAI, Matchweek 15).",
+    "side": "home"
+   },
+   "final": null,
+   "home": "Crystal Palace",
+   "id": "soccer-2026-1213-mun-cry",
+   "league": "SOCCER",
+   "live": {
+    "awayScore": 0,
+    "clock": "66'",
+    "homeScore": 2,
+    "period": "2H",
+    "progress": 0.73,
+    "report": "Crystal Palace lead Manchester United 2-0, 2H 66' — Jean-Philippe Mateta scored at 35' and 59' at Selhurst Park (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 2.9,
+    "draw": 3.3,
+    "home": 2.2
+   },
+   "startsAt": "2026-12-13T13:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Boston Celtics",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Brooklyn's young core at home on a Sunday afternoon is the other way — the Nets play freer with nothing expected.",
+    "reason": "Boston is 12-8; Brooklyn is 5-14 at Barclays Center.",
+    "side": "away"
+   },
+   "final": null,
+   "home": "Brooklyn Nets",
+   "id": "nba-2026-1213-bos-bkn",
+   "league": "NBA",
+   "live": {
+    "awayScore": 11,
+    "clock": "5:59",
+    "homeScore": 13,
+    "period": "Q1",
+    "progress": 0.13,
+    "report": "Brooklyn lead Boston 13-11 in Q1 at Barclays Center (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:22:49-06:00"
+   },
+   "mult": {
+    "away": 1.6,
+    "home": 2.4
+   },
+   "startsAt": "2026-12-13T14:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "contenders": [
+    {
+     "mult": 2.8,
+     "name": "Nyjah Huston"
+    },
+    {
+     "mult": 3.3,
+     "name": "Ginwoo Onodera"
+    },
+    {
+     "mult": 4.6,
+     "name": "Gustavo Ribeiro"
+    },
+    {
+     "mult": 5.2,
+     "name": "Aurelien Giraud"
+    },
+    {
+     "mult": 6.8,
+     "name": "Jagger Eaton"
+    }
+   ],
+   "event": "Men's Street — SLS Super Crown Final",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Onodera headlined the tour all season and a street final turns on a single run — one missed trick can bury any favorite in this field.",
+    "pick": "Nyjah Huston",
+    "reason": "The most decorated skater in SLS history arrives in São Paulo still chasing his 29th SLS win after missing the Tokyo podium — the Super Crown is the one he circles."
+   },
+   "final": null,
+   "format": "field",
+   "id": "action-2026-1213-sls-supercrown",
+   "league": "ACTION",
+   "live": null,
+   "qualifier": {
+    "note": "Qualifier betting opens when the official start list publishes",
+    "status": "pending"
+   },
+   "rankMults": {
+    "Aurelien Giraud": {
+     "1": 5.2,
+     "2": 8.3,
+     "3": 12.0,
+     "4": 16.1,
+     "5": 20.8
+    },
+    "Ginwoo Onodera": {
+     "1": 3.3,
+     "2": 5.3,
+     "3": 7.6,
+     "4": 10.2,
+     "5": 13.2
+    },
+    "Gustavo Ribeiro": {
+     "1": 4.6,
+     "2": 7.4,
+     "3": 10.6,
+     "4": 14.3,
+     "5": 18.4
+    },
+    "Jagger Eaton": {
+     "1": 6.8,
+     "2": 10.9,
+     "3": 15.6,
+     "4": 21.1,
+     "5": 27.2
+    },
+    "Nyjah Huston": {
+     "1": 2.8,
+     "2": 4.5,
+     "3": 6.4,
+     "4": 8.7,
+     "5": 11.2
+    }
+   },
+   "startsAt": "2026-12-13T06:00:00-06:00",
+   "status": "open",
+   "venue": "Ginásio do Ibirapuera · São Paulo, Brazil"
+  },
+  {
+   "away": "AFC Bournemouth",
+   "drawMult": 3.5,
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Bournemouth beat Arsenal in this fixture's recent history — a low block and one set piece is the other way.",
+    "reason": "The model makes Arsenal a 54.9% favorite at the Emirates (scoreAI, Matchweek 15).",
+    "side": "home"
+   },
+   "final": {
+    "awayScore": 1,
+    "homeScore": 4,
+    "winner": "home"
+   },
+   "home": "Arsenal",
+   "id": "soccer-2026-1213-bou-ars",
+   "league": "SOCCER",
+   "live": null,
+   "mult": {
+    "away": 4.2,
+    "draw": 3.5,
+    "home": 1.7
+   },
+   "startsAt": "2026-12-13T08:00:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "Aston Villa",
+   "drawMult": 3.3,
+   "fairy": {
+    "confidence": "too close to call",
+    "otherWay": "Somebody takes the derby late and makes it look obvious afterward. It always looks obvious afterward.",
+    "reason": "The model splits the West Midlands meeting 39.9-38.4 — a coin flip with a draw priced live, and Fairy calls it that way.",
+    "side": "none"
+   },
+   "final": {
+    "awayScore": 6,
+    "homeScore": 0,
+    "winner": "away"
+   },
+   "home": "Coventry City",
+   "id": "soccer-2026-1213-avl-cov",
+   "league": "SOCCER",
+   "live": null,
+   "mult": {
+    "away": 2.6,
+    "draw": 3.3,
+    "home": 2.5
+   },
+   "startsAt": "2026-12-13T10:30:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "Wisconsin Badgers",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Wisconsin swept Indiana to reach its ninth straight regional final — a veteran Badgers side in a one-match final is exactly how it goes the other way.",
+    "reason": "No. 1 seed Kentucky hosts the Lexington regional final at Memorial Coliseum and swept Purdue in the semifinal.",
+    "side": "home"
+   },
+   "final": {
+    "awayScore": 3,
+    "homeScore": 1,
+    "winner": "away"
+   },
+   "home": "Kentucky Wildcats",
+   "id": "ncaavb-2026-1213-wis-uk",
+   "league": "NCAAVB",
+   "live": null,
+   "mult": {
+    "away": 2.3,
+    "home": 1.65
+   },
+   "startsAt": "2026-12-13T12:00:00-06:00",
+   "status": "final"
+  },
+  {
+   "contenders": [
+    {
+     "mult": 2.5,
+     "name": "Su Yiming"
+    },
+    {
+     "mult": 3.0,
+     "name": "Taiga Hasegawa"
+    },
+    {
+     "mult": 4.0,
+     "name": "Jake Canter"
+    },
+    {
+     "mult": 5.0,
+     "name": "Yuto Kimura"
+    },
+    {
+     "mult": 6.5,
+     "name": "Romain Allemand"
+    }
+   ],
+   "event": "Men's Snowboard Slopestyle — Final",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Hasegawa took Olympic silver and the overall Globe, and Canter is the home-soil Olympic medalist — and Breck's brand-new course is an equalizer for everyone.",
+    "pick": "Su Yiming",
+    "reason": "The Milano Cortina 2026 slopestyle gold medalist also led the World Cup slopestyle standings last spring — the form rider in this field."
+   },
+   "final": null,
+   "format": "field",
+   "id": "action-2026-1213-breck-ss",
+   "league": "ACTION",
+   "live": null,
+   "qualifier": {
+    "note": "Qualifier betting opens when the official start list publishes",
+    "status": "pending"
+   },
+   "rankMults": {
+    "Jake Canter": {
+     "1": 4.0,
+     "2": 6.4,
+     "3": 9.2,
+     "4": 12.4,
+     "5": 16.0
+    },
+    "Romain Allemand": {
+     "1": 6.5,
+     "2": 10.4,
+     "3": 15.0,
+     "4": 20.2,
+     "5": 26.0
+    },
+    "Su Yiming": {
+     "1": 2.5,
+     "2": 4.0,
+     "3": 5.8,
+     "4": 7.8,
+     "5": 10.0
+    },
+    "Taiga Hasegawa": {
+     "1": 3.0,
+     "2": 4.8,
+     "3": 6.9,
+     "4": 9.3,
+     "5": 12.0
+    },
+    "Yuto Kimura": {
+     "1": 5.0,
+     "2": 8.0,
+     "3": 11.5,
+     "4": 15.5,
+     "5": 20.0
+    }
+   },
+   "startsAt": "2026-12-13T13:00:00-06:00",
+   "status": "open",
+   "venue": "Breckenridge, Colorado, USA · U.S. Grand Prix"
+  },
+  {
+   "away": "Toronto Raptors",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Toronto is the other way — the Raptors have stolen road games against better records all season.",
+    "reason": "Oklahoma City is 10-10 to Toronto's 8-11, and this one is at the Paycom Center.",
+    "side": "home"
+   },
+   "final": null,
+   "home": "Oklahoma City Thunder",
+   "id": "nba-2026-1213-tor-okc",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 2.2,
+    "home": 1.7
+   },
+   "startsAt": "2026-12-13T14:30:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "LSU Tigers",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "LSU is the other way — the Tigers' athletes in an open game can run with anyone for a night.",
+    "reason": "Houston plays the Hoopfest feature at the Toyota Center in its own city (ESPN schedule; NCAA.com Advent calendar, Dec 13).",
+    "side": "home"
+   },
+   "final": null,
+   "home": "Houston Cougars",
+   "id": "ncaam-2026-1213-lsu-hou",
+   "league": "NCAAM",
+   "live": null,
+   "mult": {
+    "away": 2.4,
+    "home": 1.6
+   },
+   "startsAt": "2026-12-13T14:30:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Penn State Nittany Lions",
+   "fairy": {
+    "confidence": "Fairy's strong lean",
+    "otherWay": "Penn State beat Oregon in four sets to get here and carries a championship pedigree — one off night from the favorite is the other way.",
+    "reason": "No. 1 overall seed Nebraska is 34-0, hosts in Lincoln, and beat Texas in four sets in the semifinal — the Huskers have not lost all season.",
+    "side": "home"
+   },
+   "final": null,
+   "home": "Nebraska Cornhuskers",
+   "id": "ncaavb-2026-1213-psu-neb",
+   "league": "NCAAVB",
+   "live": null,
+   "mult": {
+    "away": 2.6,
+    "home": 1.5
+   },
+   "startsAt": "2026-12-13T14:30:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Los Angeles Chargers",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "A division game is the other way — the Chargers have won in this building before.",
+    "reason": "Las Vegas is 5-7 to the Chargers' 1-10 — the Raiders host at Allegiant with the better record by far.",
+    "side": "home"
+   },
+   "final": null,
+   "home": "Las Vegas Raiders",
+   "id": "nfl-2026-1213-lac-lv",
+   "league": "NFL",
+   "live": null,
+   "mult": {
+    "away": 2.4,
+    "home": 1.6
+   },
+   "startsAt": "2026-12-13T15:05:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Los Angeles Rams",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "The Rams have won five straight — the hottest team in the division is the other way.",
+    "reason": "San Francisco is 10-1, 7-0 at home, with the NFC's best point difference (+113).",
+    "side": "home"
+   },
+   "final": null,
+   "home": "San Francisco 49ers",
+   "id": "nfl-2026-1213-lar-sf",
+   "league": "NFL",
+   "live": null,
+   "mult": {
+    "away": 2.3,
+    "home": 1.65
+   },
+   "startsAt": "2026-12-13T15:25:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "New York Giants",
+   "fairy": {
+    "confidence": "too close to call",
+    "otherWay": "Seattle's home crowd, the loudest in the league, is the other way.",
+    "reason": "New York is 7-3-1 and Seattle 6-5 — one game apart, at Lumen Field; a pick'em on the page and in Fairy's book.",
+    "side": "none"
+   },
+   "final": null,
+   "home": "Seattle Seahawks",
+   "id": "nfl-2026-1213-nyg-sea",
+   "league": "NFL",
+   "live": null,
+   "mult": {
+    "away": 1.9,
+    "home": 1.9
+   },
+   "startsAt": "2026-12-13T15:25:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Detroit Pistons",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Indiana plays fast at home — if the Pacers turn it into a track meet, that is the other way.",
+    "reason": "Detroit is 12-7 to Indiana's 6-14 — the Pistons' form travels.",
+    "side": "away"
+   },
+   "final": null,
+   "home": "Indiana Pacers",
+   "id": "nba-2026-1213-det-ind",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 1.65,
+    "home": 2.3
+   },
+   "startsAt": "2026-12-13T16:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Houston Rockets",
+   "fairy": {
+    "confidence": "Fairy's strong lean",
+    "otherWay": "The United Center on a Sunday is the other way — Chicago has made favorites work for everything there.",
+    "reason": "Houston is 15-5, one of the West's best records; Chicago is 7-12.",
+    "side": "away"
+   },
+   "final": null,
+   "home": "Chicago Bulls",
+   "id": "nba-2026-1213-hou-chi",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 1.55,
+    "home": 2.5
+   },
+   "startsAt": "2026-12-13T17:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "NC State Wolfpack",
+   "fairy": {
+    "confidence": "too close to call",
+    "otherWay": "Somebody wins Tobacco Road by a possession and makes it look obvious afterward. It always looks obvious afterward.",
+    "reason": "Both teams are 9-3 in the ACC opener at Carmichael Arena on ESPN (6 p.m. ET) — the published prediction line splits them by a single point, and so does this board.",
+    "side": "none"
+   },
+   "final": null,
+   "home": "North Carolina Tar Heels",
+   "id": "ncaaw-2026-1213-ncst-unc",
+   "league": "NCAAW",
+   "live": null,
+   "mult": {
+    "away": 1.9,
+    "home": 1.9
+   },
+   "startsAt": "2026-12-13T17:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "LA Clippers",
+   "fairy": {
+    "confidence": "Fairy's strong lean",
+    "otherWay": "The Clippers' veterans are the other way — one throwback night from their stars flips the script.",
+    "reason": "San Antonio is 17-4, the league's best record on this board; the Clippers are 4-15.",
+    "side": "home"
+   },
+   "final": null,
+   "home": "San Antonio Spurs",
+   "id": "nba-2026-1213-lac-sas",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 2.6,
+    "home": 1.5
+   },
+   "startsAt": "2026-12-13T18:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Buffalo Bills",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Lambeau Field in December at night is the other way — Green Bay's home is built for exactly this game.",
+    "reason": "Buffalo is 10-1 on a seven-game win streak, the AFC's top seed — the record travels to Lambeau on Sunday night.",
+    "side": "away"
+   },
+   "final": null,
+   "home": "Green Bay Packers",
+   "id": "nfl-2026-1213-buf-gb",
+   "league": "NFL",
+   "live": null,
+   "mult": {
+    "away": 1.6,
+    "home": 2.4
+   },
+   "startsAt": "2026-12-13T19:20:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "New Orleans Pelicans",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Sacramento at home is the other way — the Kings' crowd has willed worse teams over the line.",
+    "reason": "Two struggling teams — New Orleans is 6-15 to Sacramento's 2-17, and the Pelicans carry the less-bad form into it.",
+    "side": "away"
+   },
+   "final": null,
+   "home": "Sacramento Kings",
+   "id": "nba-2026-1213-nop-sac",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 1.7,
+    "home": 2.2
+   },
+   "startsAt": "2026-12-13T20:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Atlanta Hawks",
+   "fairy": {
+    "confidence": "too close to call",
+    "otherWay": "Somebody wins the late game by two possessions and makes it look obvious afterward. It always looks obvious afterward.",
+    "reason": "Atlanta is 13-6 and Portland is 14-6 — the two best records on the Saturday board, and the line cannot split them. Neither can Fairy.",
+    "side": "none"
+   },
+   "final": {
+    "awayScore": 121,
+    "homeScore": 114,
+    "winner": "away"
+   },
+   "home": "Portland Trail Blazers",
+   "id": "nba-2026-1212-atl-por",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 1.9,
+    "home": 1.9
+   },
+   "startsAt": "2026-12-12T21:00:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "Gonzaga Bulldogs",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Creighton's home floor in Omaha is the other way — the CHI Health Center is one of the loudest rooms in the Big East, and a ranked visitor walks into all of it.",
+    "reason": "No. 22 Gonzaga closes FOX's Saturday doubleheader in Omaha — the ranked side carries the deeper roster into the late window.",
+    "side": "away"
+   },
+   "final": {
+    "awayScore": 69,
+    "homeScore": 73,
+    "winner": "home"
+   },
+   "home": "Creighton Bluejays",
+   "id": "ncaam-2026-1212-gonz-crei",
+   "league": "NCAAM",
+   "live": null,
+   "mult": {
+    "away": 1.65,
+    "home": 2.3
+   },
+   "startsAt": "2026-12-12T21:00:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "Denver Nuggets",
+   "fairy": {
+    "confidence": "Fairy's strong lean",
+    "otherWay": "Salt Lake altitude has caught better teams than Denver — a flat Nuggets start is the other way.",
+    "reason": "Denver is 11-7; Utah is 4-17 and has lost its way at home and away.",
+    "side": "away"
+   },
+   "final": {
+    "awayScore": 137,
+    "homeScore": 123,
+    "winner": "away"
+   },
+   "home": "Utah Jazz",
+   "id": "nba-2026-1212-den-uta",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 1.55,
+    "home": 2.5
+   },
+   "startsAt": "2026-12-12T20:30:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "Minnesota Timberwolves",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Phoenix at home is the other way — the Suns have defended the desert better than 9-10 suggests.",
+    "reason": "Minnesota is 15-6 to Phoenix's 9-10 — the West's deeper record, even on the road.",
+    "side": "away"
+   },
+   "final": {
+    "awayScore": 131,
+    "homeScore": 119,
+    "winner": "away"
+   },
+   "home": "Phoenix Suns",
+   "id": "nba-2026-1212-min-phx",
+   "league": "NBA",
+   "mult": {
+    "away": 1.6,
+    "home": 2.4
+   },
+   "startsAt": "2026-12-12T20:00:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "St. Louis CITY SC",
+   "drawMult": 3.5,
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "St. Louis won the 2026 regular-season series — including a 3-1 win at BC Place in September — and just won 2-0 at Dallas; that road form, plus the draw, is the other way.",
+    "reason": "Top-seeded Vancouver hosts the Western Conference Final at BC Place after a 4-2 semifinal win, and owns a 4-2-2 all-time record against St. Louis.",
+    "side": "home"
+   },
+   "final": {
+    "awayScore": 0,
+    "homeScore": 2,
+    "winner": "home"
+   },
+   "home": "Vancouver Whitecaps FC",
+   "id": "soccer-2026-1212-stl-van",
+   "league": "SOCCER",
+   "live": null,
+   "mult": {
+    "away": 3.4,
+    "draw": 3.5,
+    "home": 1.8
+   },
+   "startsAt": "2026-12-12T20:00:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "SMU Mustangs",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "SMU has already won one five-setter this week and took the second round in five too — a Mustangs team that lives in fifth sets is the other way.",
+    "reason": "No. 1 seed Louisville hosts at Freedom Hall and survived Tennessee in five sets in the semifinal; SMU needed five to beat Arizona State.",
+    "side": "home"
+   },
+   "final": {
+    "awayScore": 2,
+    "homeScore": 3,
+    "winner": "home"
+   },
+   "home": "Louisville Cardinals",
+   "id": "ncaavb-2026-1212-smu-lou",
+   "league": "NCAAVB",
+   "mult": {
+    "away": 2.3,
+    "home": 1.65
+   },
+   "startsAt": "2026-12-12T20:00:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "New York Knicks",
+   "fairy": {
+    "confidence": "too close to call",
+    "otherWay": "Somebody wins by two possessions and makes it look obvious afterward. It always looks obvious afterward.",
+    "reason": "New York is 12-8 and Miami is 12-7 — identical form, a pick'em line, and no honest edge for Fairy to name.",
+    "side": "none"
+   },
+   "final": {
+    "awayScore": 98,
+    "homeScore": 104,
+    "winner": "home"
+   },
+   "home": "Miami Heat",
+   "id": "nba-2026-1212-nyk-mia",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 1.9,
+    "home": 1.9
+   },
+   "startsAt": "2026-12-12T19:30:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "Golden State Warriors",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Cleveland at Rocket Arena is the other way — the Cavaliers defend their own floor better than their record says.",
+    "reason": "Golden State is 11-9 to Cleveland's 9-11 — the steadier record takes it even on the road.",
+    "side": "away"
+   },
+   "final": {
+    "awayScore": 116,
+    "homeScore": 106,
+    "winner": "away"
+   },
+   "home": "Cleveland Cavaliers",
+   "id": "nba-2026-1212-gsw-cle",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 1.7,
+    "home": 2.2
+   },
+   "startsAt": "2026-12-12T19:00:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "Kansas Jayhawks",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "It is still Kansas — the Jayhawks' ceiling in a Saturday night showcase is the other way.",
+    "reason": "UConn is No. 5 in the ratings table to Kansas' No. 12, and the models favor the Huskies at home (Talisman Red, Dec 12).",
+    "side": "home"
+   },
+   "final": {
+    "awayScore": 77,
+    "homeScore": 84,
+    "winner": "home"
+   },
+   "home": "UConn Huskies",
+   "id": "ncaam-2026-1212-kan-uconn",
+   "league": "NCAAM",
+   "live": null,
+   "mult": {
+    "away": 2.3,
+    "home": 1.65
+   },
+   "startsAt": "2026-12-12T19:00:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "Orlando Magic",
+   "fairy": {
+    "confidence": "Fairy's strong lean",
+    "otherWay": "Orlando's defense travels — if the Magic slow it to a half-court game, the gap shrinks fast.",
+    "reason": "Philadelphia is 16-5, the East's best record on this board; Orlando is 9-10.",
+    "side": "home"
+   },
+   "final": {
+    "awayScore": 118,
+    "homeScore": 100,
+    "winner": "away"
+   },
+   "home": "Philadelphia 76ers",
+   "id": "nba-2026-1212-orl-phi",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 2.5,
+    "home": 1.55
+   },
+   "startsAt": "2026-12-12T18:30:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "Charlotte Hornets",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Charlotte's young scorers can turn any game into a track meet — that is the other way.",
+    "reason": "Washington is 7-13 to Charlotte's 4-14, and this one is at Capital One Arena.",
+    "side": "home"
+   },
+   "final": {
+    "awayScore": 96,
+    "homeScore": 90,
+    "winner": "away"
+   },
+   "home": "Washington Wizards",
+   "id": "nba-2026-1212-cha-was",
+   "league": "NBA",
+   "live": null,
+   "mult": {
+    "away": 2.3,
+    "home": 1.65
+   },
+   "startsAt": "2026-12-12T18:00:00-06:00",
+   "status": "final"
+  },
+  {
+   "away": "Nebraska Cornhuskers",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Missouri is the other way — Kansas City is a home crowd in everything but name for the Tigers.",
+    "reason": "Nebraska is 7-0, one of the last unbeaten teams in the country, and the models favor the Huskers on the Kansas City neutral floor.",
+    "side": "away"
+   },
+   "final": {
+    "awayScore": 83,
+    "homeScore": 75,
+    "winner": "away"
+   },
+   "home": "Missouri Tigers",
+   "id": "ncaam-2026-1212-neb-miz",
+   "league": "NCAAM",
+   "live": null,
+   "mult": {
+    "away": 1.7,
+    "home": 2.2
+   },
+   "startsAt": "2026-12-12T18:00:00-06:00",
+   "status": "final"
+  }
+ ]
+}
