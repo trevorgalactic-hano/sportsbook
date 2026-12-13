@@ -7807,13 +7807,13 @@
    "id": "nba-2026-1212-cha-was",
    "league": "NBA",
    "live": {
-    "awayScore": 87,
-    "clock": "2:39",
-    "homeScore": 87,
+    "awayScore": 93,
+    "clock": "8.6",
+    "homeScore": 90,
     "period": "Q4",
-    "progress": 0.94,
-    "report": "Tied 87-87, Q4 2:39 — Charlotte and Washington are level late in the fourth quarter at Capital One Arena (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:18:00-06:00"
+    "progress": 0.99,
+    "report": "Charlotte leads Washington 93-90, Q4 8.6 — the Hornets edge in front late in the fourth quarter at Capital One Arena (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:32:00-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -7830,25 +7830,21 @@
     "reason": "Nebraska is 7-0, one of the last unbeaten teams in the country, and the models favor the Huskers on the Kansas City neutral floor.",
     "side": "away"
    },
-   "final": null,
+   "final": {
+    "awayScore": 83,
+    "homeScore": 75,
+    "winner": "away"
+   },
    "home": "Missouri Tigers",
    "id": "ncaam-2026-1212-neb-miz",
    "league": "NCAAM",
-   "live": {
-    "awayScore": 74,
-    "clock": "2:27",
-    "homeScore": 73,
-    "period": "OT",
-    "progress": 0.99,
-    "report": "Nebraska leads Missouri 74-73, OT 2:27 — the Huskers edge in front in overtime in Kansas City after a 69-69 regulation tie (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:18:00-06:00"
-   },
+   "live": null,
    "mult": {
     "away": 1.7,
     "home": 2.2
    },
    "startsAt": "2026-12-12T18:00:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "away": "Orlando Magic",
@@ -7863,13 +7859,13 @@
    "id": "nba-2026-1212-orl-phi",
    "league": "NBA",
    "live": {
-    "awayScore": 78,
-    "clock": "6:54",
-    "homeScore": 65,
+    "awayScore": 84,
+    "clock": "4:28",
+    "homeScore": 68,
     "period": "Q3",
-    "progress": 0.61,
-    "report": "Orlando leads Philadelphia 78-65, Q3 6:54 — the Magic extend their lead on the road in Philadelphia (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:18:00-06:00"
+    "progress": 0.66,
+    "report": "Orlando leads Philadelphia 84-68, Q3 4:28 — the Magic extend their lead on the road in Philadelphia (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:32:00-06:00"
    },
    "mult": {
     "away": 2.5,
@@ -7947,13 +7943,13 @@
    "id": "nba-2026-1212-nyk-mia",
    "league": "NBA",
    "live": {
-    "awayScore": 27,
-    "clock": "9:47",
-    "homeScore": 27,
+    "awayScore": 29,
+    "clock": "7:04",
+    "homeScore": 36,
     "period": "Q2",
-    "progress": 0.3,
-    "report": "Tied 27-27, Q2 9:47 — New York and Miami are level early in the second quarter in Miami (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:18:00-06:00"
+    "progress": 0.35,
+    "report": "Miami leads New York 36-29, Q2 7:04 — the Heat move in front in the second quarter in Miami (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:32:00-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -7975,13 +7971,13 @@
    "id": "nba-2026-1212-min-phx",
    "league": "NBA",
    "live": {
-    "awayScore": 17,
-    "clock": "8:32",
-    "homeScore": 6,
+    "awayScore": 29,
+    "clock": "4:07",
+    "homeScore": 14,
     "period": "Q1",
-    "progress": 0.07,
-    "report": "Minnesota leads Phoenix 17-6, Q1 8:32 — the Timberwolves jump out early on the road (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:18:00-06:00"
+    "progress": 0.16,
+    "report": "Minnesota leads Phoenix 29-14, Q1 4:07 — the Timberwolves jump out early on the road (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:32:00-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8005,12 +8001,12 @@
    "league": "SOCCER",
    "live": {
     "awayScore": 0,
-    "clock": "3'",
-    "homeScore": 0,
+    "clock": "13'",
+    "homeScore": 1,
     "period": "1H",
-    "progress": 0.03,
-    "report": "Scoreless 0-0, 1H 3' — St. Louis CITY SC and Vancouver Whitecaps are underway in the MLS Western Conference Final in Vancouver (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:18:00-06:00"
+    "progress": 0.14,
+    "report": "Vancouver leads St. Louis 1-0, 1H 13' — the Whitecaps strike first in the MLS Western Conference Final in Vancouver (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:32:00-06:00"
    },
    "mult": {
     "away": 3.4,
@@ -8034,12 +8030,12 @@
    "league": "NCAAVB",
    "live": {
     "awayScore": 0,
-    "clock": "14-11",
+    "clock": "18-19",
     "homeScore": 0,
     "period": "Set 1",
-    "progress": 0.15,
-    "report": "SMU leads Louisville 14-11 on points in Set 1, sets 0-0 — the Mustangs ahead early in the regional final at Freedom Hall (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T20:18:00-06:00"
+    "progress": 0.18,
+    "report": "Louisville leads SMU 19-18 on points in Set 1, sets 0-0 — the Cardinals edge ahead late in the first set of the regional final at Freedom Hall (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:32:00-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -15325,6 +15321,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T20:18:00-06:00",
+ "updated": "2026-12-12T20:32:00-06:00",
  "version": 8
 }
