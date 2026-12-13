@@ -8179,12 +8179,12 @@
    "league": "SOCCER",
    "live": {
     "awayScore": 1,
-    "clock": "45+3'",
+    "clock": "49'",
     "homeScore": 1,
-    "period": "HT",
-    "progress": 0.5,
-    "report": "Half-time at Emirates Stadium — AFC Bournemouth 1-1 Arsenal at the break: James Hill header 32' (assist Justin Kluivert) levels it after Kai Havertz penalty 9' for Arsenal (Sportradar live: half-time at 45+3', 1-1; The Times live agrees Half-time 1-1). Scores provisional.",
-    "updated": "2026-12-13T08:58:28-06:00"
+    "period": "2H",
+    "progress": 0.54,
+    "report": "Second half underway at Emirates Stadium — AFC Bournemouth 1-1 Arsenal, still level at 49': latest chance Adrien Truffert shot off target 47' for Bournemouth (Sportradar live read this run). Havertz penalty 9', Hill header 32'. Scores provisional.",
+    "updated": "2026-12-13T09:07:55-06:00"
    },
    "mult": {
     "away": 4.2,
@@ -15309,6 +15309,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T08:58:28-06:00",
+ "updated": "2026-12-13T09:07:55-06:00",
  "version": 8
 }
