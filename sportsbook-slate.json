@@ -7927,13 +7927,13 @@
    "id": "nba-2026-1212-nyk-mia",
    "league": "NBA",
    "live": {
-    "awayScore": 84,
-    "clock": "6:34",
-    "homeScore": 93,
+    "awayScore": 93,
+    "clock": "1:35",
+    "homeScore": 100,
     "period": "Q4",
-    "progress": 0.86,
-    "report": "Miami leads New York 93-84, Q4 6:34 — the Heat still in front late in Miami (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:47:21-06:00"
+    "progress": 0.97,
+    "report": "Miami leads New York 100-93, Q4 1:35 — the Heat still in front late in Miami (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:57:21-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -7955,13 +7955,13 @@
    "id": "nba-2026-1212-min-phx",
    "league": "NBA",
    "live": {
-    "awayScore": 96,
-    "clock": "2:20",
-    "homeScore": 78,
-    "period": "Q3",
-    "progress": 0.7,
-    "report": "Minnesota leads Phoenix 96-78, Q3 2:20 — the Timberwolves well in front on the road late in the third (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:47:21-06:00"
+    "awayScore": 112,
+    "clock": "10:14",
+    "homeScore": 89,
+    "period": "Q4",
+    "progress": 0.79,
+    "report": "Minnesota leads Phoenix 112-89, Q4 10:14 — the Timberwolves well in front on the road early in the fourth (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:57:21-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -7985,12 +7985,12 @@
    "league": "SOCCER",
    "live": {
     "awayScore": 0,
-    "clock": "75'",
+    "clock": "86'",
     "homeScore": 2,
     "period": "2H",
-    "progress": 0.83,
-    "report": "Vancouver leads St. Louis 2-0, 75' — the Whitecaps holding their two-goal lead in the MLS Western Conference Final in Vancouver (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:47:21-06:00"
+    "progress": 0.96,
+    "report": "Vancouver leads St. Louis 2-0, 86' — the Whitecaps holding their two-goal lead in the MLS Western Conference Final in Vancouver (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:57:21-06:00"
    },
    "mult": {
     "away": 3.4,
@@ -8014,12 +8014,12 @@
    "league": "NCAAVB",
    "live": {
     "awayScore": 2,
-    "clock": "25-18",
+    "clock": "6-10",
     "homeScore": 1,
-    "period": "Set 3",
-    "progress": 0.65,
-    "report": "SMU leads sets 2-1 (SMU 27-25, Louisville 25-11, SMU 25-18), end of Set 3 — the Mustangs one set from the regional final win at Freedom Hall (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:47:21-06:00"
+    "period": "Set 4",
+    "progress": 0.8,
+    "report": "SMU leads sets 2-1 (SMU 27-25, Louisville 25-11, SMU 25-18), Set 4 Louisville leads 10-6 — the Mustangs one set from the regional final win at Freedom Hall (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:57:21-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8047,7 +8047,7 @@
     "period": "Q2",
     "progress": 0.5,
     "report": "Denver leads Utah 70-65 at halftime — the Nuggets in front at the break in Salt Lake City (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:47:21-06:00"
+    "updated": "2026-12-12T21:57:21-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8069,13 +8069,13 @@
    "id": "nba-2026-1212-atl-por",
    "league": "NBA",
    "live": {
-    "awayScore": 28,
-    "clock": "10:48",
-    "homeScore": 44,
+    "awayScore": 38,
+    "clock": "6:12",
+    "homeScore": 49,
     "period": "Q2",
-    "progress": 0.28,
-    "report": "Portland leads Atlanta 44-28, Q2 10:48 — the Trail Blazers extending their fast start at home (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:47:21-06:00"
+    "progress": 0.37,
+    "report": "Portland leads Atlanta 49-38, Q2 6:12 — the Trail Blazers in front at home in the second quarter (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:57:21-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8097,13 +8097,13 @@
    "id": "ncaam-2026-1212-gonz-crei",
    "league": "NCAAM",
    "live": {
-    "awayScore": 26,
-    "clock": "5:02",
-    "homeScore": 28,
+    "awayScore": 30,
+    "clock": "1:29",
+    "homeScore": 32,
     "period": "H1",
-    "progress": 0.37,
-    "report": "Creighton leads Gonzaga 28-26, H1 5:02 — the Bluejays edge in front late in the first half in Omaha (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:47:21-06:00"
+    "progress": 0.46,
+    "report": "Creighton leads Gonzaga 32-30, H1 1:29 — the Bluejays edge in front late in the first half in Omaha (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:57:21-06:00"
    },
    "mult": {
     "away": 1.65,
@@ -15329,6 +15329,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T21:47:21-06:00",
+ "updated": "2026-12-12T21:57:21-06:00",
  "version": 8
 }
