@@ -8179,12 +8179,12 @@
    "league": "SOCCER",
    "live": {
     "awayScore": 1,
-    "clock": "37'",
+    "clock": "45+2'",
     "homeScore": 1,
     "period": "1H",
-    "progress": 0.41,
-    "report": "Goal 32' — James Hill header (assist Justin Kluivert) levels it 1-1 for AFC Bournemouth at Emirates Stadium after Kai Havertz penalty 9'; Rayan shot saved 33', Madueke off target 34' (Sportradar live, 37' played; Sportmonks via MatchPal agrees 1-1). Scores provisional.",
-    "updated": "2026-12-13T08:38:12-06:00"
+    "progress": 0.52,
+    "report": "Still 1-1 at Emirates Stadium at 45+2' — James Hill header 32' (assist Justin Kluivert) levels it for AFC Bournemouth after Kai Havertz penalty 9' for Arsenal (Sportradar live, 45+2' played; Sky Sports live agrees 1-1). Scores provisional.",
+    "updated": "2026-12-13T08:48:17-06:00"
    },
    "mult": {
     "away": 4.2,
@@ -15309,6 +15309,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T08:38:12-06:00",
+ "updated": "2026-12-13T08:48:17-06:00",
  "version": 8
 }
