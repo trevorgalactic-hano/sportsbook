@@ -8210,12 +8210,12 @@
    "league": "SOCCER",
    "live": {
     "awayScore": 3,
-    "clock": "56'",
     "homeScore": 0,
     "period": "2H",
-    "progress": 0.62,
-    "report": "Aston Villa lead Coventry City 3-0 in the second half at Coventry Building Society Arena — Nicolas Jackson opened the scoring at 13', Johan Manzambi doubled the lead at 18', Jackson scored his second at 49' (ESPN live read this run; 3-0 corroborated by Sportradar read this run). Scores provisional.",
-    "updated": "2026-12-13T11:48:10-06:00"
+    "clock": "74'",
+    "progress": 0.82,
+    "report": "Aston Villa lead Coventry City 3-0 in the second half at Coventry Building Society Arena — Nicolas Jackson opened the scoring at 13', Johan Manzambi doubled the lead at 18', Jackson scored his second at 49' (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -8237,7 +8237,15 @@
    "home": "Cleveland Browns",
    "id": "nfl-2026-1213-atl-cle",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "13:26",
+    "progress": 0.03,
+    "report": "Scoreless in Q1 at Huntington Bank Field — Atlanta Falcons at Cleveland Browns underway, Cleveland ball, 1st & 10 at the CLE 17 with 13:26 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
+   },
    "mult": {
     "away": 2.2,
     "home": 1.7
@@ -8257,7 +8265,15 @@
    "home": "Miami Dolphins",
    "id": "nfl-2026-1213-chi-mia",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "13:44",
+    "progress": 0.02,
+    "report": "Scoreless in Q1 at Hard Rock Stadium — Chicago Bears at Miami Dolphins underway, Chicago ball, 3rd & 3 at the MIA 42 with 13:44 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
+   },
    "mult": {
     "away": 1.55,
     "home": 2.5
@@ -8277,7 +8293,15 @@
    "home": "New York Jets",
    "id": "nfl-2026-1213-den-nyj",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "14:13",
+    "progress": 0.01,
+    "report": "Scoreless in Q1 at MetLife Stadium — Denver Broncos at New York Jets underway, Denver ball, 1st & 10 at the NYJ 42 with 14:13 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
+   },
    "mult": {
     "away": 1.6,
     "home": 2.4
@@ -8297,7 +8321,15 @@
    "home": "Washington Commanders",
    "id": "nfl-2026-1213-hou-was",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "13:31",
+    "progress": 0.02,
+    "report": "Scoreless in Q1 at Northwest Stadium — Houston Texans at Washington Commanders underway, Houston ball, 2nd & 7 at the WSH 41 with 13:31 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
+   },
    "mult": {
     "away": 1.9,
     "home": 1.9
@@ -8317,7 +8349,15 @@
    "home": "Philadelphia Eagles",
    "id": "nfl-2026-1213-ind-phi",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "13:28",
+    "progress": 0.03,
+    "report": "Scoreless in Q1 at Lincoln Financial Field — Indianapolis Colts at Philadelphia Eagles underway, Indianapolis ball, 1st & 10 at the IND 20 with 13:28 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
+   },
    "mult": {
     "away": 2.4,
     "home": 1.6
@@ -8337,7 +8377,15 @@
    "home": "Carolina Panthers",
    "id": "nfl-2026-1213-no-car",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "14:19",
+    "progress": 0.01,
+    "report": "Scoreless in Q1 at Bank of America Stadium — New Orleans Saints at Carolina Panthers underway, New Orleans ball, 3rd & 10 at the NO 33 with 14:19 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
+   },
    "mult": {
     "away": 2.3,
     "home": 1.65
@@ -8357,7 +8405,15 @@
    "home": "Baltimore Ravens",
    "id": "nfl-2026-1213-tb-bal",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "14:54",
+    "progress": 0.0,
+    "report": "Scoreless in Q1 at M&T Bank Stadium — Tampa Bay Buccaneers at Baltimore Ravens underway, Baltimore ball, 1st & 10 at the BAL 46 with 14:54 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
+   },
    "mult": {
     "away": 1.9,
     "home": 1.9
@@ -8377,7 +8433,15 @@
    "home": "Detroit Lions",
    "id": "nfl-2026-1213-ten-det",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "14:21",
+    "progress": 0.01,
+    "report": "Scoreless in Q1 at Ford Field — Tennessee Titans at Detroit Lions underway, Detroit ball, 4th & 5 at the DET 25 with 14:21 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
+   },
    "mult": {
     "away": 2.6,
     "home": 1.5
@@ -8397,7 +8461,15 @@
    "home": "Cincinnati Bengals",
    "id": "nfl-2026-1213-kc-cin",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "13:33",
+    "progress": 0.02,
+    "report": "Scoreless in Q1 at Paycor Stadium — Kansas City Chiefs at Cincinnati Bengals underway, Kansas City ball, 1st & 10 at the KC 43 with 13:33 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
+   },
    "mult": {
     "away": 1.9,
     "home": 1.9
@@ -8417,7 +8489,15 @@
    "home": "Kentucky Wildcats",
    "id": "ncaavb-2026-1213-wis-uk",
    "league": "NCAAVB",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Set 1",
+    "clock": "1-1",
+    "progress": 0.02,
+    "report": "Set 1 underway at Memorial Coliseum (KY) — Wisconsin and Kentucky level 1-1 on points, sets 0-0 in the Lexington regional final (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:06:16-06:00"
+   },
    "mult": {
     "away": 2.3,
     "home": 1.65
@@ -15401,6 +15481,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T11:48:10-06:00",
+ "updated": "2026-12-13T12:06:16-06:00",
  "version": 8
 }
