@@ -8277,25 +8277,21 @@
     "reason": "Denver is 8-3 to the Jets' 4-8 — the Broncos carry the record edge to MetLife.",
     "side": "away"
    },
-   "final": null,
+   "final": {
+    "awayScore": 24,
+    "homeScore": 22,
+    "winner": "away"
+   },
    "home": "New York Jets",
    "id": "nfl-2026-1213-den-nyj",
    "league": "NFL",
-   "live": {
-    "awayScore": 21,
-    "homeScore": 22,
-    "period": "Q4",
-    "clock": "0:03",
-    "progress": 0.99,
-    "report": "New York Jets lead Denver 22-21 in Q4 at MetLife Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T15:23:57-06:00"
-   },
+   "live": null,
    "mult": {
     "away": 1.6,
     "home": 2.4
    },
    "startsAt": "2026-12-13T12:00:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "away": "Houston Texans",
@@ -8376,25 +8372,21 @@
     "reason": "Tampa Bay is 3-7 and Baltimore 4-8 — two teams below the line meeting in Baltimore; no honest edge on this board.",
     "side": "none"
    },
-   "final": null,
+   "final": {
+    "awayScore": 33,
+    "homeScore": 32,
+    "winner": "away"
+   },
    "home": "Baltimore Ravens",
    "id": "nfl-2026-1213-tb-bal",
    "league": "NFL",
-   "live": {
-    "awayScore": 27,
-    "homeScore": 32,
-    "period": "Q4",
-    "clock": "0:07",
-    "progress": 0.99,
-    "report": "Baltimore lead Tampa Bay 32-27 in Q4 at M&T Bank Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T15:23:57-06:00"
-   },
+   "live": null,
    "mult": {
     "away": 1.9,
     "home": 1.9
    },
    "startsAt": "2026-12-13T12:00:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "away": "Tennessee Titans",
@@ -8611,13 +8603,13 @@
    "id": "nba-2026-1213-bos-bkn",
    "league": "NBA",
    "live": {
-    "awayScore": 47,
+    "awayScore": 53,
     "homeScore": 55,
-    "period": "Q2",
-    "clock": "0:00",
-    "progress": 0.5,
-    "report": "Brooklyn lead Boston 55-47 at halftime at Barclays Center (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T15:23:57-06:00"
+    "period": "Q3",
+    "clock": "11:13",
+    "progress": 0.52,
+    "report": "Brooklyn lead Boston 55-53 in Q3 at Barclays Center (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:28:50-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8639,13 +8631,13 @@
    "id": "nba-2026-1213-tor-okc",
    "league": "NBA",
    "live": {
-    "awayScore": 35,
-    "homeScore": 47,
+    "awayScore": 43,
+    "homeScore": 51,
     "period": "Q2",
-    "clock": "6:13",
-    "progress": 0.37,
-    "report": "Oklahoma City lead Toronto 47-35 in Q2 at Paycom Center (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T15:23:57-06:00"
+    "clock": "4:13",
+    "progress": 0.41,
+    "report": "Oklahoma City lead Toronto 51-43 in Q2 at Paycom Center (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:28:50-06:00"
    },
    "mult": {
     "away": 2.2,
@@ -8667,13 +8659,13 @@
    "id": "ncaam-2026-1213-lsu-hou",
    "league": "NCAAM",
    "live": {
-    "awayScore": 32,
-    "homeScore": 31,
+    "awayScore": 34,
+    "homeScore": 35,
     "period": "H1",
-    "clock": "1:37",
-    "progress": 0.46,
-    "report": "LSU lead Houston 32-31, 1st half 1:37 at Toyota Center (Houston) (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T15:23:57-06:00"
+    "clock": "0:00",
+    "progress": 0.5,
+    "report": "Houston lead LSU 35-34 at halftime at Toyota Center (Houston) (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:28:50-06:00"
    },
    "mult": {
     "away": 2.4,
@@ -8698,10 +8690,10 @@
     "awayScore": 1,
     "homeScore": 0,
     "period": "Set 2",
-    "clock": "7-15",
-    "progress": 0.38,
-    "report": "Nebraska lead Set 2 15-7 after Penn State won Set 1 25-22 at Bob Devaney Center — Penn State lead the match 1-0 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T15:23:57-06:00"
+    "clock": "10-20",
+    "progress": 0.42,
+    "report": "Nebraska lead Set 2 20-10 after Penn State won Set 1 25-22 at Bob Devaney Center — Penn State lead the match 1-0 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:28:50-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -8724,12 +8716,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 7,
-    "homeScore": 0,
+    "homeScore": 3,
     "period": "Q1",
-    "clock": "4:53",
-    "progress": 0.17,
-    "report": "Los Angeles Chargers lead Las Vegas 7-0 in Q1 at Allegiant Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T15:23:57-06:00"
+    "clock": "3:30",
+    "progress": 0.19,
+    "report": "Los Angeles Chargers lead Las Vegas 7-3 in Q1 at Allegiant Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:28:50-06:00"
    },
    "mult": {
     "away": 2.4,
@@ -8750,7 +8742,15 @@
    "home": "San Francisco 49ers",
    "id": "nfl-2026-1213-lar-sf",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "14:12",
+    "progress": 0.01,
+    "report": "Los Angeles Rams and San Francisco are scoreless in Q1 at Levi's Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:28:50-06:00"
+   },
    "mult": {
     "away": 2.3,
     "home": 1.65
@@ -8770,7 +8770,15 @@
    "home": "Seattle Seahawks",
    "id": "nfl-2026-1213-nyg-sea",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "14:23",
+    "progress": 0.01,
+    "report": "New York Giants and Seattle are scoreless in Q1 at Lumen Field (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:28:50-06:00"
+   },
    "mult": {
     "away": 1.9,
     "home": 1.9
@@ -15493,6 +15501,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T15:23:57-06:00",
+ "updated": "2026-12-13T15:28:50-06:00",
  "version": 8
 }
