@@ -7850,25 +7850,21 @@
     "reason": "Philadelphia is 16-5, the East's best record on this board; Orlando is 9-10.",
     "side": "home"
    },
-   "final": null,
+   "final": {
+    "awayScore": 118,
+    "homeScore": 100,
+    "winner": "away"
+   },
    "home": "Philadelphia 76ers",
    "id": "nba-2026-1212-orl-phi",
    "league": "NBA",
-   "live": {
-    "awayScore": 118,
-    "homeScore": 100,
-    "period": "Q4",
-    "clock": "0:04",
-    "progress": 0.99,
-    "report": "Orlando leads Philadelphia 118-100, Q4 0:04 — the Magic in control in the final seconds on the road (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:09:34-06:00"
-   },
+   "live": null,
    "mult": {
     "away": 2.5,
     "home": 1.55
    },
    "startsAt": "2026-12-12T18:30:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "away": "Golden State Warriors",
@@ -7883,13 +7879,13 @@
    "id": "nba-2026-1212-gsw-cle",
    "league": "NBA",
    "live": {
-    "awayScore": 94,
-    "homeScore": 86,
+    "awayScore": 103,
+    "homeScore": 91,
     "period": "Q4",
-    "clock": "8:06",
-    "progress": 0.83,
-    "report": "Golden State leads Cleveland 94-86, Q4 8:06 — the Warriors in front early in the fourth quarter at Rocket Arena (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:09:34-06:00"
+    "clock": "4:30",
+    "progress": 0.91,
+    "report": "Golden State leads Cleveland 103-91, Q4 4:30 — the Warriors in front late in the fourth quarter at Rocket Arena (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:19:17-06:00"
    },
    "mult": {
     "away": 1.7,
@@ -7911,13 +7907,13 @@
    "id": "ncaam-2026-1212-kan-uconn",
    "league": "NCAAM",
    "live": {
-    "awayScore": 63,
-    "homeScore": 69,
+    "awayScore": 68,
+    "homeScore": 76,
     "period": "H2",
-    "clock": "4:04",
-    "progress": 0.9,
-    "report": "UConn leads Kansas 69-63, H2 4:04 — the Huskies hold the lead late in the second half (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:09:34-06:00"
+    "clock": "2:00",
+    "progress": 0.95,
+    "report": "UConn leads Kansas 76-68, H2 2:00 — the Huskies holding the lead late in the second half (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:19:17-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -7939,13 +7935,13 @@
    "id": "nba-2026-1212-nyk-mia",
    "league": "NBA",
    "live": {
-    "awayScore": 56,
-    "homeScore": 66,
+    "awayScore": 61,
+    "homeScore": 69,
     "period": "Q3",
-    "clock": "7:05",
-    "progress": 0.6,
-    "report": "Miami leads New York 66-56, Q3 7:05 — the Heat in front in the third quarter in Miami (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:09:34-06:00"
+    "clock": "5:11",
+    "progress": 0.64,
+    "report": "Miami leads New York 69-61, Q3 5:11 — the Heat in front in the third quarter in Miami (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:19:17-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -7973,7 +7969,7 @@
     "clock": "0:00",
     "progress": 0.5,
     "report": "Minnesota leads Phoenix 71-48 at halftime — the Timberwolves rolling on the road at the break (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:09:34-06:00"
+    "updated": "2026-12-12T21:19:17-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8002,7 +7998,7 @@
     "clock": "45'+2'",
     "progress": 0.5,
     "report": "Vancouver leads St. Louis 1-0 at halftime — Brian White's 7th-minute goal separates the sides in the MLS Western Conference Final in Vancouver (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:09:34-06:00"
+    "updated": "2026-12-12T21:19:17-06:00"
    },
    "mult": {
     "away": 3.4,
@@ -8027,11 +8023,11 @@
    "live": {
     "awayScore": 1,
     "homeScore": 1,
-    "period": "Set 2",
-    "clock": "11-25",
-    "progress": 0.44,
-    "report": "Sets tied 1-1 (SMU 27-25, Louisville 25-11), Set 2 final — Louisville levels the regional final at Freedom Hall (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:09:34-06:00"
+    "period": "Set 3",
+    "clock": "1-1",
+    "progress": 0.47,
+    "report": "Sets tied 1-1 (SMU 27-25, Louisville 25-11), Set 3 underway — the regional final level at Freedom Hall (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:19:17-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8053,13 +8049,13 @@
    "id": "nba-2026-1212-den-uta",
    "league": "NBA",
    "live": {
-    "awayScore": 36,
-    "homeScore": 32,
-    "period": "Q1",
-    "clock": "0:23",
-    "progress": 0.24,
-    "report": "Denver leads Utah 36-32, Q1 0:23 — the Nuggets in front late in the first quarter in Salt Lake City (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T21:09:34-06:00"
+    "awayScore": 41,
+    "homeScore": 33,
+    "period": "Q2",
+    "clock": "11:09",
+    "progress": 0.27,
+    "report": "Denver leads Utah 41-33, Q2 11:09 — the Nuggets in front early in the second quarter in Salt Lake City (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:19:17-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8080,7 +8076,15 @@
    "home": "Portland Trail Blazers",
    "id": "nba-2026-1212-atl-por",
    "league": "NBA",
-   "live": null,
+   "live": {
+    "awayScore": 2,
+    "homeScore": 13,
+    "period": "Q1",
+    "clock": "8:25",
+    "progress": 0.07,
+    "report": "Portland leads Atlanta 13-2, Q1 8:25 — the Trail Blazers jump out to an early lead at home (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:19:17-06:00"
+   },
    "mult": {
     "away": 1.9,
     "home": 1.9
@@ -8100,7 +8104,15 @@
    "home": "Creighton Bluejays",
    "id": "ncaam-2026-1212-gonz-crei",
    "league": "NCAAM",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 6,
+    "period": "H1",
+    "clock": "18:00",
+    "progress": 0.05,
+    "report": "Creighton leads Gonzaga 6-0, H1 18:00 — the Bluejays out to an early start at home in Omaha (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T21:19:17-06:00"
+   },
    "mult": {
     "away": 1.65,
     "home": 2.3
@@ -15325,6 +15337,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T21:09:34-06:00",
+ "updated": "2026-12-12T21:19:17-06:00",
  "version": 8
 }
