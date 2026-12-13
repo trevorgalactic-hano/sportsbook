@@ -8237,10 +8237,10 @@
     "awayScore": 0,
     "homeScore": 17,
     "period": "Q2",
-    "clock": "2:45",
-    "progress": 0.45,
+    "clock": "0:53",
+    "progress": 0.49,
     "report": "Cleveland lead Atlanta 17-0 in Q2 at Huntington Bank Field (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:59:54-06:00"
+    "updated": "2026-12-13T13:08:20-06:00"
    },
    "mult": {
     "away": 2.2,
@@ -8265,10 +8265,10 @@
     "awayScore": 16,
     "homeScore": 3,
     "period": "Q2",
-    "clock": "9:52",
-    "progress": 0.34,
+    "clock": "5:11",
+    "progress": 0.41,
     "report": "Chicago lead Miami 16-3 in Q2 at Hard Rock Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:59:54-06:00"
+    "updated": "2026-12-13T13:08:20-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8291,12 +8291,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 7,
-    "homeScore": 6,
+    "homeScore": 9,
     "period": "Q2",
-    "clock": "11:57",
-    "progress": 0.3,
-    "report": "Denver lead the New York Jets 7-6 in Q2 at MetLife Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:59:54-06:00"
+    "clock": "7:32",
+    "progress": 0.37,
+    "report": "New York Jets lead Denver 9-7 in Q2 at MetLife Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T13:08:20-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8321,10 +8321,10 @@
     "awayScore": 10,
     "homeScore": 6,
     "period": "Q2",
-    "clock": "2:59",
-    "progress": 0.45,
+    "clock": "0:41",
+    "progress": 0.49,
     "report": "Houston lead Washington 10-6 in Q2 at Northwest Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:59:54-06:00"
+    "updated": "2026-12-13T13:08:20-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8346,13 +8346,13 @@
    "id": "nfl-2026-1213-ind-phi",
    "league": "NFL",
    "live": {
-    "awayScore": 3,
+    "awayScore": 10,
     "homeScore": 0,
     "period": "Q2",
-    "clock": "7:44",
-    "progress": 0.37,
-    "report": "Indianapolis lead Philadelphia 3-0 in Q2 at Lincoln Financial Field (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:59:54-06:00"
+    "clock": "3:48",
+    "progress": 0.44,
+    "report": "Indianapolis lead Philadelphia 10-0 in Q2 at Lincoln Financial Field (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T13:08:20-06:00"
    },
    "mult": {
     "away": 2.4,
@@ -8377,10 +8377,10 @@
     "awayScore": 14,
     "homeScore": 21,
     "period": "Q2",
-    "clock": "11:28",
-    "progress": 0.31,
+    "clock": "8:36",
+    "progress": 0.36,
     "report": "Carolina lead New Orleans 21-14 in Q2 at Bank of America Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:59:54-06:00"
+    "updated": "2026-12-13T13:08:20-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8405,10 +8405,10 @@
     "awayScore": 7,
     "homeScore": 9,
     "period": "Q2",
-    "clock": "9:47",
-    "progress": 0.34,
+    "clock": "5:15",
+    "progress": 0.41,
     "report": "Baltimore lead Tampa Bay 9-7 in Q2 at M&T Bank Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:59:54-06:00"
+    "updated": "2026-12-13T13:08:20-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8433,10 +8433,10 @@
     "awayScore": 0,
     "homeScore": 14,
     "period": "Q2",
-    "clock": "13:35",
-    "progress": 0.27,
+    "clock": "7:13",
+    "progress": 0.38,
     "report": "Detroit lead Tennessee 14-0 in Q2 at Ford Field (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:59:54-06:00"
+    "updated": "2026-12-13T13:08:20-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -8461,10 +8461,10 @@
     "awayScore": 3,
     "homeScore": 10,
     "period": "Q2",
-    "clock": "7:31",
-    "progress": 0.37,
+    "clock": "4:37",
+    "progress": 0.42,
     "report": "Cincinnati lead Kansas City 10-3 in Q2 at Paycor Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:59:54-06:00"
+    "updated": "2026-12-13T13:08:20-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8489,10 +8489,10 @@
     "awayScore": 1,
     "homeScore": 0,
     "period": "Set 2",
-    "clock": "6-10",
-    "progress": 0.36,
-    "report": "Wisconsin lead Kentucky 1-0 in sets (27-25 in Set 1) at Memorial Coliseum (KY) — Set 2 points: Kentucky 10, Wisconsin 6 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:49:54-06:00"
+    "clock": "22-21",
+    "progress": 0.46,
+    "report": "Wisconsin lead Kentucky 1-0 in sets (27-25 in Set 1) at Memorial Coliseum (KY) — Set 2 points: Kentucky 21, Wisconsin 22 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T13:08:20-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8593,7 +8593,15 @@
    "home": "Texas Tech Red Raiders",
    "id": "ncaam-2026-1213-usc-ttx",
    "league": "NCAAM",
-   "live": null,
+   "live": {
+    "awayScore": 5,
+    "homeScore": 5,
+    "period": "H1",
+    "clock": "17:35",
+    "progress": 0.06,
+    "report": "Tied 5-5, 1st half 17:35 — USC and Texas Tech are level early at Ariat Arena (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T13:08:20-06:00"
+   },
    "mult": {
     "away": 2.2,
     "home": 1.7
@@ -8614,7 +8622,15 @@
    "home": "Crystal Palace",
    "id": "soccer-2026-1213-mun-cry",
    "league": "SOCCER",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "1H",
+    "clock": "8'",
+    "progress": 0.09,
+    "report": "Scoreless 0-0, 1H 8' — Manchester United and Crystal Palace are underway at Selhurst Park (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T13:08:20-06:00"
+   },
    "mult": {
     "away": 2.9,
     "draw": 3.3,
@@ -15477,6 +15493,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T12:59:54-06:00",
+ "updated": "2026-12-13T13:08:20-06:00",
  "version": 8
 }
