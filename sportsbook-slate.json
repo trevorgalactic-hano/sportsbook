@@ -2,7 +2,7 @@
  "athletes": [
   {
    "affiliation": "Green Bay Packers",
-   "focus": "Week 14 vs Buffalo — limited all week, officially questionable (finger/ankle)",
+   "focus": "Week 14 vs Buffalo — questionable (finger/ankle) all week; Sunday-morning reports say expected to play",
    "name": "Josh Jacobs",
    "sport": "NFL · Running Back",
    "updates": [
@@ -75,6 +75,11 @@
      "date": "Dec 11, 2026",
      "source": "Packers.com — Packers list five questionable, rule out two vs. Bills, Week 14 Injury Report (Dec 11, 2026) + NBC Sports (Dec 11, 2026)",
      "text": "Officially questionable for Sunday night against Buffalo on the final injury report after limited practices on Wednesday, Thursday and Friday (finger/ankle). He told reporters Thursday he will likely keep wearing the modified glove with a splint the rest of the season; reports still expect him to play, with the final call on the pregame inactives list. Developing."
+    },
+    {
+     "date": "Dec 13, 2026",
+     "source": "NBC Sports — Jacobs (ankle/finger) expected to play vs. Bills (Dec 13, 2026) + Packers Wire (USA Today) — Is Josh Jacobs playing tonight against the Bills? (Dec 13, 2026)",
+     "text": "Sunday-morning reports say he is expected to play tonight against Buffalo: NFL Network's Ian Rapoport reports Jacobs (ankle/finger), officially questionable after limited practices all week, is expected to play, and The Ringer's Tom Pelissero reports he is 'good to go.' The final word still lands on the pregame inactives list, about 90 minutes before the 7:20 p.m. CT kickoff. Developing."
     }
    ]
   },
@@ -9201,6 +9206,25 @@
    "status": "open"
   },
   {
+   "away": "Duke Blue Devils",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "No. 15 Duke is still a ranked, veteran side, and the neutral floor at Mortgage Matchup Center erases UCLA's home edge — one hot shooting night flips it.",
+    "reason": "No. 10 UCLA is 10-0 heading into the Scripps Showcase in Phoenix, and the Bruins' first ranked test comes against a Duke team trying to stop a three-game skid.",
+    "side": "home"
+   },
+   "home": "UCLA Bruins",
+   "id": "ncaaw-2026-1216-duke-ucla",
+   "league": "NCAAW",
+   "live": null,
+   "mult": {
+    "away": 2.4,
+    "home": 1.6
+   },
+   "startsAt": "2026-12-16T18:00:00-06:00",
+   "status": "open"
+  },
+  {
    "away": "Dallas Mavericks",
    "fairy": {
     "confidence": "Fairy's lean",
@@ -9361,6 +9385,25 @@
    "status": "open"
   },
   {
+   "away": "USC Trojans",
+   "fairy": {
+    "confidence": "Fairy's strong lean",
+    "otherWay": "Miami carries the designated-home side of the doubleheader, and if the Hurricanes slow Watkins and turn it into a half-court game, the nightcap tightens fast.",
+    "reason": "No. 4 USC is the ranked power in the Showcase nightcap — JuJu Watkins' comeback season (26.8 a game through her first five back) is the star edge on a neutral floor.",
+    "side": "away"
+   },
+   "home": "Miami Hurricanes",
+   "id": "ncaaw-2026-1216-usc-mia",
+   "league": "NCAAW",
+   "live": null,
+   "mult": {
+    "away": 1.55,
+    "home": 2.5
+   },
+   "startsAt": "2026-12-16T20:30:00-06:00",
+   "status": "open"
+  },
+  {
    "away": "Portland Trail Blazers",
    "fairy": {
     "confidence": "Fairy's lean",
@@ -9435,6 +9478,25 @@
     "home": 1.6
    },
    "startsAt": "2026-12-17T20:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "Missouri Tigers",
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "Missouri is a battle-tested SEC side that has already seen Kansas and Nebraska this month — a veteran road team is exactly how an unbeaten start wobbles.",
+    "reason": "No. 15 Indiana is 11-0 and at home in Assembly Hall — the Hoosiers moved this tip up to 5:30 p.m. ET so the building can roll straight into the football playoff watch party.",
+    "side": "home"
+   },
+   "home": "Indiana Hoosiers",
+   "id": "ncaam-2026-1218-miz-ind",
+   "league": "NCAAM",
+   "live": null,
+   "mult": {
+    "away": 2.4,
+    "home": 1.6
+   },
+   "startsAt": "2026-12-18T16:30:00-06:00",
    "status": "open"
   },
   {
@@ -9683,6 +9745,27 @@
     "home": 1.65
    },
    "startsAt": "2026-12-18T19:00:00-06:00",
+   "status": "open"
+  },
+  {
+   "away": "New England Revolution",
+   "drawMult": 3.4,
+   "fairy": {
+    "confidence": "Fairy's lean",
+    "otherWay": "New England won its conference final 2-0 on two first-half goals and kept a clean sheet of its own — and in a one-off final, a level 90 minutes pays the draw, not the hosts.",
+    "reason": "Vancouver hosts MLS Cup as the higher seed at BC Place, where Brian White's brace won the Western Conference Final 2-0 in front of 50,240 — with a clean sheet to go with it.",
+    "side": "home"
+   },
+   "home": "Vancouver Whitecaps FC",
+   "id": "soccer-2026-1218-ne-van",
+   "league": "SOCCER",
+   "live": null,
+   "mult": {
+    "away": 2.6,
+    "draw": 3.4,
+    "home": 1.6
+   },
+   "startsAt": "2026-12-18T20:00:00-06:00",
    "status": "open"
   },
   {
@@ -14934,9 +15017,14 @@
    "Pass 1 daily reconciliation (Dec 12, 2026): PremierLeague.com fixtures + LiveScore Matchweek 15 (read Dec 12, 2026) — the featured board matches Dec 12-14 (Leeds at Liverpool, Chelsea at Manchester City, Bournemouth at Arsenal, Aston Villa at Coventry, Manchester United at Crystal Palace, Tottenham at Hull) all match; the four non-feature fixtures (Fulham-Brentford, Ipswich-Newcastle, Brighton-Everton, Sunderland-Forest) stay off the features board per standing pattern",
    "Pass 1 daily reconciliation (Dec 12, 2026): MLSSoccer.com + Sportradar MLS (read Dec 12, 2026) — MLS conference finals Sat Dec 12 (Charlotte at New England 17:30 CT, St. Louis at Vancouver 20:00 CT) match the slate; MLS Cup Fri Dec 18 awaits the winners and is not seeded",
    "Pass 1 daily reconciliation (Dec 12, 2026): FBSchedules + USA Today + SI bowl schedules (read Dec 12, 2026) — early bowls Dec 15-18 (Salute to Veterans: Kennesaw State vs Tulsa; Frisco Football Classic: North Texas vs Buffalo; San Juan: Fresno State vs South Alabama; Boca Raton: UConn vs Florida Atlantic; Gasparilla: Cincinnati vs Alabama) checked; the board's NCAAF postseason pattern is the CFP first round only (all four games Dec 18-19 already on board), so no minor bowls are seeded; the Dec 12 Celebration Bowl is FCS and stays off the FBS board",
-   "Pass 1 (Dec 12, 2026): Packers.com final Week 14 injury report (Dec 11, 2026) + NBC Sports (Dec 11, 2026) — Josh Jacobs athlete update appended (limited Wednesday-Friday, officially questionable finger/ankle vs Buffalo, expected to play; developing); focus line updated"
+   "Pass 1 (Dec 12, 2026): Packers.com final Week 14 injury report (Dec 11, 2026) + NBC Sports (Dec 11, 2026) — Josh Jacobs athlete update appended (limited Wednesday-Friday, officially questionable finger/ankle vs Buffalo, expected to play; developing); focus line updated",
+   "Pass 1 daily reconciliation (Dec 13, 2026): ESPN scoreboards (read Dec 13, 2026) — NBA Dec 13 (6), Dec 14 (11), Dec 15 (2), Dec 16 (13), Dec 17 (3), Dec 18 (12) and Dec 19 (4) all match the slate; NFL Week 15 (13 games Sun Dec 13 + Pittsburgh at Jacksonville Mon Dec 14) matches; the CFP first round (Indiana at BYU Dec 18; Iowa at Tennessee, Boise State at Texas, Texas Tech at Miami Dec 19) matches; the Premier League featured board Dec 13-14 matches (Everton at Brighton and Forest at Sunderland stay off the features board per standing pattern); NCAA volleyball semifinals (Dec 17, ESPN) are still TBD vs TBD — not seeded until today's regional finals set them",
+   "Pass 1 (Dec 13, 2026): MLSSoccer.com — Vancouver Whitecaps FC to host the New England Revolution in 2026 MLS Cup Presented by Audi (Dec 12, 2026) + USA Today — MLS Cup final set (Dec 12, 2026) + ESPN usa.1 scoreboard (read Dec 13, 2026) — MLS Cup seeded: New England Revolution at Vancouver Whitecaps FC, Fri Dec 18, 8:00 p.m. CT, BC Place",
+   "Pass 1 (Dec 13, 2026): ESPN women's college basketball scoreboard (read Dec 13, 2026) + UCLA Athletics (uclabruins.com, Dec 11, 2026) + Ticketmaster Scripps Showcase listing (read Dec 13, 2026) — Scripps Women's Basketball Showcase, Phoenix, Wed Dec 16 seeded: No. 15 Duke at No. 10 UCLA (6:00 p.m. CT) and No. 4 USC at Miami (8:30 p.m. CT), Mortgage Matchup Center",
+   "Pass 1 (Dec 13, 2026): ESPN men's college basketball scoreboard (read Dec 13, 2026) + Indiana Athletics (iuhoosiers.com, Dec 9, 2026) — Missouri at No. 15 Indiana seeded for Fri Dec 18 at the moved-up 4:30 p.m. CT tip (5:30 p.m. ET, FS1), Simon Skjodt Assembly Hall",
+   "Pass 1 (Dec 13, 2026): NBC Sports player news (Dec 13, 2026) + Packers Wire (USA Today) (Dec 13, 2026) — Josh Jacobs athlete update appended (questionable finger/ankle; Rapoport: expected to play vs Buffalo; Pelissero: 'good to go'; developing)"
   ],
-  "updated": "2026-12-12T09:04:13-06:00"
+  "updated": "2026-12-13T09:04:13-06:00"
  },
  "news": [
   {
@@ -15309,6 +15397,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T09:07:55-06:00",
+ "updated": "2026-12-13T09:04:13-06:00",
  "version": 8
 }
