@@ -8235,12 +8235,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 0,
-    "homeScore": 7,
-    "period": "Q1",
-    "clock": "1:10",
-    "progress": 0.23,
-    "report": "Cleveland lead Atlanta 7-0 in Q1 at Huntington Bank Field — Cleveland ball, 3rd & 3 at the ATL 31 after Sanders was stopped for a 1-yard loss (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:29:52-06:00"
+    "homeScore": 10,
+    "period": "Q2",
+    "clock": "13:34",
+    "progress": 0.27,
+    "report": "Cleveland lead Atlanta 10-0 in Q2 at Huntington Bank Field — Atlanta ball, 1st & 10 at the ATL 20 (Sportradar live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:37:50-06:00"
    },
    "mult": {
     "away": 2.2,
@@ -8265,10 +8265,10 @@
     "awayScore": 10,
     "homeScore": 3,
     "period": "Q1",
-    "clock": "4:36",
-    "progress": 0.17,
-    "report": "Chicago lead Miami 10-3 in Q1 at Hard Rock Stadium — Kalif Raymond's 30-yard touchdown catch from Caleb Williams at 4:36 stretched the lead (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:29:52-06:00"
+    "clock": "2:51",
+    "progress": 0.2,
+    "report": "Chicago lead Miami 10-3 in Q1 at Hard Rock Stadium — Chicago ball, 1st & 10 at the CHI 46 (Sportradar live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:37:50-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8290,13 +8290,13 @@
    "id": "nfl-2026-1213-den-nyj",
    "league": "NFL",
    "live": {
-    "awayScore": 0,
-    "homeScore": 0,
+    "awayScore": 7,
+    "homeScore": 3,
     "period": "Q1",
-    "clock": "5:33",
-    "progress": 0.16,
-    "report": "Scoreless in Q1 at MetLife Stadium — New York ball, 4th & 10 at the DEN 28 after Smith's incompletion to Taylor (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:29:52-06:00"
+    "clock": "2:13",
+    "progress": 0.21,
+    "report": "Denver lead the New York Jets 7-3 in Q1 at MetLife Stadium — Denver ball at the DEN 35 (Sportradar live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:37:50-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8320,11 +8320,11 @@
    "live": {
     "awayScore": 7,
     "homeScore": 3,
-    "period": "Q1",
-    "clock": "1:07",
-    "progress": 0.23,
-    "report": "Houston lead Washington 7-3 in Q1 at Northwest Stadium — Drew Stevens' 28-yard field goal at 1:07 got Washington on the board (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:29:52-06:00"
+    "period": "Q2",
+    "clock": "13:43",
+    "progress": 0.27,
+    "report": "Houston lead Washington 7-3 in Q2 at Northwest Stadium — Houston ball, 2nd & 10 at the WAS 37 (Sportradar live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:37:50-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8348,11 +8348,11 @@
    "live": {
     "awayScore": 3,
     "homeScore": 0,
-    "period": "Q1",
-    "clock": "2:04",
-    "progress": 0.22,
-    "report": "Indianapolis lead Philadelphia 3-0 in Q1 at Lincoln Financial Field — Spencer Shrader's 36-yard field goal at 2:04 opened the scoring (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:29:52-06:00"
+    "period": "Q2",
+    "clock": "14:43",
+    "progress": 0.25,
+    "report": "Indianapolis lead Philadelphia 3-0 in Q2 at Lincoln Financial Field — Indianapolis ball, 2nd & 12 at the IND 32 (Sportradar live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:37:50-06:00"
    },
    "mult": {
     "away": 2.4,
@@ -8374,13 +8374,13 @@
    "id": "nfl-2026-1213-no-car",
    "league": "NFL",
    "live": {
-    "awayScore": 0,
+    "awayScore": 7,
     "homeScore": 14,
     "period": "Q1",
-    "clock": "5:41",
-    "progress": 0.16,
-    "report": "Carolina lead New Orleans 14-0 in Q1 at Bank of America Stadium — New Orleans ball, 1st & Goal at the CAR 7 after Rattler hit Vele for 14 yards (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:29:52-06:00"
+    "clock": "1:42",
+    "progress": 0.22,
+    "report": "Carolina lead New Orleans 14-7 in Q1 at Bank of America Stadium — Carolina ball, 3rd & 7 at the NO 40 (Sportradar live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:37:50-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8403,12 +8403,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 0,
-    "homeScore": 6,
+    "homeScore": 9,
     "period": "Q1",
-    "clock": "8:32",
-    "progress": 0.11,
-    "report": "Baltimore lead Tampa Bay 6-0 in Q1 at M&T Bank Stadium — Josh Cuevas' 4-yard touchdown catch from Jacoby Brissett at 8:38, with the PAT missed (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:29:52-06:00"
+    "clock": "4:00",
+    "progress": 0.18,
+    "report": "Baltimore lead Tampa Bay 9-0 in Q1 at M&T Bank Stadium — Baltimore ball at the BAL 35 (Sportradar live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:37:50-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8431,12 +8431,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 0,
-    "homeScore": 0,
+    "homeScore": 7,
     "period": "Q1",
-    "clock": "4:27",
-    "progress": 0.18,
-    "report": "Scoreless in Q1 at Ford Field — Detroit ball, 1st & 10 at the DET 36 after Goff hit St. Brown for 6 yards on 3rd down (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:29:52-06:00"
+    "clock": "3:14",
+    "progress": 0.2,
+    "report": "Detroit lead Tennessee 7-0 in Q1 at Ford Field — Tennessee ball, 3rd & 10 at the TEN 24 (Sportradar live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:37:50-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -8461,10 +8461,10 @@
     "awayScore": 3,
     "homeScore": 3,
     "period": "Q1",
-    "clock": "2:31",
-    "progress": 0.21,
-    "report": "Tied 3-3 in Q1 at Paycor Stadium — Cincinnati ball, 3rd down deep in Kansas City territory after a neutral-zone infraction on Jones moved the ball to the KC 8 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:29:52-06:00"
+    "clock": "0:56",
+    "progress": 0.23,
+    "report": "Tied 3-3 in Q1 at Paycor Stadium — Cincinnati ball, 1st & 10 at the CIN 25 (Sportradar live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:37:50-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -15477,6 +15477,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T12:29:52-06:00",
+ "updated": "2026-12-13T12:37:50-06:00",
  "version": 8
 }
