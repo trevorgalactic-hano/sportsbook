@@ -8209,13 +8209,13 @@
    "id": "soccer-2026-1213-avl-cov",
    "league": "SOCCER",
    "live": {
-    "awayScore": 0,
-    "clock": "7'",
+    "awayScore": 1,
+    "clock": "18'",
     "homeScore": 0,
     "period": "1H",
-    "progress": 0.08,
-    "report": "Aston Villa and Coventry City are goalless 0-0 in the first half at Coventry Building Society Arena — 1H 7', no goals yet (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T10:38:32-06:00"
+    "progress": 0.2,
+    "report": "Aston Villa lead Coventry City 1-0 in the first half at Coventry Building Society Arena — Nicolas Jackson opened the scoring at 13', 1H 18' (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T10:48:19-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -15401,6 +15401,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T10:38:32-06:00",
+ "updated": "2026-12-13T10:48:19-06:00",
  "version": 8
 }
