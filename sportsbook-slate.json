@@ -8209,13 +8209,13 @@
    "id": "soccer-2026-1213-avl-cov",
    "league": "SOCCER",
    "live": {
-    "awayScore": 3,
+    "awayScore": 5,
     "homeScore": 0,
     "period": "2H",
-    "clock": "77'",
-    "progress": 0.86,
-    "report": "Aston Villa lead Coventry City 3-0 in the second half at Coventry Building Society Arena — Nicolas Jackson opened the scoring at 13', Johan Manzambi doubled the lead at 18', Jackson scored his second at 49' (ESPN live read this run; Sportradar live corroborates 3-0). Scores provisional.",
-    "updated": "2026-12-13T12:09:23-06:00"
+    "clock": "86'",
+    "progress": 0.96,
+    "report": "Aston Villa lead Coventry City 5-0 in the second half at Coventry Building Society Arena — Nicolas Jackson opened the scoring at 13', Johan Manzambi doubled the lead at 18', Jackson scored his second at 49', and Alysson struck twice at 78' and 80' (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -8239,12 +8239,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 0,
-    "homeScore": 0,
+    "homeScore": 7,
     "period": "Q1",
-    "clock": "11:25",
-    "progress": 0.06,
-    "report": "Scoreless in Q1 at Huntington Bank Field — Cleveland ball, 1st & 10 at the CLE 41 with 11:25 left in Q1; Sanders to Fannin for 11 yards (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:09:23-06:00"
+    "clock": "8:29",
+    "progress": 0.11,
+    "report": "Cleveland lead Atlanta 7-0 in Q1 at Huntington Bank Field — Atlanta ball, 4th & 6 at the ATL 38 with 8:29 left in Q1; Dalton short right to Robinson for 9 yards (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 2.2,
@@ -8266,13 +8266,13 @@
    "id": "nfl-2026-1213-chi-mia",
    "league": "NFL",
    "live": {
-    "awayScore": 0,
+    "awayScore": 3,
     "homeScore": 0,
     "period": "Q1",
-    "clock": "12:15",
-    "progress": 0.05,
-    "report": "Scoreless in Q1 at Hard Rock Stadium — Chicago ball, 3rd & 4 at the MIA 23 with 12:15 left in Q1; Monangai ran for 5 yards to the MIA 23 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:09:23-06:00"
+    "clock": "8:16",
+    "progress": 0.11,
+    "report": "Chicago lead Miami 3-0 in Q1 at Hard Rock Stadium — Chicago ball, 1st & 10 at the CHI 11 with 8:16 left in Q1 after a Miami timeout (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8297,10 +8297,10 @@
     "awayScore": 0,
     "homeScore": 0,
     "period": "Q1",
-    "clock": "13:50",
-    "progress": 0.02,
-    "report": "Scoreless in Q1 at MetLife Stadium — Denver ball, 2nd & 3 at the DEN 48 with 13:50 left in Q1; Coleman ran for 7 yards (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:09:23-06:00"
+    "clock": "10:08",
+    "progress": 0.08,
+    "report": "Scoreless in Q1 at MetLife Stadium — Denver ball, 1st & 10 at the DEN 12 with 10:08 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8322,13 +8322,13 @@
    "id": "nfl-2026-1213-hou-was",
    "league": "NFL",
    "live": {
-    "awayScore": 0,
+    "awayScore": 7,
     "homeScore": 0,
     "period": "Q1",
-    "clock": "10:13",
-    "progress": 0.08,
-    "report": "Scoreless in Q1 at Northwest Stadium — Houston ball, 1st & 10 at the WSH 11 with 10:13 left in Q1; Stroud to Collins for 11 yards (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:09:23-06:00"
+    "clock": "6:19",
+    "progress": 0.14,
+    "report": "Houston lead Washington 7-0 in Q1 at Northwest Stadium — Washington ball, 2nd & 5 at the HOU 44 with 6:19 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8353,10 +8353,10 @@
     "awayScore": 0,
     "homeScore": 0,
     "period": "Q1",
-    "clock": "12:10",
-    "progress": 0.05,
-    "report": "Scoreless in Q1 at Lincoln Financial Field — Indianapolis ball, 2nd & 10 at the IND 31 with 12:10 left in Q1; Richardson incomplete to Gould (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:09:23-06:00"
+    "clock": "9:13",
+    "progress": 0.1,
+    "report": "Scoreless in Q1 at Lincoln Financial Field — Indianapolis ball, 1st & 10 at the IND 42 with 9:13 left in Q1 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 2.4,
@@ -8379,12 +8379,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 0,
-    "homeScore": 0,
+    "homeScore": 7,
     "period": "Q1",
-    "clock": "12:07",
-    "progress": 0.05,
-    "report": "Scoreless in Q1 at Bank of America Stadium — Carolina ball, 1st & 10 at the 50 with 12:07 left in Q1; Young to Coker for 16 yards (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:09:23-06:00"
+    "clock": "8:54",
+    "progress": 0.1,
+    "report": "Carolina lead New Orleans 7-0 in Q1 at Bank of America Stadium — Carolina ball, 2nd & Goal at the NO 2 with 8:54 left in Q1; Hubbard right guard for no gain (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8409,10 +8409,10 @@
     "awayScore": 0,
     "homeScore": 0,
     "period": "Q1",
-    "clock": "13:14",
-    "progress": 0.03,
-    "report": "Scoreless in Q1 at M&T Bank Stadium — Tampa Bay ball, 1st & 10 at the TB 20 with 13:14 left in Q1 after Baltimore's punt (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:09:23-06:00"
+    "clock": "10:45",
+    "progress": 0.07,
+    "report": "Scoreless in Q1 at M&T Bank Stadium — Baltimore ball, 2nd & 9 at the BAL 41 with 10:45 left in Q1; Henry left guard for 1 yard (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8437,10 +8437,10 @@
     "awayScore": 0,
     "homeScore": 0,
     "period": "Q1",
-    "clock": "13:31",
-    "progress": 0.02,
-    "report": "Scoreless in Q1 at Ford Field — Detroit ball, 1st & 10 at the DET 46 with 13:31 left in Q1; Goff to St. Brown for 16 yards (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:09:23-06:00"
+    "clock": "10:59",
+    "progress": 0.07,
+    "report": "Scoreless in Q1 at Ford Field — Tennessee ball, 2nd & 7 at the TEN 24 with 10:59 left in Q1; Pollard up the middle for 3 yards (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -8463,12 +8463,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 0,
-    "homeScore": 0,
+    "homeScore": 3,
     "period": "Q1",
-    "clock": "11:34",
-    "progress": 0.06,
-    "report": "Scoreless in Q1 at Paycor Stadium — 3rd & 10 at the KC 43 with 11:34 left in Q1; false start on Cincinnati's Orlando Brown Jr. (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:09:23-06:00"
+    "clock": "6:27",
+    "progress": 0.14,
+    "report": "Cincinnati lead Kansas City 3-0 in Q1 at Paycor Stadium — Kansas City ball, 4th & 8 at the CIN 23 with 6:27 left in Q1; Mahomes incomplete deep middle to Worthy (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8493,10 +8493,10 @@
     "awayScore": 0,
     "homeScore": 0,
     "period": "Set 1",
-    "clock": "1-1",
-    "progress": 0.02,
-    "report": "Set 1 underway at Memorial Coliseum (KY) — Wisconsin and Kentucky level 1-1 on points, sets 0-0 in the Lexington regional final (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T12:06:16-06:00"
+    "clock": "15-9",
+    "progress": 0.14,
+    "report": "Set 1 underway at Memorial Coliseum (KY) — Wisconsin leads Kentucky 15-9 on points, sets 0-0 in the Lexington regional final (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T12:19:05-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -15481,6 +15481,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T12:09:23-06:00",
+ "updated": "2026-12-13T12:19:05-06:00",
  "version": 8
 }
