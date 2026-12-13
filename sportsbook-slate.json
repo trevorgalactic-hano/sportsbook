@@ -8178,26 +8178,22 @@
     "reason": "The model makes Arsenal a 54.9% favorite at the Emirates (scoreAI, Matchweek 15).",
     "side": "home"
    },
-   "final": null,
+   "final": {
+    "awayScore": 1,
+    "homeScore": 4,
+    "winner": "home"
+   },
    "home": "Arsenal",
    "id": "soccer-2026-1213-bou-ars",
    "league": "SOCCER",
-   "live": {
-    "awayScore": 1,
-    "clock": "90'+1'",
-    "homeScore": 4,
-    "period": "2H",
-    "progress": 0.99,
-    "report": "Arsenal closing in at Emirates Stadium — AFC Bournemouth 1-4 Arsenal at 90'+1': Lewis-Skelly on for Guimarães 90' as Arsenal see out stoppage time (ESPN live read this run; Sportradar + The Times agree 4-1). Havertz penalty 9', Hill header 32', Ødegaard penalty 52', Guimarães 56', Ødegaard 75'. Scores provisional.",
-    "updated": "2026-12-13T09:48:29-06:00"
-   },
+   "live": null,
    "mult": {
     "away": 4.2,
     "draw": 3.5,
     "home": 1.7
    },
    "startsAt": "2026-12-13T08:00:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "away": "Aston Villa",
@@ -15397,6 +15393,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T09:48:29-06:00",
+ "updated": "2026-12-13T09:58:07-06:00",
  "version": 8
 }
