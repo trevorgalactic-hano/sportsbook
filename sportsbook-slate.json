@@ -8235,12 +8235,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 6,
-    "clock": "12:10",
-    "homeScore": 24,
+    "clock": "2:00",
+    "homeScore": 27,
     "period": "Q4",
-    "progress": 0.8,
-    "report": "Cleveland lead Atlanta 24-6 in Q4 at Huntington Bank Field (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "progress": 0.97,
+    "report": "Cleveland lead Atlanta 27-6 in Q4 at Huntington Bank Field (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 2.2,
@@ -8263,12 +8263,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 26,
-    "clock": "4:19",
+    "clock": "7:40",
     "homeScore": 20,
-    "period": "Q3",
-    "progress": 0.68,
-    "report": "Chicago lead Miami 26-20 in Q3 at Hard Rock Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "period": "Q4",
+    "progress": 0.87,
+    "report": "Chicago lead Miami 26-20 in Q4 at Hard Rock Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8290,13 +8290,13 @@
    "id": "nfl-2026-1213-den-nyj",
    "league": "NFL",
    "live": {
-    "awayScore": 10,
-    "clock": "2:48",
+    "awayScore": 13,
+    "clock": "9:14",
     "homeScore": 15,
-    "period": "Q3",
-    "progress": 0.7,
-    "report": "New York Jets lead Denver 15-10 in Q3 at MetLife Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "period": "Q4",
+    "progress": 0.85,
+    "report": "New York Jets lead Denver 15-13 in Q4 at MetLife Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8319,12 +8319,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 19,
-    "clock": "9:38",
-    "homeScore": 13,
+    "clock": "2:00",
+    "homeScore": 19,
     "period": "Q4",
-    "progress": 0.84,
-    "report": "Houston lead Washington 19-13 in Q4 at Northwest Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "progress": 0.97,
+    "report": "Houston and Washington tied 19-19 in Q4 at Northwest Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8347,12 +8347,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 27,
-    "clock": "9:17",
+    "clock": "0:46",
     "homeScore": 0,
     "period": "Q4",
-    "progress": 0.85,
+    "progress": 0.99,
     "report": "Indianapolis lead Philadelphia 27-0 in Q4 at Lincoln Financial Field (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 2.4,
@@ -8374,13 +8374,13 @@
    "id": "nfl-2026-1213-no-car",
    "league": "NFL",
    "live": {
-    "awayScore": 28,
-    "clock": "2:25",
+    "awayScore": 35,
+    "clock": "8:56",
     "homeScore": 42,
-    "period": "Q3",
-    "progress": 0.71,
-    "report": "Carolina lead New Orleans 42-28 in Q3 at Bank of America Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "period": "Q4",
+    "progress": 0.85,
+    "report": "Carolina lead New Orleans 42-35 in Q4 at Bank of America Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8403,12 +8403,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 21,
-    "clock": "15:00",
-    "homeScore": 16,
+    "clock": "9:26",
+    "homeScore": 30,
     "period": "Q4",
-    "progress": 0.75,
-    "report": "Tampa Bay lead Baltimore 21-16 in Q4 at M&T Bank Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "progress": 0.84,
+    "report": "Baltimore lead Tampa Bay 30-21 in Q4 at M&T Bank Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8430,13 +8430,13 @@
    "id": "nfl-2026-1213-ten-det",
    "league": "NFL",
    "live": {
-    "awayScore": 10,
-    "clock": "1:00",
+    "awayScore": 17,
+    "clock": "6:27",
     "homeScore": 31,
-    "period": "Q3",
-    "progress": 0.73,
-    "report": "Detroit lead Tennessee 31-10 in Q3 at Ford Field (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "period": "Q4",
+    "progress": 0.89,
+    "report": "Detroit lead Tennessee 31-17 in Q4 at Ford Field (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -8459,12 +8459,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 20,
-    "clock": "14:19",
-    "homeScore": 20,
+    "clock": "6:09",
+    "homeScore": 23,
     "period": "Q4",
-    "progress": 0.76,
-    "report": "Kansas City and Cincinnati tied 20-20 in Q4 at Paycor Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "progress": 0.9,
+    "report": "Cincinnati lead Kansas City 23-20 in Q4 at Paycor Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8590,13 +8590,13 @@
    "id": "ncaam-2026-1213-usc-ttx",
    "league": "NCAAM",
    "live": {
-    "awayScore": 38,
-    "clock": "15:24",
-    "homeScore": 42,
+    "awayScore": 54,
+    "clock": "6:26",
+    "homeScore": 52,
     "period": "H2",
-    "progress": 0.62,
-    "report": "Texas Tech lead USC 42-38, 2nd half 15:24 at Ariat Arena (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "progress": 0.84,
+    "report": "USC lead Texas Tech 54-52, 2nd half 6:26 at Ariat Arena (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 2.2,
@@ -8619,13 +8619,13 @@
    "id": "soccer-2026-1213-mun-cry",
    "league": "SOCCER",
    "live": {
-    "awayScore": 0,
-    "clock": "66'",
+    "awayScore": 1,
+    "clock": "90'",
     "homeScore": 2,
     "period": "2H",
-    "progress": 0.73,
-    "report": "Crystal Palace lead Manchester United 2-0, 2H 66' — Jean-Philippe Mateta scored at 35' and 59' at Selhurst Park (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "progress": 0.99,
+    "report": "Crystal Palace lead Manchester United 2-1, 2H 90' — Jean-Philippe Mateta scored at 35' and 59', Bryan Mbeumo at 81' at Selhurst Park (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 2.9,
@@ -8648,13 +8648,13 @@
    "id": "nba-2026-1213-bos-bkn",
    "league": "NBA",
    "live": {
-    "awayScore": 11,
-    "clock": "5:59",
-    "homeScore": 13,
-    "period": "Q1",
-    "progress": 0.13,
-    "report": "Brooklyn lead Boston 13-11 in Q1 at Barclays Center (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:22:49-06:00"
+    "awayScore": 28,
+    "clock": "9:05",
+    "homeScore": 31,
+    "period": "Q2",
+    "progress": 0.31,
+    "report": "Brooklyn lead Boston 31-28 in Q2 at Barclays Center (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8675,7 +8675,15 @@
    "home": "Oklahoma City Thunder",
    "id": "nba-2026-1213-tor-okc",
    "league": "NBA",
-   "live": null,
+   "live": {
+    "awayScore": 14,
+    "clock": "9:14",
+    "homeScore": 7,
+    "period": "Q1",
+    "progress": 0.06,
+    "report": "Toronto lead Oklahoma City 14-7 in Q1 at Paycom Center (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
+   },
    "mult": {
     "away": 2.2,
     "home": 1.7
@@ -8695,7 +8703,15 @@
    "home": "Houston Cougars",
    "id": "ncaam-2026-1213-lsu-hou",
    "league": "NCAAM",
-   "live": null,
+   "live": {
+    "awayScore": 6,
+    "clock": "14:53",
+    "homeScore": 8,
+    "period": "H1",
+    "progress": 0.13,
+    "report": "Houston lead LSU 8-6, 1st half 14:53 at Toyota Center (Houston) (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
+   },
    "mult": {
     "away": 2.4,
     "home": 1.6
@@ -8715,7 +8731,15 @@
    "home": "Nebraska Cornhuskers",
    "id": "ncaavb-2026-1213-psu-neb",
    "league": "NCAAVB",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "clock": "10-8",
+    "homeScore": 0,
+    "period": "Set 1",
+    "progress": 0.1,
+    "report": "Penn State and Nebraska are underway in Set 1 at Bob Devaney Center — Penn State lead on points 10-8 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T14:47:12-06:00"
+   },
    "mult": {
     "away": 2.6,
     "home": 1.5
@@ -15497,6 +15521,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T14:22:49-06:00",
+ "updated": "2026-12-13T14:47:12-06:00",
  "version": 8
 }
