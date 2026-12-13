@@ -7995,25 +7995,20 @@
     "reason": "No. 1 seed Louisville hosts at Freedom Hall and survived Tennessee in five sets in the semifinal; SMU needed five to beat Arizona State.",
     "side": "home"
    },
-   "final": null,
+   "final": {
+    "awayScore": 2,
+    "homeScore": 3,
+    "winner": "home"
+   },
    "home": "Louisville Cardinals",
    "id": "ncaavb-2026-1212-smu-lou",
    "league": "NCAAVB",
-   "live": {
-    "awayScore": 2,
-    "clock": "15-10",
-    "homeScore": 3,
-    "period": "Set 5",
-    "progress": 1.0,
-    "report": "Louisville takes Set 5 15-10 and the match 3-2 at Freedom Hall — SMU won Sets 1 and 3 (27-25, 25-18), Louisville Sets 2, 4 and 5 (25-11, 25-19, 15-10) (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:39:56-06:00"
-   },
    "mult": {
     "away": 2.3,
     "home": 1.65
    },
    "startsAt": "2026-12-12T20:00:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "away": "Denver Nuggets",
@@ -8028,13 +8023,13 @@
    "id": "nba-2026-1212-den-uta",
    "league": "NBA",
    "live": {
-    "awayScore": 115,
-    "clock": "8:24",
-    "homeScore": 101,
+    "awayScore": 123,
+    "clock": "5:49",
+    "homeScore": 103,
     "period": "Q4",
-    "progress": 0.83,
-    "report": "Denver leads Utah 115-101, Q4 8:24 — the Nuggets in front in Salt Lake City in the fourth quarter (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:39:56-06:00"
+    "progress": 0.88,
+    "report": "Denver leads Utah 123-103, Q4 5:49 — the Nuggets up 20 in Salt Lake City in the fourth quarter (Sportradar live, read this run). Scores provisional.",
+    "updated": "2026-12-12T22:47:46-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8056,13 +8051,13 @@
    "id": "nba-2026-1212-atl-por",
    "league": "NBA",
    "live": {
-    "awayScore": 79,
-    "clock": "7:09",
-    "homeScore": 66,
+    "awayScore": 88,
+    "clock": "3:55",
+    "homeScore": 79,
     "period": "Q3",
-    "progress": 0.6,
-    "report": "Atlanta leads Portland 79-66, Q3 7:09 — the Hawks up 13 in the third quarter on the road (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:39:56-06:00"
+    "progress": 0.67,
+    "report": "Atlanta leads Portland 88-79, Q3 3:55 — the Hawks up nine in the third quarter on the road (Sportradar live, read this run). Scores provisional.",
+    "updated": "2026-12-12T22:47:46-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8085,12 +8080,12 @@
    "league": "NCAAM",
    "live": {
     "awayScore": 50,
-    "clock": "12:05",
-    "homeScore": 45,
+    "clock": "10:14",
+    "homeScore": 47,
     "period": "H2",
-    "progress": 0.7,
-    "report": "Gonzaga leads Creighton 50-45, H2 12:05 — the Bulldogs up five in the second half in Omaha (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:39:56-06:00"
+    "progress": 0.74,
+    "report": "Gonzaga leads Creighton 50-47, H2 10:14 — the Bulldogs up three in the second half in Omaha (Sportradar live, read this run). Scores provisional.",
+    "updated": "2026-12-12T22:47:46-06:00"
    },
    "mult": {
     "away": 1.65,
@@ -15316,6 +15311,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T22:39:56-06:00",
+ "updated": "2026-12-12T22:47:46-06:00",
  "version": 8
 }
