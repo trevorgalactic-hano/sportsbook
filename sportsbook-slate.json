@@ -8210,12 +8210,12 @@
    "league": "SOCCER",
    "live": {
     "awayScore": 2,
-    "clock": "45'+6'",
+    "clock": "46'",
     "homeScore": 0,
-    "period": "HT",
-    "progress": 0.5,
-    "report": "Aston Villa lead Coventry City 2-0 at halftime at Coventry Building Society Arena — Nicolas Jackson opened the scoring at 13', Johan Manzambi doubled the lead at 18', HT 45'+6' (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T11:28:46-06:00"
+    "period": "2H",
+    "progress": 0.51,
+    "report": "Aston Villa lead Coventry City 2-0 in the second half at Coventry Building Society Arena — Nicolas Jackson opened the scoring at 13', Johan Manzambi doubled the lead at 18', second half underway 46' (ESPN live read this run; 2-0 corroborated by Sportradar and Sky Sports reads this run). Scores provisional.",
+    "updated": "2026-12-13T11:38:15-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -15401,6 +15401,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T11:28:46-06:00",
+ "updated": "2026-12-13T11:38:15-06:00",
  "version": 8
 }
