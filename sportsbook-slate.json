@@ -7728,25 +7728,21 @@
         "reason": "No. 3 Texas gets a semi-home Houston crowd at the Hoopfest and the deeper frontcourt in this ranked-vs-ranked showcase.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 80,
+        "homeScore": 85,
+        "winner": "home"
+      },
       "home": "Texas Longhorns",
       "id": "ncaam-2026-1212-mia-tex",
       "league": "NCAAM",
-      "live": {
-        "awayScore": 76,
-        "clock": "0:42",
-        "homeScore": 82,
-        "period": "OT",
-        "progress": 0.99,
-        "report": "Texas leads Miami 82-76 in overtime, OT 0:42 — the Longhorns in front late in OT at the Houston Hoopfest after a 71-71 regulation tie (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:18:18-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.3,
         "home": 1.65
       },
       "startsAt": "2026-12-12T16:30:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Charlotte FC",
@@ -7763,12 +7759,12 @@
       "league": "SOCCER",
       "live": {
         "awayScore": 0,
-        "clock": "75'",
+        "clock": "86'",
         "homeScore": 2,
         "period": "2H",
-        "progress": 0.83,
-        "report": "New England leads Charlotte FC 2-0, 2H 75' — Alhassan Yusuf (13') and Peyton Miller (35') goals stand in the Eastern Conference Final at Gillette Stadium (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:18:18-06:00"
+        "progress": 0.96,
+        "report": "New England leads Charlotte FC 2-0, 2H 86' — Alhassan Yusuf (13') and Peyton Miller (35') goals stand in the Eastern Conference Final at Gillette Stadium (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:31:00-06:00"
       },
       "mult": {
         "away": 3.2,
@@ -7786,25 +7782,21 @@
         "reason": "No. 1 seed Pittsburgh hosts the regional final at the Petersen Events Center and swept Kansas in the semifinal; Florida swept BYU to get here.",
         "side": "home"
       },
-      "final": null,
+      "final": {
+        "awayScore": 0,
+        "homeScore": 3,
+        "winner": "home"
+      },
       "home": "Pittsburgh Panthers",
       "id": "ncaavb-2026-1212-fla-pitt",
       "league": "NCAAVB",
-      "live": {
-        "awayScore": 0,
-        "clock": "17-22",
-        "homeScore": 2,
-        "period": "Set 3",
-        "progress": 0.78,
-        "report": "Pittsburgh leads Florida 2-0 in sets (28-26, 25-22) and 22-17 in Set 3 — Pitt closing in on the regional final at the Petersen Events Center (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:18:18-06:00"
-      },
+      "live": null,
       "mult": {
         "away": 2.3,
         "home": 1.65
       },
       "startsAt": "2026-12-12T17:30:00-06:00",
-      "status": "open"
+      "status": "final"
     },
     {
       "away": "Charlotte Hornets",
@@ -7819,13 +7811,13 @@
       "id": "nba-2026-1212-cha-was",
       "league": "NBA",
       "live": {
-        "awayScore": 43,
-        "clock": "0:00",
+        "awayScore": 48,
+        "clock": "9:47",
         "homeScore": 58,
-        "period": "Q2",
-        "progress": 0.5,
-        "report": "Washington leads Charlotte 58-43 at halftime — the Wizards in control at the break at Capital One Arena (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:18:18-06:00"
+        "period": "Q3",
+        "progress": 0.55,
+        "report": "Washington leads Charlotte 58-48, Q3 9:47 — the Wizards still in front in the third quarter at Capital One Arena (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:31:00-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7847,13 +7839,13 @@
       "id": "ncaam-2026-1212-neb-miz",
       "league": "NCAAM",
       "live": {
-        "awayScore": 33,
-        "clock": "17:44",
-        "homeScore": 39,
+        "awayScore": 39,
+        "clock": "13:04",
+        "homeScore": 53,
         "period": "H2",
-        "progress": 0.56,
-        "report": "Missouri leads Nebraska 39-33, 2nd half 17:44 — the Tigers still in front early in the second half of the Bad Boy Mowers Series game in Kansas City (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:18:18-06:00"
+        "progress": 0.67,
+        "report": "Missouri leads Nebraska 53-39, 2nd half 13:04 — the Tigers pulling away in the second half of the Bad Boy Mowers Series game in Kansas City (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:31:00-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -7875,13 +7867,13 @@
       "id": "nba-2026-1212-orl-phi",
       "league": "NBA",
       "live": {
-        "awayScore": 42,
-        "clock": "8:14",
-        "homeScore": 31,
+        "awayScore": 50,
+        "clock": "5:01",
+        "homeScore": 41,
         "period": "Q2",
-        "progress": 0.32,
-        "report": "Orlando leads Philadelphia 42-31, Q2 8:14 — the Magic's fast start continues on the road (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:18:18-06:00"
+        "progress": 0.4,
+        "report": "Orlando leads Philadelphia 50-41, Q2 5:01 — the Magic in front on the road in the second quarter (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:31:00-06:00"
       },
       "mult": {
         "away": 2.5,
@@ -7903,13 +7895,13 @@
       "id": "nba-2026-1212-gsw-cle",
       "league": "NBA",
       "live": {
-        "awayScore": 2,
-        "clock": "9:06",
-        "homeScore": 9,
+        "awayScore": 15,
+        "clock": "4:16",
+        "homeScore": 17,
         "period": "Q1",
-        "progress": 0.06,
-        "report": "Cleveland leads Golden State 9-2, Q1 9:06 — the Cavaliers out to the early start at Rocket Arena (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:18:18-06:00"
+        "progress": 0.16,
+        "report": "Cleveland leads Golden State 17-15, Q1 4:16 — a tight first quarter at Rocket Arena (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:31:00-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -7931,13 +7923,13 @@
       "id": "ncaam-2026-1212-kan-uconn",
       "league": "NCAAM",
       "live": {
-        "awayScore": 9,
-        "clock": "15:39",
-        "homeScore": 5,
+        "awayScore": 14,
+        "clock": "11:59",
+        "homeScore": 9,
         "period": "H1",
-        "progress": 0.11,
-        "report": "Kansas leads UConn 9-5, 1st half 15:39 — the Jayhawks out to the early start in the Saturday night showcase (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:18:18-06:00"
+        "progress": 0.2,
+        "report": "Kansas leads UConn 14-9, 1st half 11:59 — the Jayhawks in front early in the Saturday night showcase (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:31:00-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -15305,6 +15297,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T19:18:18-06:00",
+  "updated": "2026-12-12T19:31:00-06:00",
   "version": 8
 }
