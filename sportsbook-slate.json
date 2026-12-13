@@ -7951,13 +7951,13 @@
    "id": "nba-2026-1212-min-phx",
    "league": "NBA",
    "live": {
-    "awayScore": 123,
-    "homeScore": 101,
+    "awayScore": 129,
+    "homeScore": 108,
     "period": "Q4",
-    "clock": "5:19",
-    "progress": 0.89,
-    "report": "Minnesota leads Phoenix 123-101, Q4 5:19 — the Timberwolves well in front on the road late in the fourth quarter (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:18:58-06:00"
+    "clock": "2:59",
+    "progress": 0.94,
+    "report": "Minnesota leads Phoenix 129-108, Q4 2:59 — the Timberwolves well in front on the road late in the fourth quarter (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T22:28:37-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8008,10 +8008,10 @@
     "awayScore": 2,
     "homeScore": 2,
     "period": "Set 5",
-    "clock": "0-0",
-    "progress": 0.88,
-    "report": "SMU and Louisville tied 2-2 in sets (SMU 27-25, Louisville 25-11, SMU 25-18, Louisville 25-19), Set 5 underway — the regional final goes to a deciding set at Freedom Hall (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:18:58-06:00"
+    "clock": "8-5",
+    "progress": 0.93,
+    "report": "SMU and Louisville tied 2-2 in sets (SMU 27-25, Louisville 25-11, SMU 25-18, Louisville 25-19), Set 5: SMU leads 8-5 in the deciding set at Freedom Hall (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T22:28:37-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8033,13 +8033,13 @@
    "id": "nba-2026-1212-den-uta",
    "league": "NBA",
    "live": {
-    "awayScore": 96,
-    "homeScore": 89,
+    "awayScore": 106,
+    "homeScore": 91,
     "period": "Q3",
-    "clock": "3:25",
-    "progress": 0.68,
-    "report": "Denver leads Utah 96-89, Q3 3:25 — the Nuggets in front in the third quarter in Salt Lake City (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:18:58-06:00"
+    "clock": "8.8",
+    "progress": 0.75,
+    "report": "Denver leads Utah 106-91, Q3 with 8.8 seconds left in the third — the Nuggets in front in Salt Lake City (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T22:28:37-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8067,7 +8067,7 @@
     "clock": "0:00",
     "progress": 0.5,
     "report": "Atlanta leads Portland 62-61 at halftime — the Hawks up one at the break on the road (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:18:58-06:00"
+    "updated": "2026-12-12T22:28:37-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8089,13 +8089,13 @@
    "id": "ncaam-2026-1212-gonz-crei",
    "league": "NCAAM",
    "live": {
-    "awayScore": 34,
-    "homeScore": 34,
+    "awayScore": 41,
+    "homeScore": 40,
     "period": "H2",
-    "clock": "18:55",
-    "progress": 0.53,
-    "report": "Gonzaga and Creighton tied 34-34, H2 18:55 — all square early in the second half in Omaha (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:18:58-06:00"
+    "clock": "15:35",
+    "progress": 0.61,
+    "report": "Gonzaga leads Creighton 41-40, H2 15:35 — the Bulldogs up one early in the second half in Omaha (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T22:28:37-06:00"
    },
    "mult": {
     "away": 1.65,
@@ -15321,6 +15321,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T22:18:58-06:00",
+ "updated": "2026-12-12T22:28:37-06:00",
  "version": 8
 }
