@@ -7807,13 +7807,13 @@
    "id": "nba-2026-1212-cha-was",
    "league": "NBA",
    "live": {
-    "awayScore": 70,
-    "clock": "1:27",
-    "homeScore": 72,
-    "period": "Q3",
-    "progress": 0.72,
-    "report": "Washington leads Charlotte 72-70, Q3 1:27 — the Wizards edge back in front late in the third quarter at Capital One Arena (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T19:47:00-06:00"
+    "awayScore": 74,
+    "clock": "8:30",
+    "homeScore": 82,
+    "period": "Q4",
+    "progress": 0.82,
+    "report": "Washington leads Charlotte 82-74, Q4 8:30 — the Wizards hold an eight-point lead in the fourth quarter at Capital One Arena (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:01:00-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -7835,13 +7835,13 @@
    "id": "ncaam-2026-1212-neb-miz",
    "league": "NCAAM",
    "live": {
-    "awayScore": 56,
-    "clock": "5:55",
-    "homeScore": 61,
+    "awayScore": 66,
+    "clock": "1:28",
+    "homeScore": 69,
     "period": "H2",
-    "progress": 0.85,
-    "report": "Missouri leads Nebraska 61-56, 2nd half 5:55 — the Tigers holding on late in the Bad Boy Mowers Series game in Kansas City (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T19:47:00-06:00"
+    "progress": 0.96,
+    "report": "Missouri leads Nebraska 69-66, 2nd half 1:28 — the Tigers cling to a three-point lead in the final minutes in Kansas City (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:01:00-06:00"
    },
    "mult": {
     "away": 1.7,
@@ -7863,13 +7863,13 @@
    "id": "nba-2026-1212-orl-phi",
    "league": "NBA",
    "live": {
-    "awayScore": 68,
-    "clock": "0:00",
+    "awayScore": 70,
+    "clock": "10:55",
     "homeScore": 52,
-    "period": "Q2",
-    "progress": 0.5,
-    "report": "Orlando leads Philadelphia 68-52 at halftime — the Magic up 16 at the break on the road (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T19:47:00-06:00"
+    "period": "Q3",
+    "progress": 0.52,
+    "report": "Orlando leads Philadelphia 70-52, Q3 10:55 — the Magic carry an 18-point lead early in the third quarter on the road (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:01:00-06:00"
    },
    "mult": {
     "away": 2.5,
@@ -7891,13 +7891,13 @@
    "id": "nba-2026-1212-gsw-cle",
    "league": "NBA",
    "live": {
-    "awayScore": 23,
-    "clock": "11:09",
-    "homeScore": 34,
+    "awayScore": 34,
+    "clock": "7:08",
+    "homeScore": 41,
     "period": "Q2",
-    "progress": 0.27,
-    "report": "Cleveland leads Golden State 34-23, Q2 11:09 — the Cavaliers stretch the lead early in the second quarter at Rocket Arena (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T19:47:00-06:00"
+    "progress": 0.35,
+    "report": "Cleveland leads Golden State 41-34, Q2 7:08 — the Cavaliers stay in front at Rocket Arena (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:01:00-06:00"
    },
    "mult": {
     "away": 1.7,
@@ -7919,13 +7919,13 @@
    "id": "ncaam-2026-1212-kan-uconn",
    "league": "NCAAM",
    "live": {
-    "awayScore": 16,
-    "clock": "7:10",
-    "homeScore": 21,
+    "awayScore": 22,
+    "clock": "3:11",
+    "homeScore": 33,
     "period": "H1",
-    "progress": 0.32,
-    "report": "UConn leads Kansas 21-16, 1st half 7:10 — the Huskies edge ahead in the Saturday night showcase (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T19:47:00-06:00"
+    "progress": 0.42,
+    "report": "UConn leads Kansas 33-22, 1st half 3:11 — the Huskies stretch the lead late in the first half (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:01:00-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -7947,13 +7947,13 @@
    "id": "nba-2026-1212-nyk-mia",
    "league": "NBA",
    "live": {
-    "awayScore": 7,
-    "clock": "8:22",
-    "homeScore": 6,
+    "awayScore": 12,
+    "clock": "4:12",
+    "homeScore": 17,
     "period": "Q1",
-    "progress": 0.08,
-    "report": "New York leads Miami 7-6, Q1 8:22 — a low-scoring start in Miami (ESPN live, read this run). Scores provisional.",
-    "updated": "2026-12-12T19:47:00-06:00"
+    "progress": 0.16,
+    "report": "Miami leads New York 17-12, Q1 4:12 — the Heat edge in front after a low-scoring start in Miami (ESPN live, read this run). Scores provisional.",
+    "updated": "2026-12-12T20:01:00-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -15301,6 +15301,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T19:47:00-06:00",
+ "updated": "2026-12-12T20:01:00-06:00",
  "version": 8
 }
