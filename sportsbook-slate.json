@@ -8047,13 +8047,13 @@
    "id": "nba-2026-1212-atl-por",
    "league": "NBA",
    "live": {
-    "awayScore": 104,
-    "clock": "8:12",
-    "homeScore": 90,
+    "awayScore": 115,
+    "clock": "2:41",
+    "homeScore": 108,
     "period": "Q4",
-    "progress": 0.83,
-    "report": "Atlanta leads Portland 104-90, Q4 8:12 — the Hawks up 14 in the fourth quarter on the road (Sportradar live, read this run). Scores provisional.",
-    "updated": "2026-12-12T23:07:21-06:00"
+    "progress": 0.94,
+    "report": "Atlanta leads Portland 115-108, Q4 2:41 — the Hawks up seven in the fourth quarter on the road (Sportradar live, read this run). Scores provisional.",
+    "updated": "2026-12-12T23:17:51-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8075,13 +8075,13 @@
    "id": "ncaam-2026-1212-gonz-crei",
    "league": "NCAAM",
    "live": {
-    "awayScore": 54,
-    "clock": "4:19",
-    "homeScore": 60,
+    "awayScore": 60,
+    "clock": "1:11",
+    "homeScore": 64,
     "period": "H2",
-    "progress": 0.89,
-    "report": "Creighton leads Gonzaga 60-54, H2 4:19 — the Bluejays up six in the second half in Omaha (Sportradar live, read this run). Scores provisional.",
-    "updated": "2026-12-12T23:07:21-06:00"
+    "progress": 0.97,
+    "report": "Creighton leads Gonzaga 64-60, H2 1:11 — the Bluejays up four in the second half in Omaha (Sportradar live, read this run). Scores provisional.",
+    "updated": "2026-12-12T23:17:51-06:00"
    },
    "mult": {
     "away": 1.65,
@@ -15307,6 +15307,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T23:07:21-06:00",
+ "updated": "2026-12-12T23:17:51-06:00",
  "version": 8
 }
