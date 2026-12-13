@@ -8184,12 +8184,12 @@
    "league": "SOCCER",
    "live": {
     "awayScore": 1,
-    "clock": "70'",
-    "homeScore": 3,
+    "clock": "80'",
+    "homeScore": 4,
     "period": "2H",
-    "progress": 0.78,
-    "report": "Arsenal in control at Emirates Stadium — AFC Bournemouth 1-3 Arsenal at 70': Ødegaard penalty 52' restores the lead, Guimarães 56' doubles it (ESPN live read this run). Havertz penalty 9', Hill header 32'. Scores provisional.",
-    "updated": "2026-12-13T09:28:14-06:00"
+    "progress": 0.89,
+    "report": "Arsenal pulling away at Emirates Stadium — AFC Bournemouth 1-4 Arsenal at 80': Ødegaard's second goal 75' extends the lead (ESPN live read this run; Sportradar + The Times agree 4-1). Havertz penalty 9', Hill header 32', Ødegaard penalty 52', Guimarães 56'. Scores provisional.",
+    "updated": "2026-12-13T09:38:21-06:00"
    },
    "mult": {
     "away": 4.2,
@@ -15397,6 +15397,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T09:28:14-06:00",
+ "updated": "2026-12-13T09:38:21-06:00",
  "version": 8
 }
