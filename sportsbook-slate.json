@@ -7733,13 +7733,13 @@
       "id": "ncaam-2026-1212-mia-tex",
       "league": "NCAAM",
       "live": {
-        "awayScore": 71,
-        "clock": "0:07",
-        "homeScore": 69,
-        "period": "H2",
+        "awayScore": 73,
+        "clock": "4:23",
+        "homeScore": 71,
+        "period": "OT",
         "progress": 0.99,
-        "report": "Miami leads Texas 71-69, H2 0:07 — a one-possession finish at the Houston Hoopfest (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:00:43-06:00"
+        "report": "Miami leads Texas 73-71 in overtime, OT 4:23 — tied 71-71 at the end of regulation, now a one-possession game in OT at the Houston Hoopfest (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:08:42-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7763,12 +7763,12 @@
       "league": "SOCCER",
       "live": {
         "awayScore": 0,
-        "clock": "57'",
+        "clock": "66'",
         "homeScore": 2,
         "period": "2H",
-        "progress": 0.63,
-        "report": "New England leads Charlotte FC 2-0, 2H 57' — Alhassan Yusuf (13') and Peyton Miller (35') goals stand in the Eastern Conference Final at Gillette Stadium (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:00:43-06:00"
+        "progress": 0.73,
+        "report": "New England leads Charlotte FC 2-0, 2H 66' — Alhassan Yusuf (13') and Peyton Miller (35') goals stand in the Eastern Conference Final at Gillette Stadium (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:08:42-06:00"
       },
       "mult": {
         "away": 3.2,
@@ -7792,12 +7792,12 @@
       "league": "NCAAVB",
       "live": {
         "awayScore": 0,
-        "clock": "2-11",
+        "clock": "8-15",
         "homeScore": 2,
         "period": "Set 3",
-        "progress": 0.62,
-        "report": "Pittsburgh leads Florida 2-0 in sets (28-26, 25-22) and 11-2 in Set 3 — Pitt closing in on the regional final at the Petersen Events Center (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:00:43-06:00"
+        "progress": 0.69,
+        "report": "Pittsburgh leads Florida 2-0 in sets (28-26, 25-22) and 15-8 in Set 3 — Pitt closing in on the regional final at the Petersen Events Center (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:08:42-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7819,13 +7819,13 @@
       "id": "nba-2026-1212-cha-was",
       "league": "NBA",
       "live": {
-        "awayScore": 29,
-        "clock": "4:45",
-        "homeScore": 50,
+        "awayScore": 43,
+        "clock": "0:44",
+        "homeScore": 58,
         "period": "Q2",
-        "progress": 0.4,
-        "report": "Washington leads Charlotte 50-29, Q2 4:45 — the Wizards remain in control at Capital One Arena (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:00:43-06:00"
+        "progress": 0.48,
+        "report": "Washington leads Charlotte 58-43, Q2 0:44 — the Wizards in control late in the first half at Capital One Arena (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:08:42-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7853,7 +7853,7 @@
         "period": "H1",
         "progress": 0.5,
         "report": "Missouri leads Nebraska 35-27 at halftime — the Tigers in front at the break in the Bad Boy Mowers Series game in Kansas City (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:00:43-06:00"
+        "updated": "2026-12-12T19:08:42-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -7875,13 +7875,13 @@
       "id": "nba-2026-1212-orl-phi",
       "league": "NBA",
       "live": {
-        "awayScore": 31,
-        "clock": "3:32",
-        "homeScore": 17,
+        "awayScore": 37,
+        "clock": "0:00",
+        "homeScore": 25,
         "period": "Q1",
-        "progress": 0.18,
-        "report": "Orlando leads Philadelphia 31-17, Q1 3:32 — the Magic's fast start continues on the road (ESPN live, read this run). Scores provisional.",
-        "updated": "2026-12-12T19:00:43-06:00"
+        "progress": 0.25,
+        "report": "Orlando leads Philadelphia 37-25 at the end of the 1st quarter — the Magic's fast start continues on the road (ESPN live, read this run). Scores provisional.",
+        "updated": "2026-12-12T19:08:42-06:00"
       },
       "mult": {
         "away": 2.5,
@@ -15289,6 +15289,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T19:00:43-06:00",
+  "updated": "2026-12-12T19:08:42-06:00",
   "version": 8
 }
