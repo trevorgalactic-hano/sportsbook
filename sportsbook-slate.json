@@ -6740,13 +6740,15 @@
     "pick": "Casey Jarvis",
     "reason": "The published 156-man field is headlined by Jarvis (The Golf News Net, Dec. 6), and the simulation models make him the co-favorite at Mont Choisy (PodiumOracle, Dec. 9)."
    },
-   "final": null,
+   "final": {
+    "winner": "Julien Sale"
+   },
    "format": "field",
    "id": "golf-2026-1210-mauritius",
    "league": "GOLF",
    "live": null,
    "startsAt": "2026-12-09T21:00:00-06:00",
-   "status": "open",
+   "status": "final",
    "venue": "Mont Choisy Le Golf · Grand Baie, Mauritius"
   },
   {
@@ -15299,6 +15301,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T23:30:32-06:00",
+ "updated": "2026-12-13T07:09:25-06:00",
  "version": 8
 }
