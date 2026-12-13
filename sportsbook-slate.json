@@ -8229,25 +8229,21 @@
     "reason": "Cleveland is 6-5 and 4-1 at home — the Browns defend Huntington Bank Field.",
     "side": "home"
    },
-   "final": null,
+   "final": {
+    "awayScore": 13,
+    "homeScore": 27,
+    "winner": "home"
+   },
    "home": "Cleveland Browns",
    "id": "nfl-2026-1213-atl-cle",
    "league": "NFL",
-   "live": {
-    "awayScore": 13,
-    "clock": "0:34",
-    "homeScore": 27,
-    "period": "Q4",
-    "progress": 0.99,
-    "report": "Cleveland lead Atlanta 27-13 in Q4 at Huntington Bank Field (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
-   },
+   "live": null,
    "mult": {
     "away": 2.2,
     "home": 1.7
    },
    "startsAt": "2026-12-13T12:00:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "away": "Chicago Bears",
@@ -8263,12 +8259,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 29,
-    "clock": "2:26",
     "homeScore": 20,
     "period": "Q4",
-    "progress": 0.96,
+    "clock": "1:34",
+    "progress": 0.97,
     "report": "Chicago lead Miami 29-20 in Q4 at Hard Rock Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8290,13 +8286,13 @@
    "id": "nfl-2026-1213-den-nyj",
    "league": "NFL",
    "live": {
-    "awayScore": 13,
-    "clock": "3:50",
+    "awayScore": 21,
     "homeScore": 15,
     "period": "Q4",
-    "progress": 0.94,
-    "report": "New York Jets lead Denver 15-13 in Q4 at MetLife Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "clock": "1:55",
+    "progress": 0.97,
+    "report": "Denver lead New York Jets 21-15 in Q4 at MetLife Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8319,12 +8315,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 19,
-    "clock": "0:00",
     "homeScore": 19,
     "period": "OT",
-    "progress": 1.0,
-    "report": "Houston and Washington tied 19-19 at the end of overtime at Northwest Stadium — no official final posted by published sources at read time (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "clock": "3:17",
+    "progress": 0.95,
+    "report": "Houston and Washington tied 19-19 in overtime at Northwest Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8370,12 +8366,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 35,
-    "clock": "4:15",
-    "homeScore": 45,
+    "homeScore": 52,
     "period": "Q4",
-    "progress": 0.93,
-    "report": "Carolina lead New Orleans 45-35 in Q4 at Bank of America Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "clock": "2:00",
+    "progress": 0.97,
+    "report": "Carolina lead New Orleans 52-35 in Q4 at Bank of America Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 2.3,
@@ -8397,13 +8393,13 @@
    "id": "nfl-2026-1213-tb-bal",
    "league": "NFL",
    "live": {
-    "awayScore": 21,
-    "clock": "4:35",
-    "homeScore": 30,
+    "awayScore": 27,
+    "homeScore": 32,
     "period": "Q4",
-    "progress": 0.92,
-    "report": "Baltimore lead Tampa Bay 30-21 in Q4 at M&T Bank Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "clock": "3:33",
+    "progress": 0.94,
+    "report": "Baltimore lead Tampa Bay 32-27 in Q4 at M&T Bank Stadium (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8420,25 +8416,21 @@
     "reason": "Detroit is 8-3 and 6-1 at home; Tennessee is 1-10 — the record gap plus Ford Field is the edge.",
     "side": "home"
    },
-   "final": null,
+   "final": {
+    "awayScore": 24,
+    "homeScore": 31,
+    "winner": "home"
+   },
    "home": "Detroit Lions",
    "id": "nfl-2026-1213-ten-det",
    "league": "NFL",
-   "live": {
-    "awayScore": 24,
-    "clock": "1:56",
-    "homeScore": 31,
-    "period": "Q4",
-    "progress": 0.97,
-    "report": "Detroit lead Tennessee 31-24 in Q4 at Ford Field (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
-   },
+   "live": null,
    "mult": {
     "away": 2.6,
     "home": 1.5
    },
    "startsAt": "2026-12-13T12:00:00-06:00",
-   "status": "open"
+   "status": "final"
   },
   {
    "away": "Kansas City Chiefs",
@@ -8454,12 +8446,12 @@
    "league": "NFL",
    "live": {
     "awayScore": 20,
-    "clock": "2:00",
     "homeScore": 23,
     "period": "Q4",
-    "progress": 0.97,
+    "clock": "0:11",
+    "progress": 0.99,
     "report": "Cincinnati lead Kansas City 23-20 in Q4 at Paycor Stadium (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8585,13 +8577,13 @@
    "id": "ncaam-2026-1213-usc-ttx",
    "league": "NCAAM",
    "live": {
-    "awayScore": 60,
-    "clock": "3:25",
-    "homeScore": 60,
+    "awayScore": 67,
+    "homeScore": 63,
     "period": "H2",
-    "progress": 0.91,
-    "report": "USC and Texas Tech tied 60-60, 2nd half 3:25 at Ariat Arena (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "clock": "0:14",
+    "progress": 0.99,
+    "report": "USC lead Texas Tech 67-63, 2nd half 0:14 at Ariat Arena (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 2.2,
@@ -8639,13 +8631,13 @@
    "id": "nba-2026-1213-bos-bkn",
    "league": "NBA",
    "live": {
-    "awayScore": 37,
-    "clock": "4:32",
-    "homeScore": 45,
+    "awayScore": 47,
+    "homeScore": 53,
     "period": "Q2",
-    "progress": 0.41,
-    "report": "Brooklyn lead Boston 45-37 in Q2 at Barclays Center (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "clock": "0:26",
+    "progress": 0.49,
+    "report": "Brooklyn lead Boston 53-47 in Q2 at Barclays Center (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 1.6,
@@ -8667,13 +8659,13 @@
    "id": "nba-2026-1213-tor-okc",
    "league": "NBA",
    "live": {
-    "awayScore": 20,
-    "clock": "3:19",
-    "homeScore": 22,
+    "awayScore": 26,
+    "homeScore": 27,
     "period": "Q1",
-    "progress": 0.18,
-    "report": "Oklahoma City lead Toronto 22-20 in Q1 at Paycom Center (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "clock": "0:00",
+    "progress": 0.25,
+    "report": "Oklahoma City lead Toronto 27-26 at the end of Q1 at Paycom Center (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 2.2,
@@ -8695,13 +8687,13 @@
    "id": "ncaam-2026-1213-lsu-hou",
    "league": "NCAAM",
    "live": {
-    "awayScore": 16,
-    "clock": "11:08",
-    "homeScore": 16,
+    "awayScore": 22,
+    "homeScore": 21,
     "period": "H1",
-    "progress": 0.22,
-    "report": "LSU and Houston tied 16-16, 1st half 11:08 at Toyota Center (Houston) (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "clock": "6:55",
+    "progress": 0.33,
+    "report": "LSU lead Houston 22-21, 1st half 6:55 at Toyota Center (Houston) (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 2.4,
@@ -8723,13 +8715,13 @@
    "id": "ncaavb-2026-1213-psu-neb",
    "league": "NCAAVB",
    "live": {
-    "awayScore": 0,
-    "clock": "19-18",
+    "awayScore": 1,
     "homeScore": 0,
     "period": "Set 1",
-    "progress": 0.22,
-    "report": "Penn State and Nebraska are underway in Set 1 at Bob Devaney Center — Penn State lead on points 19-18 (ESPN live read this run). Scores provisional.",
-    "updated": "2026-12-13T14:59:48-06:00"
+    "clock": "25-22",
+    "progress": 0.25,
+    "report": "Penn State won Set 1 25-22 over Nebraska at Bob Devaney Center — Penn State lead the match 1-0 (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:09:05-06:00"
    },
    "mult": {
     "away": 2.6,
@@ -8750,7 +8742,15 @@
    "home": "Las Vegas Raiders",
    "id": "nfl-2026-1213-lac-lv",
    "league": "NFL",
-   "live": null,
+   "live": {
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": "Q1",
+    "clock": "15:00",
+    "progress": 0.0,
+    "report": "Los Angeles Chargers and Las Vegas Raiders are underway in Q1 at Allegiant Stadium — scoreless at kickoff (ESPN live read this run). Scores provisional.",
+    "updated": "2026-12-13T15:09:05-06:00"
+   },
    "mult": {
     "away": 2.4,
     "home": 1.6
@@ -15513,6 +15513,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T14:59:48-06:00",
+ "updated": "2026-12-13T15:09:05-06:00",
  "version": 8
 }
