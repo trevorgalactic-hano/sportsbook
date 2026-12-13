@@ -7709,13 +7709,13 @@
       "id": "nba-2026-1212-mil-mem",
       "league": "NBA",
       "live": {
-        "awayScore": 91,
-        "homeScore": 122,
+        "awayScore": 101,
+        "homeScore": 135,
         "period": "Q4",
-        "clock": "5:21",
-        "progress": 0.89,
-        "report": "Memphis leads Milwaukee 122-91, Q4 5:21 — the Grizzlies remain in control in the fourth quarter, up 31 (ESPN live scoreboard, read this run). Scores provisional.",
-        "updated": "2026-12-12T18:08:31-06:00"
+        "clock": "1:01",
+        "progress": 0.98,
+        "report": "Memphis leads Milwaukee 135-101, Q4 1:01 — the Grizzlies remain in control late, up 34 at FedExForum (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T18:19:07-06:00"
       },
       "mult": {
         "away": 2.6,
@@ -7737,13 +7737,13 @@
       "id": "ncaam-2026-1212-mia-tex",
       "league": "NCAAM",
       "live": {
-        "awayScore": 45,
-        "homeScore": 51,
+        "awayScore": 51,
+        "homeScore": 55,
         "period": "H2",
-        "clock": "14:51",
-        "progress": 0.63,
-        "report": "Texas leads Miami 51-45, H2 14:51 — the Longhorns have flipped the one-point game into a six-point lead early in the second half at the Houston Hoopfest (ESPN live scoreboard, read this run). Scores provisional.",
-        "updated": "2026-12-12T18:08:31-06:00"
+        "clock": "11:59",
+        "progress": 0.7,
+        "report": "Texas leads Miami 55-51, H2 11:59 — the Longhorns hold a four-point lead midway through the second half at the Houston Hoopfest (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T18:19:07-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7767,12 +7767,12 @@
       "league": "SOCCER",
       "live": {
         "awayScore": 0,
-        "homeScore": 1,
+        "homeScore": 2,
         "period": "1H",
-        "clock": "26'",
-        "progress": 0.29,
-        "report": "New England leads Charlotte FC 1-0, 1H 26' — Alhassan Yusuf's 13th-minute goal still separates the sides in the Eastern Conference Final at Gillette Stadium (ESPN live scoreboard, read this run). Scores provisional.",
-        "updated": "2026-12-12T18:08:31-06:00"
+        "clock": "36'",
+        "progress": 0.4,
+        "report": "New England leads Charlotte FC 2-0, 1H 36' — Alhassan Yusuf (13') and Peyton Miller (35') give the Revs a two-goal lead in the Eastern Conference Final at Gillette Stadium (Sportradar live / Goalbot MLS, read this run). Scores provisional.",
+        "updated": "2026-12-12T18:19:07-06:00"
       },
       "mult": {
         "away": 3.2,
@@ -7796,12 +7796,12 @@
       "league": "NCAAVB",
       "live": {
         "awayScore": 0,
-        "homeScore": 0,
+        "homeScore": 1,
         "period": "Set 1",
-        "clock": "23-24",
-        "progress": 0.19,
-        "report": "Florida leads Pittsburgh 24-23 on points in Set 1, sets 0-0 — set point for the Gators late in the opening set of the regional final at the Petersen Events Center (ESPN live scoreboard, read this run). Scores provisional.",
-        "updated": "2026-12-12T18:08:31-06:00"
+        "clock": "26-28",
+        "progress": 0.22,
+        "report": "Pittsburgh leads Florida 1-0 in sets — Pitt rallied to win Set 1 28-26 after a successful challenge in the regional final at the Petersen Events Center (Lincoln Arneal live report, read this run). Scores provisional.",
+        "updated": "2026-12-12T18:19:07-06:00"
       },
       "mult": {
         "away": 2.3,
@@ -7822,7 +7822,15 @@
       "home": "Washington Wizards",
       "id": "nba-2026-1212-cha-was",
       "league": "NBA",
-      "live": null,
+      "live": {
+        "awayScore": 8,
+        "clock": "9:22",
+        "homeScore": 6,
+        "period": "Q1",
+        "progress": 0.05,
+        "report": "Charlotte leads Washington 8-6, Q1 9:22 — the Hornets edge ahead in the opening minutes at Capital One Arena (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T18:19:07-06:00"
+      },
       "mult": {
         "away": 2.3,
         "home": 1.65
@@ -7843,13 +7851,13 @@
       "id": "ncaam-2026-1212-neb-miz",
       "league": "NCAAM",
       "live": {
-        "awayScore": 0,
-        "homeScore": 6,
+        "awayScore": 4,
+        "homeScore": 12,
         "period": "H1",
-        "clock": "17:41",
-        "progress": 0.06,
-        "report": "Missouri leads Nebraska 6-0, H1 17:41 — the Tigers are on the board first in the opening minutes of the Bad Boy Mowers Series game in Kansas City (ESPN live scoreboard, read this run). Scores provisional.",
-        "updated": "2026-12-12T18:08:31-06:00"
+        "clock": "14:03",
+        "progress": 0.15,
+        "report": "Missouri leads Nebraska 12-4, H1 14:03 — the Tigers are out front early in the Bad Boy Mowers Series game in Kansas City (Sportradar live, read this run). Scores provisional.",
+        "updated": "2026-12-12T18:19:07-06:00"
       },
       "mult": {
         "away": 1.7,
@@ -15277,6 +15285,6 @@
       "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
     }
   ],
-  "updated": "2026-12-12T18:08:31-06:00",
+  "updated": "2026-12-12T18:19:07-06:00",
   "version": 8
 }
