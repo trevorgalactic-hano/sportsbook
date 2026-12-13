@@ -8023,13 +8023,13 @@
    "id": "nba-2026-1212-den-uta",
    "league": "NBA",
    "live": {
-    "awayScore": 123,
-    "clock": "5:49",
-    "homeScore": 103,
+    "awayScore": 137,
+    "clock": "0:39",
+    "homeScore": 121,
     "period": "Q4",
-    "progress": 0.88,
-    "report": "Denver leads Utah 123-103, Q4 5:49 — the Nuggets up 20 in Salt Lake City in the fourth quarter (Sportradar live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:47:46-06:00"
+    "progress": 0.99,
+    "report": "Denver leads Utah 137-121, Q4 0:39 — the Nuggets up 16 in Salt Lake City in the final minute (Sportradar live, read this run). Scores provisional.",
+    "updated": "2026-12-12T22:58:36-06:00"
    },
    "mult": {
     "away": 1.55,
@@ -8051,13 +8051,13 @@
    "id": "nba-2026-1212-atl-por",
    "league": "NBA",
    "live": {
-    "awayScore": 88,
-    "clock": "3:55",
-    "homeScore": 79,
-    "period": "Q3",
-    "progress": 0.67,
-    "report": "Atlanta leads Portland 88-79, Q3 3:55 — the Hawks up nine in the third quarter on the road (Sportradar live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:47:46-06:00"
+    "awayScore": 100,
+    "clock": "11:19",
+    "homeScore": 84,
+    "period": "Q4",
+    "progress": 0.76,
+    "report": "Atlanta leads Portland 100-84, Q4 11:19 — the Hawks up 16 early in the fourth quarter on the road (Sportradar live, read this run). Scores provisional.",
+    "updated": "2026-12-12T22:58:36-06:00"
    },
    "mult": {
     "away": 1.9,
@@ -8079,13 +8079,13 @@
    "id": "ncaam-2026-1212-gonz-crei",
    "league": "NCAAM",
    "live": {
-    "awayScore": 50,
-    "clock": "10:14",
-    "homeScore": 47,
+    "awayScore": 52,
+    "clock": "7:43",
+    "homeScore": 55,
     "period": "H2",
-    "progress": 0.74,
-    "report": "Gonzaga leads Creighton 50-47, H2 10:14 — the Bulldogs up three in the second half in Omaha (Sportradar live, read this run). Scores provisional.",
-    "updated": "2026-12-12T22:47:46-06:00"
+    "progress": 0.81,
+    "report": "Creighton leads Gonzaga 55-52, H2 7:43 — the Bluejays up three in the second half in Omaha (Sportradar live, read this run). Scores provisional.",
+    "updated": "2026-12-12T22:58:36-06:00"
    },
    "mult": {
     "away": 1.65,
@@ -15311,6 +15311,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-12T22:47:46-06:00",
+ "updated": "2026-12-12T22:58:36-06:00",
  "version": 8
 }
