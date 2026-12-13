@@ -8179,12 +8179,12 @@
    "league": "SOCCER",
    "live": {
     "awayScore": 0,
-    "clock": "9'",
-    "homeScore": 0,
+    "clock": "16'",
+    "homeScore": 1,
     "period": "1H",
-    "progress": 0.1,
-    "report": "AFC Bournemouth 0-0 at Arsenal in 1H, 9' played — level, no goals yet at Emirates Stadium (ESPN live). Scores provisional.",
-    "updated": "2026-12-13T08:08:47-06:00"
+    "progress": 0.18,
+    "report": "Goal 9' — Kai Havertz penalty puts Arsenal 1-0 up over AFC Bournemouth at Emirates Stadium in 1H, 16' played (TNT Sports + Sportradar live). Scores provisional.",
+    "updated": "2026-12-13T08:18:16-06:00"
    },
    "mult": {
     "away": 4.2,
@@ -15309,6 +15309,6 @@
    "source": "The Low Post + 506 Sports Week 6 listings + ncaab.co Week 6 schedule + Rutgers Athletics + Michigan Athletics (mgoblue.com) + ACC composite schedule + Sports Illustrated NFL schedule (all read Dec 8, 2026)"
   }
  ],
- "updated": "2026-12-13T08:08:47-06:00",
+ "updated": "2026-12-13T08:18:16-06:00",
  "version": 8
 }
